@@ -1,0 +1,818 @@
+{
+  "record": "f6_arch_compare",
+  "arms": {
+    "A": "grid-parallel BTM, islanding capable",
+    "B": "permanently islanded, no tie"
+  },
+  "n_runs": {
+    "A": 648,
+    "B": 567
+  },
+  "common_scenarios": [
+    "S1: AI Training Surge",
+    "S3: Cooling Failure",
+    "S4: Black Start",
+    "S5: Inference Marathon",
+    "S6: Training to Inference",
+    "S7a: Prompt Restart (cause known)",
+    "S7b: Extended Outage (cause unknown)"
+  ],
+  "arm_A_only": [
+    "S2: Grid Islanding"
+  ],
+  "weight_common": 6.5,
+  "weight_full_A": 7.5,
+  "per_scenario": [
+    {
+      "scenario": "S1: AI Training Surge",
+      "A": 72.33,
+      "B": 67.37,
+      "delta": -4.96,
+      "verdicts_A": {
+        "DEGRADED": 81
+      },
+      "verdicts_B": {
+        "DEGRADED": 81
+      }
+    },
+    {
+      "scenario": "S2: Grid Islanding",
+      "A": 75.8,
+      "B": null,
+      "delta": null,
+      "verdicts_A": {
+        "DEGRADED": 30,
+        "PASS": 51
+      }
+    },
+    {
+      "scenario": "S3: Cooling Failure",
+      "A": 82.38,
+      "B": 80.91,
+      "delta": -1.47,
+      "verdicts_A": {
+        "PASS": 81
+      },
+      "verdicts_B": {
+        "PASS": 81
+      }
+    },
+    {
+      "scenario": "S4: Black Start",
+      "A": 71.0,
+      "B": 69.6,
+      "delta": -1.4,
+      "verdicts_A": {
+        "DEGRADED": 81
+      },
+      "verdicts_B": {
+        "DEGRADED": 81
+      }
+    },
+    {
+      "scenario": "S5: Inference Marathon",
+      "A": 85.86,
+      "B": 85.86,
+      "delta": 0.0,
+      "verdicts_A": {
+        "PASS": 81
+      },
+      "verdicts_B": {
+        "PASS": 81
+      }
+    },
+    {
+      "scenario": "S6: Training to Inference",
+      "A": 71.29,
+      "B": 67.3,
+      "delta": -3.99,
+      "verdicts_A": {
+        "DEGRADED": 81
+      },
+      "verdicts_B": {
+        "DEGRADED": 81
+      }
+    },
+    {
+      "scenario": "S7a: Prompt Restart (cause known)",
+      "A": 40.31,
+      "B": 36.08,
+      "delta": -4.23,
+      "verdicts_A": {
+        "FAIL": 27,
+        "DEGRADED": 54
+      },
+      "verdicts_B": {
+        "FAIL": 27,
+        "DEGRADED": 54
+      }
+    },
+    {
+      "scenario": "S7b: Extended Outage (cause unknown)",
+      "A": 64.6,
+      "B": 43.22,
+      "delta": -21.37,
+      "verdicts_A": {
+        "FAIL": 27,
+        "PASS": 54
+      },
+      "verdicts_B": {
+        "FAIL": 54,
+        "PASS": 27
+      }
+    }
+  ],
+  "per_reactor": {
+    "NuScale 4x77 MWe": {
+      "A_best": 78.83,
+      "B_best": 76.03,
+      "penalty": -2.8,
+      "A_mean": 78.39,
+      "B_mean": 75.7
+    },
+    "Natrium 345+155 MWe": {
+      "A_best": 77.49,
+      "B_best": 68.48,
+      "penalty": -9.01,
+      "A_mean": 76.77,
+      "B_mean": 67.66
+    },
+    "BWRX-300 300 MWe": {
+      "A_best": 58.78,
+      "B_best": 56.31,
+      "penalty": -2.47,
+      "A_mean": 57.86,
+      "B_mean": 55.34
+    }
+  },
+  "per_combo": [
+    {
+      "combo_label": "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 58.78,
+      "B_common": 56.31,
+      "delta": -2.48,
+      "A_full": 60.61
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 58.31,
+      "B_common": 55.85,
+      "delta": -2.46,
+      "A_full": 60.21
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 58.31,
+      "B_common": 55.82,
+      "delta": -2.49,
+      "A_full": 60.23
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 58.26,
+      "B_common": 55.77,
+      "delta": -2.49,
+      "A_full": 60.17
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 58.66,
+      "B_common": 56.18,
+      "delta": -2.48,
+      "A_full": 60.48
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 58.2,
+      "B_common": 55.74,
+      "delta": -2.46,
+      "A_full": 60.11
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 58.68,
+      "B_common": 56.22,
+      "delta": -2.46,
+      "A_full": 60.49
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 58.2,
+      "B_common": 55.75,
+      "delta": -2.45,
+      "A_full": 60.11
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 58.31,
+      "B_common": 55.82,
+      "delta": -2.49,
+      "A_full": 60.23
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.92,
+      "B_common": 55.37,
+      "delta": -2.55,
+      "A_full": 60.17
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.92,
+      "B_common": 55.37,
+      "delta": -2.55,
+      "A_full": 59.76
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.38,
+      "B_common": 54.82,
+      "delta": -2.57,
+      "A_full": 59.31
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.34,
+      "B_common": 54.78,
+      "delta": -2.55,
+      "A_full": 59.27
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.88,
+      "B_common": 55.32,
+      "delta": -2.55,
+      "A_full": 60.13
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.86,
+      "B_common": 55.32,
+      "delta": -2.54,
+      "A_full": 59.71
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.88,
+      "B_common": 55.32,
+      "delta": -2.55,
+      "A_full": 60.13
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.88,
+      "B_common": 55.34,
+      "delta": -2.54,
+      "A_full": 59.72
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.35,
+      "B_common": 54.8,
+      "delta": -2.55,
+      "A_full": 59.28
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.49,
+      "B_common": 54.94,
+      "delta": -2.55,
+      "A_full": 59.4
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.46,
+      "B_common": 54.92,
+      "delta": -2.54,
+      "A_full": 59.39
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.51,
+      "B_common": 54.95,
+      "delta": -2.55,
+      "A_full": 59.44
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.46,
+      "B_common": 54.92,
+      "delta": -2.54,
+      "A_full": 59.4
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.4,
+      "B_common": 54.88,
+      "delta": -2.52,
+      "A_full": 59.31
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.42,
+      "B_common": 54.86,
+      "delta": -2.55,
+      "A_full": 59.35
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.42,
+      "B_common": 54.88,
+      "delta": -2.54,
+      "A_full": 59.32
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.43,
+      "B_common": 54.89,
+      "delta": -2.54,
+      "A_full": 59.36
+    },
+    {
+      "combo_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh",
+      "smr": "BWRX-300 300 MWe",
+      "A_common": 57.48,
+      "B_common": 54.94,
+      "delta": -2.54,
+      "A_full": 59.41
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.91,
+      "B_common": 67.84,
+      "delta": -9.07,
+      "A_full": 77.04
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 77.21,
+      "B_common": 68.15,
+      "delta": -9.06,
+      "A_full": 77.32
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 77.46,
+      "B_common": 68.47,
+      "delta": -8.99,
+      "A_full": 77.54
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.78,
+      "B_common": 67.65,
+      "delta": -9.13,
+      "A_full": 76.95
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.19,
+      "B_common": 67.02,
+      "delta": -9.17,
+      "A_full": 76.42
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.53,
+      "B_common": 67.38,
+      "delta": -9.15,
+      "A_full": 76.73
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.32,
+      "B_common": 67.16,
+      "delta": -9.16,
+      "A_full": 76.53
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.66,
+      "B_common": 67.5,
+      "delta": -9.15,
+      "A_full": 76.84
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.9,
+      "B_common": 67.78,
+      "delta": -9.12,
+      "A_full": 77.06
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.9,
+      "B_common": 67.8,
+      "delta": -9.1,
+      "A_full": 77.02
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 77.09,
+      "B_common": 68.04,
+      "delta": -9.05,
+      "A_full": 77.2
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 77.38,
+      "B_common": 68.42,
+      "delta": -8.96,
+      "A_full": 77.47
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.74,
+      "B_common": 67.65,
+      "delta": -9.09,
+      "A_full": 76.91
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.2,
+      "B_common": 67.0,
+      "delta": -9.21,
+      "A_full": 76.42
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.51,
+      "B_common": 67.35,
+      "delta": -9.15,
+      "A_full": 76.69
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.33,
+      "B_common": 67.13,
+      "delta": -9.2,
+      "A_full": 76.53
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.61,
+      "B_common": 67.47,
+      "delta": -9.14,
+      "A_full": 76.78
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.86,
+      "B_common": 67.78,
+      "delta": -9.08,
+      "A_full": 77.01
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.94,
+      "B_common": 67.84,
+      "delta": -9.1,
+      "A_full": 77.08
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 77.2,
+      "B_common": 68.18,
+      "delta": -9.02,
+      "A_full": 77.31
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 77.49,
+      "B_common": 68.48,
+      "delta": -9.01,
+      "A_full": 77.57
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.81,
+      "B_common": 67.7,
+      "delta": -9.1,
+      "A_full": 76.98
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.23,
+      "B_common": 67.06,
+      "delta": -9.18,
+      "A_full": 76.46
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.56,
+      "B_common": 67.43,
+      "delta": -9.12,
+      "A_full": 76.75
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.36,
+      "B_common": 67.2,
+      "delta": -9.17,
+      "A_full": 76.57
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.67,
+      "B_common": 67.56,
+      "delta": -9.11,
+      "A_full": 76.85
+    },
+    {
+      "combo_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh",
+      "smr": "Natrium 345+155 MWe",
+      "A_common": 76.93,
+      "B_common": 67.84,
+      "delta": -9.09,
+      "A_full": 77.09
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.55,
+      "B_common": 75.75,
+      "delta": -2.8,
+      "A_full": 78.4
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.62,
+      "B_common": 75.83,
+      "delta": -2.79,
+      "A_full": 78.47
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.83,
+      "B_common": 76.01,
+      "delta": -2.82,
+      "A_full": 78.66
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.81,
+      "B_common": 76.0,
+      "delta": -2.8,
+      "A_full": 78.65
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.47,
+      "B_common": 75.7,
+      "delta": -2.78,
+      "A_full": 78.33
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.57,
+      "B_common": 75.81,
+      "delta": -2.76,
+      "A_full": 78.43
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.48,
+      "B_common": 75.7,
+      "delta": -2.79,
+      "A_full": 78.34
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.58,
+      "B_common": 75.81,
+      "delta": -2.77,
+      "A_full": 78.44
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.82,
+      "B_common": 76.03,
+      "delta": -2.79,
+      "A_full": 78.66
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.17,
+      "B_common": 75.55,
+      "delta": -2.62,
+      "A_full": 78.04
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.28,
+      "B_common": 75.64,
+      "delta": -2.65,
+      "A_full": 78.15
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.42,
+      "B_common": 75.78,
+      "delta": -2.63,
+      "A_full": 78.28
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.42,
+      "B_common": 75.79,
+      "delta": -2.63,
+      "A_full": 78.29
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.12,
+      "B_common": 75.49,
+      "delta": -2.63,
+      "A_full": 78.0
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.26,
+      "B_common": 75.6,
+      "delta": -2.66,
+      "A_full": 78.13
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.13,
+      "B_common": 75.49,
+      "delta": -2.64,
+      "A_full": 78.01
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.26,
+      "B_common": 75.61,
+      "delta": -2.65,
+      "A_full": 78.13
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.42,
+      "B_common": 75.81,
+      "delta": -2.62,
+      "A_full": 78.29
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.31,
+      "B_common": 75.68,
+      "delta": -2.63,
+      "A_full": 78.18
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.4,
+      "B_common": 75.75,
+      "delta": -2.65,
+      "A_full": 78.26
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.09,
+      "B_common": 75.46,
+      "delta": -2.63,
+      "A_full": 77.57
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.1,
+      "B_common": 75.47,
+      "delta": -2.63,
+      "A_full": 77.59
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.27,
+      "B_common": 75.61,
+      "delta": -2.66,
+      "A_full": 78.14
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.37,
+      "B_common": 75.74,
+      "delta": -2.63,
+      "A_full": 78.24
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.27,
+      "B_common": 75.63,
+      "delta": -2.65,
+      "A_full": 78.14
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.4,
+      "B_common": 75.75,
+      "delta": -2.65,
+      "A_full": 78.26
+    },
+    {
+      "combo_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh",
+      "smr": "NuScale 4x77 MWe",
+      "A_common": 78.1,
+      "B_common": 75.47,
+      "delta": -2.63,
+      "A_full": 77.59
+    }
+  ],
+  "winner_A": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+  "winner_B": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh",
+  "winner_unchanged": false,
+  "reactor_order_A": [
+    "NuScale 4x77 MWe",
+    "Natrium 345+155 MWe",
+    "BWRX-300 300 MWe"
+  ],
+  "reactor_order_B": [
+    "NuScale 4x77 MWe",
+    "Natrium 345+155 MWe",
+    "BWRX-300 300 MWe"
+  ],
+  "reactor_order_unchanged": true,
+  "penalty_pts": {
+    "min": -9.21,
+    "mean": -4.77,
+    "max": -2.45
+  },
+  "comparability_rule": "headline on the common scenario set only; each arm's full-set mean is not cross-arm comparable"
+}

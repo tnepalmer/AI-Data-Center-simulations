@@ -1,0 +1,405 @@
+<title>Track G — Storage Sizing Gate</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: the gate family (A/C/D/F) — title block, progress, sub-step rows, then decisions, prediction, open questions. Same tokens as the Track D gate. */
+:root{
+  --paper:#F2EFE9; --surface:#FFFFFF; --surface-2:#F8F4ED;
+  --ink:#26200F; --ink-2:#605540; --ink-3:#918571;
+  --rule:#D8CEBD; --rule-soft:#E9E2D6;
+  --accent:#8A5312; --accent-soft:#F2E5D2;
+  --done:#2F7D4F; --done-soft:#DFEEE5;
+  --active:#9A6A12; --active-soft:#F5EAD4;
+  --blocked:#A33A34; --blocked-soft:#F6E2E0;
+  --proj:#1D5FA6; --proj-soft:#DDE9F6;
+  --s-nu:#1D5FA6; --s-bw:#A33A34; --s-na:#2F7D4F;
+  --shadow:0 1px 2px rgba(38,32,15,.06), 0 6px 20px rgba(38,32,15,.05);
+  --fd:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --fb:"IBM Plex Sans","Segoe UI",Helvetica,Arial,sans-serif;
+  --fm:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#15120C; --surface:#1E1A12; --surface-2:#272117;
+    --ink:#EDE7DB; --ink-2:#B5AA95; --ink-3:#877C69;
+    --rule:#3A3224; --rule-soft:#2D2619;
+    --accent:#D9913F; --accent-soft:#332312;
+    --done:#5FB483; --done-soft:#152C1F;
+    --active:#D0A34A; --active-soft:#302713;
+    --blocked:#D8756D; --blocked-soft:#331A18;
+    --proj:#4A90D9; --proj-soft:#152232;
+    --s-nu:#5FA0E6; --s-bw:#E07F77; --s-na:#62BC88;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 6px 20px rgba(0,0,0,.28);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#15120C; --surface:#1E1A12; --surface-2:#272117;
+  --ink:#EDE7DB; --ink-2:#B5AA95; --ink-3:#877C69;
+  --rule:#3A3224; --rule-soft:#2D2619;
+  --accent:#D9913F; --accent-soft:#332312;
+  --done:#5FB483; --done-soft:#152C1F;
+  --active:#D0A34A; --active-soft:#302713;
+  --blocked:#D8756D; --blocked-soft:#331A18;
+  --proj:#4A90D9; --proj-soft:#152232;
+  --s-nu:#5FA0E6; --s-bw:#E07F77; --s-na:#62BC88;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 6px 20px rgba(0,0,0,.28);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--fb);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding-block:32px 80px;padding-left:20px;padding-right:20px}
+b{font-weight:600}
+code{font-family:var(--fm);font-size:.88em;background:var(--surface-2);border:1px solid var(--rule-soft);padding:.5px 4px}
+
+.titleblock{background:var(--surface);border:1px solid var(--rule);box-shadow:var(--shadow);display:grid;grid-template-columns:1fr}
+@media (min-width:681px){.titleblock{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+.tb-main{padding:26px 28px 22px;border-right:1px solid var(--rule-soft);min-width:0}
+.eyebrow{font-family:var(--fm);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+h1{font-family:var(--fd);font-weight:700;font-size:clamp(28px,4.4vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+.tb-sub{margin:0;color:var(--ink-2);max-width:64ch;font-size:14.5px}
+.tb-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}
+.mcell{padding:16px 20px;border-bottom:1px solid var(--rule-soft);border-left:1px solid var(--rule-soft);min-width:0}
+.mcell k{display:block;font-family:var(--fm);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+.mcell v{display:block;font-family:var(--fd);font-weight:600;font-size:22px;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.mcell small{font-family:var(--fm);font-size:11px;color:var(--ink-3);display:block;margin-top:2px}
+
+.prog{margin-top:14px;background:var(--surface);border:1px solid var(--rule);box-shadow:var(--shadow);padding:18px 22px 20px}
+.prog-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.prog-head h2{font-family:var(--fd);font-size:14px;font-weight:600;letter-spacing:.02em;margin:0}
+.prog-num{font-family:var(--fm);font-size:12.5px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.bar{height:10px;background:var(--surface-2);border:1px solid var(--rule-soft);position:relative;overflow:hidden;margin-top:14px}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--accent);width:0;transition:width .35s ease}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+
+section{margin-top:34px}
+.sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:4px}
+.sec-id{font-family:var(--fm);font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--surface);background:var(--ink);padding:3px 8px}
+.sec-head h2{font-family:var(--fd);font-size:20px;font-weight:600;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.sec-hrs{font-family:var(--fm);font-size:12px;color:var(--ink-3);margin-left:auto}
+.sec-note{margin:6px 0 14px;color:var(--ink-2);font-size:14px;max-width:80ch}
+
+.rows{border:1px solid var(--rule);background:var(--surface);box-shadow:var(--shadow)}
+.row{display:grid;grid-template-columns:26px 54px minmax(0,1fr) 60px;gap:0 14px;padding:14px 18px;border-bottom:1px solid var(--rule-soft);align-items:start}
+.row:last-child{border-bottom:0}
+.row.is-done{background:var(--surface-2)}
+.row.is-done .r-title{color:var(--ink-3);text-decoration:line-through;text-decoration-thickness:1px}
+.cbwrap{padding-top:2px}
+input[type=checkbox]{appearance:none;-webkit-appearance:none;width:17px;height:17px;margin:0;border:1.5px solid var(--ink-3);background:var(--surface);cursor:pointer;display:block;position:relative}
+input[type=checkbox]:checked{background:var(--done);border-color:var(--done)}
+input[type=checkbox]:checked::after{content:"";position:absolute;left:5px;top:1px;width:5px;height:10px;border:solid var(--surface);border-width:0 2px 2px 0;transform:rotate(42deg)}
+input[type=checkbox]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.r-id{font-family:var(--fm);font-size:12px;font-weight:600;color:var(--accent);padding-top:3px}
+.r-title{font-weight:600;font-size:14.5px;margin:0 0 3px;line-height:1.35}
+.r-exit{margin:0;font-size:13px;color:var(--ink-2);max-width:76ch}
+.r-exit+.r-exit{margin-top:6px}
+.r-hrs{font-family:var(--fm);font-size:12px;color:var(--ink-3);text-align:right;padding-top:3px;font-variant-numeric:tabular-nums}
+.r-hrs b{display:block;color:var(--proj);font-size:13px}
+@media (max-width:560px){.row{grid-template-columns:22px minmax(0,1fr) 46px}.r-id{grid-column:2;padding-top:0}.r-body{grid-column:2/4}.r-hrs{grid-row:1;grid-column:3}}
+.chip{display:inline-block;font-family:var(--fm);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:2px 6px;margin-left:8px;vertical-align:1.5px}
+.c-next{background:var(--active-soft);color:var(--active)}
+.c-risk{background:var(--blocked-soft);color:var(--blocked)}
+.c-proj{background:var(--proj-soft);color:var(--proj)}
+
+.tbl{overflow-x:auto;border:1px solid var(--rule);background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+th{font-family:var(--fm);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:500;background:var(--surface-2)}
+tr:last-child td{border-bottom:0}
+td.n{font-variant-numeric:tabular-nums;font-family:var(--fm);font-size:12.5px;white-space:nowrap}
+td .id{font-family:var(--fm);font-weight:600;color:var(--accent)}
+.anchor{font-weight:600;color:var(--ink)}
+.over{font-style:italic;color:var(--ink-3)}
+
+.chart{background:var(--surface);border:1px solid var(--rule);box-shadow:var(--shadow);padding:16px 18px 12px;overflow-x:auto}
+.chart svg{width:100%;min-width:520px;height:auto;display:block}
+.ax{stroke:var(--rule);stroke-width:1}
+.gl{stroke:var(--rule-soft);stroke-width:1}
+.tk{font-family:var(--fm);font-size:10.5px;fill:var(--ink-3)}
+.at{font-family:var(--fm);font-size:11px;fill:var(--ink-2)}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin:4px 2px 10px;font-size:12.5px;color:var(--ink-2)}
+.key i{width:18px;height:3px;display:inline-block;vertical-align:3px;margin-right:6px}
+
+.pred{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px}
+.pcard{background:var(--surface);border:1px solid var(--rule);padding:14px 16px;min-width:0}
+.pcard h3{font-family:var(--fd);font-size:14px;margin:0 0 4px;font-weight:600}
+.pcard p{margin:0;font-size:13px;color:var(--ink-2)}
+.qlist{display:grid;gap:10px}
+.q{background:var(--surface);border:1px solid var(--rule);border-left:3px solid var(--active);padding:14px 16px}
+.q h3{font-family:var(--fd);font-size:15px;margin:0 0 4px;font-weight:600}
+.q p{margin:0;font-size:13.5px;color:var(--ink-2);max-width:80ch}
+.log{font-size:13px;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:10px;margin-top:10px}
+.foot{margin-top:40px;font-family:var(--fm);font-size:11px;color:var(--ink-3)}
+.btn{font-family:var(--fm);font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:none;color:var(--ink-3);border:1px solid var(--rule);padding:5px 10px;cursor:pointer}
+.btn:hover{color:var(--ink);border-color:var(--ink-3)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+
+<div class="wrap">
+
+  <div class="titleblock">
+    <div class="tb-main">
+      <p class="eyebrow">Team 22 · Senior Design · Fall 2026 · Rev H · 7 Oct 2026</p>
+      <h1>Track G — Storage Sized to the Reactor</h1>
+      <p class="tb-sub"><b>How much storage does each reactor need when the campus is sized as a fraction of what it can deliver?</b>
+      Every result so far sizes storage against one fixed 250 MW campus, which puts each reactor at a different fraction of its own output.
+      Track G sweeps the campus in whole halls from about 60 to 100 % of reactor output, in both architectures, and solves for the
+      <b>minimum</b> inverter MW, battery MWh and fast-layer MW that pass the current criteria. The 250 MW results of record are unchanged.</p>
+    </div>
+    <div class="tb-meta">
+      <div class="mcell"><k>Track opened</k><v>5 Oct</v><small>W7 · decided by Nathan</small></div>
+      <div class="mcell"><k>Sub-steps</k><v id="scount">—</v><small>counted from the rows below</small></div>
+      <div class="mcell"><k>Sweep points</k><v id="npts">—</v><small>in the 60–100 % band; G5 ran 6–11 halls for every reactor (18 per architecture)</small></div>
+      <div class="mcell"><k>Budget</k><v id="btotal">—</v><small>a budget, not a measurement</small></div>
+    </div>
+  </div>
+
+  <div class="prog">
+    <div class="prog-head"><h2>Progress against budget</h2><span class="prog-num" id="pnum">—</span></div>
+    <div class="bar"><i id="pbar"></i></div>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="sec-id">G</span><h2>Sub-steps and exit criteria</h2><span class="sec-hrs" id="s-hrs"></span></div>
+    <p class="sec-note">Each row closes only against its exit. Ticks are kept in this browser only.</p>
+    <div class="rows">
+      <div class="row"><div class="cbwrap"><input type="checkbox" id="t-g0" data-h="1" aria-label="G0 done"></div><div class="r-id">G0</div>
+        <div class="r-body"><p class="r-title">Scope, decisions and prediction</p>
+        <p class="r-exit"><b>Exit:</b> the scope note, this gate and the project-map tab are published, and the prediction below is written <b>before any run</b>. <code>Track G/G0_scope_and_decisions.md</code></p></div>
+        <div class="r-hrs"><b>1 h</b></div></div>
+      <div class="row"><div class="cbwrap"><input type="checkbox" id="t-g1" data-h="6" aria-label="G1 done"></div><div class="r-id">G1</div>
+        <div class="r-body"><p class="r-title">Make campus size a parameter in every layer</p>
+        <p class="r-exit"><b>Exit:</b> <code>n_halls</code> threads through the load definition, the ANDES shed and relay arithmetic, every scenario, the pandapower network (loads, storage limits, the unit-substation bank scaled by parallel count so impedances stay proportional), the pipeline and the economics model.</p>
+        <p class="r-exit"><b>Proof:</b> <code>n_halls = 8</code> reproduces the sweep of record exactly. New regression check <code>campus_scale_identity</code>.</p>
+        <p class="r-exit"><b>Found while scoping:</b> 35 lines across four modules carry a 250 MW-specific value. This is the one-decision-in-one-layer defect the project has already paid for six times.</p>
+        <p class="r-exit"><b>Closed 5 Oct.</b> <code>campus_scale.py</code> applies campus size at four boundaries. At 8 halls: 21/21 pandapower tables and 624/624 ANDES parameters equal the pre-G1 code, and <b>24/24 fresh-ANDES runs</b> (3 reactors × 8 scenarios) are identical to it and to the sweep of record. Suite <b>26/26, 0 leaks</b>; <code>campus_scale_identity</code> falsified four ways. Two items handed to G2. <code>Track G/G1_campus_parameter.md</code></p></div>
+        <div class="r-hrs"><b>6 h</b></div></div>
+      <div class="row"><div class="cbwrap"><input type="checkbox" id="t-g2" data-h="5" aria-label="G2 done"></div><div class="r-id">G2</div>
+        <div class="r-body"><p class="r-title">Minimum storage by size ladder (G-9)</p>
+        <p class="r-exit"><b>Exit (rewritten by G-9):</b> a ladder of ratings for the grid-forming inverter (scram case) and the fast layer (training surge, training → inference), the minimum read off each curve; battery energy computed from its duties and the 0.5 C floor.</p>
+        <p class="r-exit"><b>Falsification anchor:</b> BWRX-300, 8 halls, islanded, must return <b>275 MW</b> within one bisection step. That is the measured D-1 rating.</p>
+        <p class="r-exit"><b>Closed 5 Oct.</b> Anchor reproduced to the decimal (250 MW −13.1 mHz uncallable, 275 MW +50.0 passes). 277 runs. Minimum grid-forming inverter: <b>BWRX-300 200–300 MW, Natrium 225–175 MW (falling with campus size), NuScale 50 MW flat</b>. <b>No flywheel needed at any point once a grid-forming inverter is installed</b>; without one, no grid-following fast layer up to 150 MW clears the training surge. A 25 MW inverter collapses where 0 MW does not. Battery energy is set by the 0.5 C floor everywhere. <code>Track G/G2_size_ladders.md</code></p>
+        <p class="r-exit"><b>Handed from G1 (both handled):</b> (1) the scram shed is sized to the rated deficit, so NuScale&rsquo;s S7a changes <i>mechanism</i> across the 7&ndash;8 hall threshold (storage-only below it, shed-carried above it) &mdash; the solver must report which mechanism carried each point; (2) at the above-rating points storage must carry the pre-trip excess, or those points are not physical.</p></div>
+        <div class="r-hrs"><b>5 h</b></div></div>
+      <div class="row"><div class="cbwrap"><input type="checkbox" id="t-g3" data-h="4" aria-label="G3 done"></div><div class="r-id">G3</div>
+        <div class="r-body"><p class="r-title">The catalogue at 6, 8 and 10 halls, both architectures</p>
+        <p class="r-exit"><b>Exit (rewritten by G-9):</b> the 81-combination catalogue swept at 6, 8 and 10 halls in architectures A and B, every record stamped with campus size and architecture, so the dashboard can show real products against campus size. (The minimum-storage table and the prediction score moved into G2 and are done.)</p>
+        <p class="r-exit"><b>Closed 6 Oct.</b> 2,430 runs, 0 errors (648 + 567 at each of 6 and 10 halls; 8 halls is the record). Reactor order NuScale &gt; Natrium &gt; BWRX-300 at every size and in both architectures. At 10 halls BWRX-300 trips UFLS on the training surge in 27/27 and NuScale&rsquo;s S1 mean falls 73.1 &rarr; 59.6. Combined dashboards per campus size with a 6 / 8 / 10-hall switch. <code>Track G/G3_catalogue_by_size.md</code></p></div>
+        <div class="r-hrs"><b>4 h</b></div></div>
+      <div class="row"><div class="cbwrap"><input type="checkbox" id="t-g4" data-h="3" aria-label="G4 done"></div><div class="r-id">G4</div>
+        <div class="r-body"><p class="r-title">Economics at each point</p>
+        <p class="r-exit"><b>Exit:</b> the Track D model re-run with G2's minimum storage (not linear scaling). All-in $/MWh served and lost GPU time against campus fraction, and the lowest-cost fraction for each reactor and architecture.</p>
+        <p class="r-exit"><b>Closed 6 Oct.</b> Track D model unmodified, anchor exact (record configuration $243&ndash;291, mid 265.09). <b>The cheapest campus fills the reactor</b>, every reactor, both architectures: each hall cuts $20&ndash;44/MWh in A. NuScale A, ERCOT: 232&ndash;278 at 8 halls, <b>208&ndash;249 at 9</b>, 190&ndash;227 at 10. G2&rsquo;s storage alone saves NuScale $12/MWh. <code>Track G/G4_economics_by_size.md</code></p></div>
+        <div class="r-hrs"><b>3 h</b></div></div>
+      <div class="row"><div class="cbwrap"><input type="checkbox" id="t-gint" data-h="2" aria-label="G-int done"></div><div class="r-id">G-int</div>
+        <div class="r-body"><p class="r-title">Integration</p>
+        <p class="r-exit"><b>Exit:</b> project map, this gate and a report section updated; regression suite green; Track D's open decision on the reactor's spare capacity answered with Track G's numbers.</p>
+        <p class="r-exit"><b>Closed 6 Oct.</b> Report section <code>Track G/G_report_section.md</code>; suite <b>26/26, 0 leaks</b>; headroom answered &mdash; grow toward the rating. Correction recorded: NuScale&rsquo;s surge at 9&ndash;10 halls crosses the 60.6 Hz PRC-024 generator boundary, not the 61.2 Hz inverter OF1 pickup.</p></div>
+        <div class="r-hrs"><b>2 h</b></div></div>
+      <div class="row"><div class="cbwrap"><input type="checkbox" id="t-g5" data-h="22" aria-label="G5 done"></div><div class="r-id">G5</div>
+        <div class="r-body"><p class="r-title">The full run: both architectures, every SMR/ESS combination, 6&ndash;11 halls (G-10)</p>
+        <p class="r-exit"><b>Exit:</b> the 81-combination catalogue at every size from 6 to 11 halls, plus the grid-forming option (the G2 minimum inverter, battery 2 h &times; inverter, with each fast layer or none) at every size, in both architectures; analysed, on the dashboards, suite green.</p>
+        <p class="r-exit"><b>Closed 7 Oct.</b> <b>8,370 records, 0 errors</b> (4,725 new + three new inverter ladders: NuScale 11 halls 50 MW, BWRX-300 11 halls 300 MW, current-limited, Natrium 6 halls 250 MW). Suite <b>27/27</b> with <code>gfm_option_switch</code>. Findings: (1) with a grid-forming inverter <b>Natrium leads grid-parallel from 6 to 10 halls</b> and is the only design with <b>zero failed scenarios from 6 to 9 halls</b> (81.6&ndash;78.4); NuScale still leads islanded at every size. (2) <b>The G2 minimum is not enough in the scenario of record</b>: without a fast layer S7a trips stage 1 by 10&ndash;20 mHz (the sweep&rsquo;s heavier S7a load snapshot) &mdash; G2 finding 1 revised. (3) NuScale&rsquo;s 50 MW / 100 MWh runs out of energy above its rating, and reaches 1.39 pu at 11 halls. (4) NuScale&rsquo;s largest zero-fail campus is <b>7 halls</b>; from 8 halls S4 fails with any storage. (5) BWRX-300 S7a fails everywhere: two hours islanded with no generation. Dashboards for all six sizes with the grid-forming option. <code>Track G/G5_results.md</code></p></div>
+        <div class="r-hrs"><b>22 h</b></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-id">G-1–9</span><h2>Decisions Track G starts from</h2></div>
+    <p class="sec-note">G-1 to G-9 decided by Nathan on 5 Oct 2026; G-10 on 6 Oct.</p>
+    <div class="tbl"><table>
+      <thead><tr><th>ID</th><th>Decision</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><span class="id">G-1</span></td><td>Open Track G. Every 250 MW result of record stays as it is.</td><td>Track G answers a different question. Its 8-hall point is the existing campus and serves as the anchor.</td></tr>
+        <tr><td><span class="id">G-2</span></td><td>Size storage for <b>both architectures</b>: grid-parallel (A) and permanently islanded (B).</td><td>In A the storage only bridges to grid import; in B it carries the island alone. The difference is the islanding storage premium.</td></tr>
+        <tr><td><span class="id">G-3</span></td><td>Sweep in <b>whole halls</b>, about 60–100 % of reactor output.</td><td>Every point is a buildable campus. One hall is <b>31.25 MW</b> of facility load (24.99 MW of it GPU nameplate).</td></tr>
+        <tr><td><span class="id">G-4</span></td><td>Use the <b>current pass criteria</b>.</td><td>Keeps Track G comparable with the sweep of record and with the 275 MW inverter decision.</td></tr>
+        <tr><td><span class="id">G-5</span></td><td>All Track G work happens in the Track G chat.</td><td>Standing rule: one chat per track.</td></tr>
+        <tr><td><span class="id">G-6</span></td><td>Size NuScale's storage to the <b>single-module trip</b>.</td><td>That is what the short / extended scram split exists for: the short, cause-known scram is the transient case; the extended outage is the adequacy case. The plant-wide trip is reported as a bound.</td></tr>
+        <tr><td><span class="id">G-7</span></td><td>Run the two <b>above-rating points in both architectures</b> (NuScale and BWRX-300 at 10 halls).</td><td>Shows how the storage operates in each high-stress scenario when campus peak exceeds the reactor. Islanded, the peak can only come from storage, so these points exercise battery energy as well as power.</td></tr>
+        <tr><td><span class="id">G-9</span></td><td>G2 is a <b>size-ladder sweep</b>, not a bisection solver; the catalogue sweep runs at 6, 8 and 10 halls in G3.</td><td>Same cost as bisection, keeps the whole margin-vs-rating curve for the dashboard. The catalogue alone could not answer it: no grid-forming inverter, a narrow battery range, and a fast layer that is three products, not a rating axis.</td></tr>
+        <tr><td><span class="id">G-8</span></td><td>The reactor <b>load-follows</b> at campus load.</td><td>Confirms Track D's recommendation. Each point's headroom (reactor MWe − campus load) is available as up-ramp.</td></tr>
+        <tr><td><span class="id">G-10</span></td><td>Run <b>everything</b>: both architectures, all 81 SMR/ESS combinations, every campus size <b>6&ndash;11 halls for every reactor</b>, plus the G2 minimum grid-forming inverter as a 10th slow-storage option with each fast layer <b>or none</b>.</td><td>Campus size changes every simulation; G3 covered only 6, 8 and 10 halls and the catalogue had no grid-forming inverter. 4,725 new runs; 8,370 in total.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-id">PASS</span><h2>What "passes" means</h2></div>
+    <div class="tbl"><table>
+      <thead><tr><th>Quantity</th><th>Test</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>Grid-forming inverter MW</td><td>After a scram, island frequency stays above the 59.3 Hz UFLS pickup by more than the measured ripple, with the ≤ 20 ms post-scram shed and the 6-cycle stage-1 delay. NuScale is sized to the single-module trip; the plant-wide trip is reported as a bound.</td><td>C2.4, D-1, D-2, D-6, F5</td></tr>
+        <tr><td>Battery MWh</td><td>Islanded: the critical tier is held through the checkpoint-and-shutdown window. Grid-parallel: the battery bridges to grid import at 25–50 MW/min.</td><td>C3, D-5 addendum</td></tr>
+        <tr><td>Fast-layer MW</td><td>Training surge and training-to-inference transition with no UFLS stage-1 operation.</td><td>A4-e</td></tr>
+        <tr><td>Everything else</td><td>The verdict rules of the sweep of record.</td><td>O-3, O-7</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-id">PTS</span><h2>Sweep points</h2></div>
+    <p class="sec-note">Campus peak = halls × 31.25 MW. Fraction = campus peak ÷ published reactor rating, which is never adjusted. Bold is the existing 250 MW campus; italic is above the reactor rating and is run in both architectures (G-7).</p>
+    <div class="tbl"><table id="ptable">
+      <thead><tr><th>Reactor</th><th>Rating</th><th>Halls → campus MW (fraction)</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-id">PRED</span><h2>Prediction, written before any run</h2><span class="sec-hrs">derived, not measured</span></div>
+    <p class="sec-note">Post-scram generation deficit = campus load − generation still running. NuScale keeps three modules (231 MW). Natrium keeps 172.5 MW: 17.5 MW plus its 155 MW salt-storage turbine. BWRX-300 keeps nothing. The inverter must carry this deficit until the shed lands.</p>
+    <div class="chart">
+      <div class="key">
+        <span><i style="background:var(--s-nu)"></i>NuScale VOYGR-4 · 308 MWe</span>
+        <span><i style="background:var(--s-bw)"></i>BWRX-300 · 300 MWe</span>
+        <span><i style="background:var(--s-na)"></i>Natrium · 345 MWe</span>
+      </div>
+      <svg id="pchart" viewBox="0 0 720 340" role="img" aria-label="Post-scram generation deficit in MW against campus size as a fraction of reactor output, for the three reactors"></svg>
+    </div>
+    <div class="pred">
+      <div class="pcard"><h3>NuScale has a cliff between 7 and 8 halls</h3><p>At 7 halls (71 %) or fewer, a single-module scram leaves no deficit. The inverter requirement collapses and the governing scenario switches to the load-swing cases.</p></div>
+      <div class="pcard"><h3>BWRX-300 scales linearly</h3><p>About 1.1 × campus MW of inverter at every point, the D-1 ratio (275 / 250). No cliff.</p></div>
+      <div class="pcard"><h3>Natrium sits between them</h3><p>Linear in campus − 172.5 MW. Its salt-storage turbine staying online is what sets its storage need.</p></div>
+      <div class="pcard"><h3>Islanded needs more energy, not more power</h3><p>Battery MWh is larger in B at every point; inverter MW is close in both, because the transient already runs islanded in both.</p></div>
+      <div class="pcard"><h3>Each reactor has its own best fraction</h3><p>The single units near the top of the range. NuScale at 7 or 9 halls, depending on what the cliff saves in storage against the refuelling shortfall an extra hall causes.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-id">G2</span><h2>Minimum storage at every point</h2><span class="sec-hrs">measured, 25 MW ladder</span></div>
+    <p class="sec-note">Grid-forming inverter from the scram ladder; flywheel from the training-surge and training-to-inference ladders with that inverter installed. Battery energy is the 0.5 C floor (2 h × inverter) at every point that has an inverter; no duty exceeds 30 MWh.</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Reactor</th><th>Halls → campus (fraction)</th><th>Inverter MW</th><th>Flywheel</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td>BWRX-300</td><td class="n">6 → 187.5 (63 %) · 7 → 218.7 · 8 → 250.0 · 9 → 281.2 · 10 → 312.5 (104 %)</td><td class="n"><b>200 · 250 · 275 · 300 · 300</b></td><td class="n">0</td><td>loses everything; 8 halls is the D-1 anchor</td></tr>
+        <tr><td>Natrium</td><td class="n">7 → 218.7 (63 %) · 8 · 9 · 10 · 11 → 343.7 (100 %)</td><td class="n"><b>225 · 200 · 200 · 175 · 175</b></td><td class="n">0</td><td>falls with campus size: the 20 ms deficit shed grows with it</td></tr>
+        <tr><td>NuScale</td><td class="n">6 → 187.5 (61 %) · 7 · 8 · 9 · 10 → 312.5 (101 %)</td><td class="n"><b>50 · 50 · 50 · 50 · 50</b></td><td class="n">0</td><td>flat; above 8 halls it is the training surge, not the scram, that needs it; thin over-frequency margin at 9–10</td></tr>
+      </tbody>
+    </table></div>
+    <div class="pred">
+      <div class="pcard"><h3>No flywheel once a former is installed &mdash; <i>revised by G5</i></h3><p>S1 and S6 pass at 0 MW of fast layer at all 15 points on G2&rsquo;s fixed basis. <b>The full sweep disagrees for S7a</b>: Natrium (6&ndash;9 halls) and NuScale (6&ndash;7) need a fast layer on top of the minimum inverter.</p></div>
+      <div class="pcard"><h3>Grid-following can't fix the surge</h3><p>NuScale with no former trips UFLS on S1 at every fast-layer size up to 150 MW. Capability, not capacity.</p></div>
+      <div class="pcard"><h3>Too small is worse than none</h3><p>A 25 MW former collapses at every NuScale and Natrium point where 0 MW does not. The specification has to name a floor.</p></div>
+      <div class="pcard"><h3>Prediction score</h3><p>NuScale cliff: half right (scram yes, overall no). BWRX linear: holds to 9 halls. Natrium: falsified, sign reversed. Energy: set by the C-rate floor in both architectures.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-id">OPEN</span><h2>Open for Nathan</h2></div>
+    <p class="sec-note">The three scoping questions were decided as G-6, G-7 and G-8. One question is open from G4, now with G5&rsquo;s evidence.</p>
+    <div class="qlist"><div class="q"><h3>Which campus size goes into the design?</h3><p>Track G recommends <b>NuScale at 9 halls (281 MW, 91 % of rating)</b> with a 50 MW grid-forming inverter, its 100 MWh and no flywheel: $208&ndash;249/MWh against $232&ndash;278 at 8 halls (A, ERCOT). Ten halls is $20/MWh cheaper again but above the rating with 33 mHz of UFLS margin &mdash; a margin policy, not a model output. Keeping 8 halls (the record) is also defensible.</p>
+      <p style="margin-top:8px"><b>G5 changes the evidence.</b> In the full sweep NuScale at 9 halls fails the black start (S4) with any storage, as it does at 8. Two designs pass all eight scenarios: <b>NuScale at 7 halls</b> (219 MW; 50 MW inverter + 42.5 MW flywheel; 79.8 A / 78.5 B; $288/MWh A, ERCOT) and <b>Natrium at 6&ndash;9 halls in A</b> (9 halls = 281 MW; 200 MW inverter + both fast layers; 78.4; $265/MWh), though Natrium fails the 24&ndash;72 h outage when islanded. The choice is between cost, architecture and how much a single S4 failure counts.</p>
+      <p style="margin-top:8px"><b>Rev H (7 Oct), the open-questions close-out, adds two inputs. Neither decides it.</b></p>
+      <ul style="margin:4px 0 0 18px">
+        <li><b>Repair-limited outages (F-m3):</b> the candidates move <b>+$0.1&ndash;0.8/MWh in A</b>. In B, NuScale moves +$3&ndash;6/MWh and Natrium +$45&ndash;95/MWh, which widens the case for NuScale if the campus islands.</li>
+        <li><b>Cold black start (F-bs):</b> S4 is a warm restart. From a dead campus, the restart order is reactor first, then the campus in blocks. NuScale&rsquo;s 50&nbsp;MW inverter can carry the reactor&rsquo;s startup load but not the campus, and that is enough. Architecture B needs <b>~16&ndash;20&nbsp;MW of black-start generation (~$18&ndash;50&nbsp;M)</b> for NuScale or Natrium.</li>
+      </ul></div></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-id">LOG</span><h2>Session log</h2></div>
+    <p class="log">5 Oct 2026 — Track G opened. Decisions G-1 to G-5 recorded, sweep points and pass criteria fixed, prediction written before any run. G1 scoped by search: 35 lines in four modules carry a 250 MW-specific value. Hours were not tracked for this session and are not reported.<br>5 Oct 2026 — G-6 (single-module trip), G-7 (above-rating points in both architectures, 15 points per architecture) and G-8 (load-follow) decided. No open questions remain; G1 is next.<br>5 Oct 2026 — <b>G1 closed.</b> Campus size is a parameter; the 8-hall model is the published one, proved structurally and on 24 fresh-ANDES runs; suite 26/26 with <code>campus_scale_identity</code>. First signal: at 10 halls the same NuScale campus trips UFLS stage 1 on the training surge. G2 next.<br>5 Oct 2026 — <b>G-9</b>: G2 becomes a size-ladder sweep; the catalogue runs at 6, 8 and 10 halls in G3. <b>G2 closed</b> the same day: anchor reproduced to the decimal, 277 runs, the minimum-storage table above. G3 next.<br>6 Oct 2026 — <b>G3 closed.</b> The catalogue at 6 and 10 halls in both architectures, 2,430 runs, zero errors; reactor order unchanged at every size; per-size combined dashboards built. G4 next.<br>6 Oct 2026 — <b>G4 and G-int closed; Track G complete.</b> Fill the reactor: recommended NuScale 9 halls, 50 MW former, no flywheel. The size to carry into the design is Nathan&rsquo;s.<br>6&ndash;7 Oct 2026 &mdash; <b>G-10 and G5.</b> The full run: 4,725 new runs at 6&ndash;11 halls in both architectures, the grid-forming option at every size, zero errors, suite 27/27. With an inverter Natrium leads grid-parallel; the G2 minimum needs a fast layer in the scenario of record; NuScale&rsquo;s largest zero-fail campus is 7 halls. Dashboards at all six sizes. <code>Track G/G5_results.md</code><br>7 Oct 2026 — Rev H: open-questions close-out on the project map (Rev 60). F-m3 and F-bs results were added to the campus-size question as inputs; the question stays open (Nathan: &ldquo;leave it open for now&rdquo;). No Track G figure changed.</p>
+  </section>
+
+  <p class="foot">Track G gate · Rev H · record: Track G/G0_scope_and_decisions.md · <button class="btn" id="reset" type="button">Reset ticks</button></p>
+</div>
+
+<script>
+(function(){
+  var KEY = 'trackG_gate_revG';
+  var SEED = ['t-g0','t-g1','t-g2','t-g3','t-g4','t-gint','t-g5'];
+  var HALL = 249.97 / 8;
+  var RX = [
+    {name:'NuScale VOYGR-4', mwe:308, halls:[6,7,8,9,10,11], keep:231, c:'--s-nu'},
+    {name:'BWRX-300', mwe:300, halls:[6,7,8,9,10,11], keep:0, c:'--s-bw'},
+    {name:'Natrium', mwe:345, halls:[6,7,8,9,10,11], keep:172.5, c:'--s-na'}
+  ];
+
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('input[type=checkbox][data-h]'));
+  var TOTAL = boxes.reduce(function(a,b){ return a + parseFloat(b.dataset.h); }, 0);
+  function fmt(x){ return (Math.round(x*100)/100).toString(); }
+  document.getElementById('btotal').textContent = fmt(TOTAL) + ' h';
+  document.getElementById('s-hrs').textContent = fmt(TOTAL) + ' h budget · ' + boxes.length + ' sub-steps';
+
+  function load(){
+    var st = null;
+    try{ var raw = localStorage.getItem(KEY); if(raw) st = JSON.parse(raw); }catch(e){}
+    if(st){ boxes.forEach(function(b){ b.checked = !!st[b.id]; }); }
+    else { SEED.forEach(function(id){ var el = document.getElementById(id); if(el) el.checked = true; }); }
+  }
+  function save(){
+    try{ var st = {}; boxes.forEach(function(b){ if(b.checked) st[b.id] = 1; }); localStorage.setItem(KEY, JSON.stringify(st)); }catch(e){}
+  }
+  function render(){
+    var done = 0, n = 0;
+    boxes.forEach(function(b){
+      b.closest('.row').classList.toggle('is-done', b.checked);
+      if(b.checked){ done += parseFloat(b.dataset.h); n++; }
+    });
+    var pct = TOTAL ? done / TOTAL * 100 : 0;
+    document.getElementById('pbar').style.width = pct.toFixed(1) + '%';
+    document.getElementById('pnum').textContent = fmt(done) + ' of ' + fmt(TOTAL) + ' h · ' + Math.round(pct) + '%';
+    document.getElementById('scount').textContent = n + ' of ' + boxes.length;
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', function(){ save(); render(); }); });
+  document.getElementById('reset').addEventListener('click', function(){
+    try{ localStorage.removeItem(KEY); }catch(e){}
+    boxes.forEach(function(b){ b.checked = false; });
+    save(); render();
+  });
+  load(); render();
+
+  /* ---------- sweep-point table, derived from the data ---------- */
+  var tb = document.querySelector('#ptable tbody'), inRange = 0;
+  RX.forEach(function(r){
+    var cells = r.halls.map(function(h){
+      var mw = h * HALL, f = mw / r.mwe;
+      if(f <= 1.0) inRange++;
+      var s = h + ' → ' + mw.toFixed(1) + ' (' + Math.round(f*100) + ' %)';
+      if(h === 8) return '<span class="anchor">' + s + '</span>';
+      if(f > 1.0) return '<span class="over">' + s + '</span>';
+      return s;
+    });
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td>' + r.name + '</td><td class="n">' + r.mwe + ' MWe</td><td class="n">' + cells.join(' · ') + '</td>';
+    tb.appendChild(tr);
+  });
+  document.getElementById('npts').textContent = inRange;
+
+  /* ---------- prediction chart: deficit vs fraction, one scale ---------- */
+  var svg = document.getElementById('pchart'), NS = 'http://www.w3.org/2000/svg';
+  var W = 720, H = 340, L = 58, R = 34, T = 16, B = 46;
+  var x0 = 50, x1 = 120, y0 = 0, y1 = 350;
+  function X(v){ return L + (v - x0) / (x1 - x0) * (W - L - R); }
+  function Y(v){ return H - B - (v - y0) / (y1 - y0) * (H - T - B); }
+  function el(tag, a, txt){ var e = document.createElementNS(NS, tag); for(var k in a) e.setAttribute(k, a[k]); if(txt != null) e.textContent = txt; svg.appendChild(e); return e; }
+  for(var v = 0; v <= 350; v += 50){
+    el('line', {x1:L, x2:W-R, y1:Y(v), y2:Y(v), 'class':'gl'});
+    el('text', {x:L-8, y:Y(v)+3.5, 'text-anchor':'end', 'class':'tk'}, v);
+  }
+  for(var p = 50; p <= 120; p += 10){
+    el('line', {x1:X(p), x2:X(p), y1:H-B, y2:H-B+5, 'class':'ax'});
+    el('text', {x:X(p), y:H-B+18, 'text-anchor':'middle', 'class':'tk'}, p + ' %');
+  }
+  el('line', {x1:X(100), x2:X(100), y1:T, y2:H-B, stroke:'var(--ink-3)', 'stroke-dasharray':'4 4', 'stroke-width':1});
+  el('text', {x:X(100)+5, y:T+10, 'class':'tk'}, 'reactor rating');
+  el('line', {x1:L, x2:W-R, y1:H-B, y2:H-B, 'class':'ax'});
+  el('text', {x:(L+W-R)/2, y:H-8, 'text-anchor':'middle', 'class':'at'}, 'campus peak ÷ reactor rating');
+  el('text', {x:14, y:(T+H-B)/2, 'text-anchor':'middle', 'class':'at', transform:'rotate(-90 14 ' + (T+H-B)/2 + ')'}, 'post-scram deficit, MW');
+  RX.forEach(function(r){
+    var col = 'var(' + r.c + ')';
+    var pts = r.halls.map(function(h){ var mw = h*HALL; return {h:h, f:mw/r.mwe*100, d:Math.max(0, mw - r.keep)}; });
+    var dIn = pts.filter(function(q){ return q.f <= 100.5; });
+    var dOut = pts.filter(function(q, i){ return q.f > 100.5 || (pts[i+1] && pts[i+1].f > 100.5); });
+    el('polyline', {points:dIn.map(function(q){ return X(q.f)+','+Y(q.d); }).join(' '), fill:'none', stroke:col, 'stroke-width':2});
+    if(dOut.length > 1) el('polyline', {points:dOut.map(function(q){ return X(q.f)+','+Y(q.d); }).join(' '), fill:'none', stroke:col, 'stroke-width':2, 'stroke-dasharray':'4 4'});
+    pts.forEach(function(q){
+      var c = el('circle', {cx:X(q.f), cy:Y(q.d), r:q.h === 8 ? 5.5 : 3.5, fill:q.h === 8 ? 'var(--surface)' : col, stroke:col, 'stroke-width':2});
+      var t = document.createElementNS(NS, 'title'); t.textContent = r.name + ' · ' + q.h + ' halls · ' + Math.round(q.f) + ' % · deficit ' + q.d.toFixed(1) + ' MW'; c.appendChild(t);
+    });
+  });
+  el('text', {x:X(60.5), y:Y(0)-10, 'class':'tk'}, 'NuScale: 0 MW to 7 halls');
+  el('text', {x:L+6, y:T+10, 'class':'tk'}, 'open circle = existing 250 MW campus');
+})();
+</script>

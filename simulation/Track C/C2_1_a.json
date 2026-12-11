@@ -1,0 +1,44 @@
+{
+ "physical_0": {
+  "retain": 0.0,
+  "nadir": 57.00054330079686,
+  "settle": 59.85027495534737,
+  "p_peak_pu": 1.6897318457853117,
+  "p_end_mw": 30.09597732303726,
+  "t_over_ilim_s": 0.0375,
+  "vmin": 0.7669506538109556,
+  "ufls_s1": true,
+  "ufls_s2": true,
+  "held": false,
+  "t_pmax_limited_s": 0.037,
+  "sec_bias": 0.1262
+ },
+ "physical_100": {
+  "retain": 100.0,
+  "nadir": 57.000544355160145,
+  "settle": 59.40876870629127,
+  "p_peak_pu": 1.6897318457853117,
+  "p_end_mw": 102.25618472122164,
+  "t_over_ilim_s": 0.0375,
+  "vmin": 0.7669506538109556,
+  "ufls_s1": true,
+  "ufls_s2": true,
+  "held": false,
+  "t_pmax_limited_s": 0.042,
+  "sec_bias": 0.1866
+ },
+ "physical_190": {
+  "retain": 190.0,
+  "nadir": 56.99667201736585,
+  "settle": 57.00000000399027,
+  "p_peak_pu": 1.6897318457853117,
+  "p_end_mw": 117.19203704279902,
+  "t_over_ilim_s": 0.5083333333333333,
+  "vmin": 0.7669506538109556,
+  "ufls_s1": true,
+  "ufls_s2": true,
+  "held": false,
+  "t_pmax_limited_s": 0.8,
+  "sec_bias": 0.328
+ }
+}

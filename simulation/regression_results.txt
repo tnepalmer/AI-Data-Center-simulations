@@ -1,0 +1,47 @@
+[PASS] feeder_sync: 5 ANDES 4->N branches matched, 5 feeders built, 7 transformers tap-consistent
+[PASS] load_model_sync: largest drift 0.01 MW (tol 0.25); all four copies agree with the constants
+[PASS] scenarios_not_inert: 8/8 scenarios route to a disturbance [S1:dyn(2), S2:s2, S3:dyn(2), S4:dyn(2), S5:dyn(1), S6:dyn(1), S7a:s7, S7b:s7]
+[PASS] dyn_cache_key: dyn.signature in cache key and discriminating (39d527f72c vs 4314ed3082)
+[PASS] storage_null: nadir with droop 57.953 vs without 47.332 Hz (diff 10.621, need > 0.3)
+[PASS] storage_bidirectional: S6 f_max 61.0712 Hz; storage fleet absorbs -75.46 MW (need <= -20); REECA1 Ipmin [np.float64(-0.3557), np.float64(-0.072)]
+[PASS] scram_cap: mech power @45 s = 17.4 MW vs 7% target 17.6 MW (err 0.3, need < 10)
+[PASS] sizing_sense: [shed pinned to 0 MW] nadir 75 MW fast 55.324 vs 150 MW fast 55.396 Hz (diff 0.073, need > 0.05)
+[PASS] wscc_anchor: textbook case stable=True, gen-2 first swing 83.4 deg (published ~85, accept 75-95)
+[PASS] sfr_anchor: step delivered 49.6 MW at v=0.9959 pu; ROCOF -0.741 vs -0.746 Hz/s (0.7%), settle -0.147 vs -0.144 Hz (1.9%), need both < 10%; M pinned at 10.4 [self-consistency + pin, NOT an external validation]
+[PASS] cb_grid_island: CB_GRID open 100% of the island window (need > 95), closed 100% before it (need > 95)
+[PASS] breaker_falsification: b6 forced to 0.80 pu (v_trip 0.90): CB_T4 opened=True, logged to cb_events=True; need both True
+[PASS] thermal_replica: E_trip=1.6900 (1.30 pu); 1.086pu x 60s -> E=1.0359 trip=False; 1.30pu x 24h -> E=1.6900 trip=False; 1.50pu -> trip=True at 4.0 min (need 3-5); end-to-end T6@1.60pu -> CB_T6 opened=True logged=True
+[PASS] alarm_not_trip: hard_cb_trip: 10/10 cases; T6@105% -> alarm=True CB_T6 open=False cb_tripped=False penalty=0.0 (need alarm=True, open=False, tripped=False, penalty=0); T6@160% -> alarm=True CB_T6 open=True cb_tripped=True penalty=30.0 (need 30.0)
+[PASS] scram_physics_sync: nuscale: survives, andes 231.0 MW vs dispatch 231.0 MW OK; bwrx300: trips, dispatch net -7.0 MW (need < 0), andes GENROU toggle=True; natrium: survives, andes 24.2 MW vs dispatch 24.2 MW OK
+[PASS] collapse_recorded: bwrx300: verdict=FAIL score=0.0 collapsed=True; natrium: verdict=FAIL score=27.4 collapsed=False
+[PASS] mv_voltage_sync: dispatch MV_KV = 34.5 (A2.1-a = 34.5); A2.x scripts agree; stray 13.8 kV MV literals: 0; built b4/b5 vn_kv = [34.5, 34.5]
+[PASS] load_model_zip: post-TDS.init p2p/p2i/p2z = (1.0, 0.0, 0.0) (declared (1.0, 0.0, 0.0)); differs from ANDES default (0,0,1): True; nadir Z=55.1512 <= I=55.2390 <= P=55.3238 (spread +0.1726 Hz, need monotonic and > 0.05)
+[PASS] shed_effective: scales with load: 70.8 MW at 250 -> 0.0 MW at 125; policy='postscram_deficit' gives 70.8 MW for natrium (A4-c-3 = 70.8 +- 3.0); A4-c-3 nuscale: nadir 59.6634, UFLS none (S2 never allowed, no UFLS allowed); A4-c-3 natrium: nadir 58.6278, UFLS ['UFLS_S1'] (S2 never allowed, S1 allowed); deficit policy responds to storage: 28.3 -> 0.0 MW on 30->70 MW nameplate (both must be > 0 and decreasing); grid-tied shed = 0.0 MW (need 0.0); const-Z: nadir 55.1512 -> 57.4535 (+2.3023 Hz); const-I: nadir 55.2390 -> 57.5828 (+2.3438 Hz); const-P: nadir 55.3238 -> 57.6464 (+2.3226 Hz); legacy equivalence: 57.453518 vs 57.453518 (|d|=0.00e+00, need < 1e-6); horizon-aware credits: shed 70.85 MW at 115 min and 70.85 MW at 120 min (both must be 70.8, on the INSTANTANEOUS 24.15 MW floor + the 155 MW tap); 214.48 MW at 24 h = 250 - 0.00 (decay heat worth ZERO sustained, A-W5-i) - 35.52 (TES horizon average, A-W5-d/g); the 143.63 MW difference decomposes exactly into 119.48 MW of lost TES credit + 24.15 MW of decay-heat floor; tap knee 5.50 h
+[PASS] metric_budgets: 24 stored runs: all 24 terms within budget
+[PASS] solver_step_effective: requested 0.008333 s, trace spacing = 0.008333 s (old code would give 0.033333 s)
+[PASS] island_freq_discriminates: BusFreq moves 0.0070 Hz on a 25 MW step with the machine out; GENROU.omega moves 2.13e-14 Hz — ratio 3.3e+11 (need BusFreq, >1e-3 Hz, ratio >1e3)
+[PASS] grid_forming_null: grid-FORMING island survives: True; grid-FOLLOWING null arm survives: False (need True / False -- if both match, the former is inert)
+[PASS] tie_credit_arch: arm B c=0 at all 4 regions; 'none' gives 0; Natrium S7b 30.8 -> 94.7 at ERCOT (c=0.9956); NuScale 100.0 -> 100.0 (unmoved); 3 sweep-of-record S7b records carry ERCOT, 0 arm-B records carry c=0
+[PASS] relay_events_charged: synthetic event charged, A4E=0 inert-tested; 24 stored records consistent; 5 transient runs in the sweep of record carry a charged relay operation
+[PASS] campus_scale_identity: 8 halls = published (8/8 scenarios untouched); at 10 halls 8 scenarios x1.25, 4 ANDES branches and T4-T7 + 4 feeders scaled, reactor side untouched, cache tag h10; restored exactly
+[PASS] gfm_option_switch: OFF: switch None, 1755 parameter arrays identical to pre-G5 (3 reactors x 2 shunt sets); ON: 150 MW REGF1 + island meters, shed at t0+20 ms, step 1/240 effective, island signal, peak recorded; OFF shed at t0+200 ms; pipeline clears the switch
+
+27/27 PASS — suite run 2026-10-07 (open-questions close-out), one contiguous process.
+Linux, CPython 3.11, andes 1.10.1, pandapower 3.5.5. Log: Track A/logs_regression_20261007.log.
+Since 2026-10-01 (25/25): two checks added by Track G, campus_scale_identity (G1) and
+gfm_option_switch (G5). Against the 2026-10-01 run:
+  * shed_effective: A4-c-3 nuscale nadir 59.6635 -> 59.6634 Hz (0.1 mHz, the same platform
+    rounding seen on 2026-09-24). Every other figure identical.
+  * metric_budgets, tie_credit_arch, relay_events_charged read the STORED run records. This
+    session's store holds 24 records (the 1 Oct device store holds 648 / 1863), so their counts
+    are smaller; all three pass on what is there. The full-store pass is the 2026-10-01 run on the
+    device and nothing in the stores has changed since.
+  * The other 20 lines are identical.
+Run after the A4-e reconciliation made the dispatch-layer UFLS shed fractions a named tunable
+(smr_bess_sim_v13.UFLS_DISPATCH_SHED = (0.07, 0.14)): default behaviour identical, confirmed by
+this run (shed_effective, collapse_recorded and relay_events_charged unchanged).
+
+History: 22/22 on 2026-09-17 (C2-int) and 2026-09-24 (Windows 11, Python 3.14.2 — only the
+A4-c-3 nuscale nadir moved, 59.6635 -> 59.6634 Hz); 23/23 on 2026-09-27 (A2.6-d added
+alarm_not_trip); 24/24 on 2026-09-28 (F-11 added tie_credit_arch); 25/25 on 2026-10-01
+(A4-e added relay_events_charged); 27/27 on 2026-10-07.

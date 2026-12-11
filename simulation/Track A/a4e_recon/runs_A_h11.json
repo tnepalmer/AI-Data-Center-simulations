@@ -1,0 +1,332 @@
+[
+ {
+  "combo": 48,
+  "scenario": "S1: AI Training Surge",
+  "stored": 29.8,
+  "stored_verdict": "FAIL",
+  "base": {
+   "score": 29.8,
+   "verdict": "FAIL",
+   "raw": 59.8,
+   "unmet_mwh": 0.01,
+   "stages": [
+    "CB_T2_THERMAL_ALARM (T2 winding E=1.005 > 1.00, K=104.6%)",
+    "UFLS_S1"
+   ]
+  },
+  "recon": {
+   "score": 29.8,
+   "verdict": "FAIL",
+   "raw": 59.8,
+   "unmet_mwh": 0.01,
+   "stages": [
+    "CB_T2_THERMAL_ALARM (T2 winding E=1.005 > 1.00, K=104.6%)",
+    "UFLS_S1"
+   ]
+  }
+ },
+ {
+  "combo": 61,
+  "scenario": "S1: AI Training Surge",
+  "stored": 29.7,
+  "stored_verdict": "FAIL",
+  "base": {
+   "score": 29.7,
+   "verdict": "FAIL",
+   "raw": 59.7,
+   "unmet_mwh": 0.0,
+   "stages": [
+    "UFLS_S1"
+   ]
+  },
+  "recon": {
+   "score": 29.7,
+   "verdict": "FAIL",
+   "raw": 59.7,
+   "unmet_mwh": 0.0,
+   "stages": [
+    "UFLS_S1"
+   ]
+  }
+ },
+ {
+  "combo": 26,
+  "scenario": "S1: AI Training Surge",
+  "stored": 12.9,
+  "stored_verdict": "FAIL",
+  "base": {
+   "score": 12.9,
+   "verdict": "FAIL",
+   "raw": 42.9,
+   "unmet_mwh": 14.37,
+   "stages": [
+    "CB_T2_THERMAL_ALARM (T2 winding E=1.003 > 1.00, K=102.2%)",
+    "UFLS_S1"
+   ]
+  },
+  "recon": {
+   "score": 12.9,
+   "verdict": "FAIL",
+   "raw": 42.9,
+   "unmet_mwh": 14.37,
+   "stages": [
+    "CB_T2_THERMAL_ALARM (T2 winding E=1.003 > 1.00, K=102.2%)",
+    "UFLS_S1"
+   ]
+  }
+ },
+ {
+  "combo": 48,
+  "scenario": "S4: Black Start",
+  "stored": 37.6,
+  "stored_verdict": "FAIL",
+  "base": {
+   "score": 37.6,
+   "verdict": "FAIL",
+   "raw": 67.6,
+   "unmet_mwh": 0.01,
+   "stages": [
+    "UFLS_S1",
+    "UFLS_S2"
+   ]
+  },
+  "recon": {
+   "score": 37.6,
+   "verdict": "FAIL",
+   "raw": 67.6,
+   "unmet_mwh": 0.01,
+   "stages": [
+    "UFLS_S1",
+    "UFLS_S2"
+   ]
+  }
+ },
+ {
+  "combo": 66,
+  "scenario": "S4: Black Start",
+  "stored": 41.0,
+  "stored_verdict": "FAIL",
+  "base": {
+   "score": 41.0,
+   "verdict": "FAIL",
+   "raw": 71.0,
+   "unmet_mwh": 0.0,
+   "stages": [
+    "UFLS_S1"
+   ]
+  },
+  "recon": {
+   "score": 41.0,
+   "verdict": "FAIL",
+   "raw": 71.0,
+   "unmet_mwh": 0.0,
+   "stages": [
+    "UFLS_S1"
+   ]
+  }
+ },
+ {
+  "combo": 18,
+  "scenario": "S4: Black Start",
+  "stored": 39.1,
+  "stored_verdict": "FAIL",
+  "base": {
+   "score": 39.1,
+   "verdict": "FAIL",
+   "raw": 69.1,
+   "unmet_mwh": 0.0,
+   "stages": [
+    "UFLS_S1"
+   ]
+  },
+  "recon": {
+   "score": 39.1,
+   "verdict": "FAIL",
+   "raw": 69.1,
+   "unmet_mwh": 0.0,
+   "stages": [
+    "UFLS_S1"
+   ]
+  }
+ },
+ {
+  "combo": 40,
+  "scenario": "S7a: Prompt Restart (cause known)",
+  "stored": 0.0,
+  "stored_verdict": "FAIL",
+  "base": {
+   "score": 0.0,
+   "verdict": "FAIL",
+   "raw": 30.1,
+   "unmet_mwh": 566.14,
+   "stages": [
+    "CB_T2_THERMAL_ALARM (T2 winding E=1.049 > 1.00, K=102.4%)",
+    "UFLS_S1",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "GEN_TRIP"
+   ]
+  },
+  "recon": {
+   "score": 0.0,
+   "verdict": "FAIL",
+   "raw": 29.8,
+   "unmet_mwh": 494.87,
+   "stages": [
+    "CB_T2_THERMAL_ALARM (T2 winding E=1.049 > 1.00, K=102.4%)",
+    "UFLS_S1",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2",
+    "UFLS_S2"
+   ]
+  }
+ },
+ {
+  "combo": 76,
+  "scenario": "S7a: Prompt Restart (cause known)",
+  "stored": 0.0,
+  "stored_verdict": "FAIL",
+  "base": {
+   "score": 0.0,
+   "verdict": "FAIL",
+   "raw": 28.1,
+   "unmet_mwh": 136.72,
+   "stages": [
+    "CB_T6_THERMAL_ALARM (T6 winding E=1.020 > 1.00, K=106.5%)",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1"
+   ]
+  },
+  "recon": {
+   "score": 0.0,
+   "verdict": "FAIL",
+   "raw": 28.5,
+   "unmet_mwh": 121.04,
+   "stages": [
+    "CB_T6_THERMAL_ALARM (T6 winding E=1.020 > 1.00, K=106.5%)",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1",
+    "UFLS_S1"
+   ]
+  }
+ },
+ {
+  "combo": 26,
+  "scenario": "S7a: Prompt Restart (cause known)",
+  "stored": 6.5,
+  "stored_verdict": "FAIL",
+  "base": {
+   "score": 6.5,
+   "verdict": "FAIL",
+   "raw": 36.5,
+   "unmet_mwh": 44.37,
+   "stages": [
+    "CB_T2_THERMAL_ALARM (T2 winding E=1.014 > 1.00, K=100.7%)",
+    "CB_T6_THERMAL_ALARM (T6 winding E=1.004 > 1.00, K=100.2%)",
+    "UFLS_S1",
+    "UFLS_S1"
+   ]
+  },
+  "recon": {
+   "score": 6.6,
+   "verdict": "FAIL",
+   "raw": 36.6,
+   "unmet_mwh": 43.36,
+   "stages": [
+    "CB_T2_THERMAL_ALARM (T2 winding E=1.014 > 1.00, K=100.7%)",
+    "CB_T6_THERMAL_ALARM (T6 winding E=1.004 > 1.00, K=100.2%)",
+    "UFLS_S1",
+    "UFLS_S1"
+   ]
+  }
+ }
+]

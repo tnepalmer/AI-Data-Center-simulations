@@ -1,0 +1,18 @@
+{
+ "0.0": {
+  "outcome": "collapse",
+  "t_end": 0.72
+ },
+ "0.01": {
+  "outcome": "collapse",
+  "t_end": 1.1
+ },
+ "0.03": {
+  "outcome": "collapse",
+  "t_end": 10.03
+ },
+ "0.06": {
+  "outcome": "collapse",
+  "t_end": 10.02
+ }
+}

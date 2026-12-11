@@ -1,0 +1,596 @@
+{
+ "NuScale VOYGR 4\u00d777 MWe  [PWR]": {
+  "reactor": "NuScale VOYGR\n4\u00d777 MWe  [PWR]",
+  "bess_units": 1,
+  "bess_usable_mwh": 315.27,
+  "tes_usable_mwh": 0.0,
+  "tes_max_mw": 0.0,
+  "tes_hours_at_full_tap": null,
+  "scram_floor_mw": 231.0,
+  "scram_floor_kind": "module_availability",
+  "house_load_mw": null,
+  "house_load_modelled": false,
+  "house_load_note": "station service never sourced for this reactor; firm output below is optimistic by that amount",
+  "horizons_h": [
+   24.0,
+   48.0,
+   72.0
+  ],
+  "horizon_is_a_range_not_a_point": true,
+  "horizon_lower_bound_provenance": "UNSOURCED (F0-a 5.2)",
+  "branches": {
+   "independent": {
+    "firm_mw": 231.0,
+    "firm_basis": "module availability",
+    "store_mwh": 315.27,
+    "demands": {
+     "held_fabric": {
+      "demand_mw": 18.4,
+      "sustained_deficit_mw": 0.0,
+      "required_import_or_backup_mw": 0.0,
+      "storage_hours_at_deficit": null,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 244.14
+       },
+       "48h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 237.57
+       },
+       "72h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 235.38
+       }
+      }
+     },
+     "reduced_ops": {
+      "demand_mw": 192.38,
+      "sustained_deficit_mw": 0.0,
+      "required_import_or_backup_mw": 0.0,
+      "storage_hours_at_deficit": null,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 244.14
+       },
+       "48h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 237.57
+       },
+       "72h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 235.38
+       }
+      }
+     },
+     "full_campus": {
+      "demand_mw": 250.0,
+      "sustained_deficit_mw": 19.0,
+      "required_import_or_backup_mw": 19.0,
+      "storage_hours_at_deficit": 16.593,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 456.0,
+        "unserved_mwh": 140.7,
+        "storage_covers": false,
+        "sustainable_load_mw": 244.14
+       },
+       "48h": {
+        "energy_needed_mwh": 912.0,
+        "unserved_mwh": 596.7,
+        "storage_covers": false,
+        "sustainable_load_mw": 237.57
+       },
+       "72h": {
+        "energy_needed_mwh": 1368.0,
+        "unserved_mwh": 1052.7,
+        "storage_covers": false,
+        "sustainable_load_mw": 235.38
+       }
+      }
+     }
+    }
+   },
+   "common_cause": {
+    "firm_mw": 0.0,
+    "firm_basis": "module availability",
+    "store_mwh": 315.27,
+    "demands": {
+     "held_fabric": {
+      "demand_mw": 18.4,
+      "sustained_deficit_mw": 18.4,
+      "required_import_or_backup_mw": 18.4,
+      "storage_hours_at_deficit": 17.134,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 441.6,
+        "unserved_mwh": 126.3,
+        "storage_covers": false,
+        "sustainable_load_mw": 13.14
+       },
+       "48h": {
+        "energy_needed_mwh": 883.2,
+        "unserved_mwh": 567.9,
+        "storage_covers": false,
+        "sustainable_load_mw": 6.57
+       },
+       "72h": {
+        "energy_needed_mwh": 1324.8,
+        "unserved_mwh": 1009.5,
+        "storage_covers": false,
+        "sustainable_load_mw": 4.38
+       }
+      }
+     },
+     "reduced_ops": {
+      "demand_mw": 192.38,
+      "sustained_deficit_mw": 192.38,
+      "required_import_or_backup_mw": 192.38,
+      "storage_hours_at_deficit": 1.639,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 4617.0,
+        "unserved_mwh": 4301.8,
+        "storage_covers": false,
+        "sustainable_load_mw": 13.14
+       },
+       "48h": {
+        "energy_needed_mwh": 9234.1,
+        "unserved_mwh": 8918.8,
+        "storage_covers": false,
+        "sustainable_load_mw": 6.57
+       },
+       "72h": {
+        "energy_needed_mwh": 13851.1,
+        "unserved_mwh": 13535.9,
+        "storage_covers": false,
+        "sustainable_load_mw": 4.38
+       }
+      }
+     },
+     "full_campus": {
+      "demand_mw": 250.0,
+      "sustained_deficit_mw": 250.0,
+      "required_import_or_backup_mw": 250.0,
+      "storage_hours_at_deficit": 1.261,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 6000.0,
+        "unserved_mwh": 5684.7,
+        "storage_covers": false,
+        "sustainable_load_mw": 13.14
+       },
+       "48h": {
+        "energy_needed_mwh": 12000.0,
+        "unserved_mwh": 11684.7,
+        "storage_covers": false,
+        "sustainable_load_mw": 6.57
+       },
+       "72h": {
+        "energy_needed_mwh": 18000.0,
+        "unserved_mwh": 17684.7,
+        "storage_covers": false,
+        "sustainable_load_mw": 4.38
+       }
+      }
+     }
+    }
+   }
+  },
+  "tes_credit_vs_horizon_average": null,
+  "bess_covers_shortest_horizon_full_campus": false
+ },
+ "GE Vernova BWRX-300 300 MWe  [BWR]": {
+  "reactor": "GE Vernova BWRX-300\n300 MWe  [BWR]",
+  "bess_units": 1,
+  "bess_usable_mwh": 315.27,
+  "tes_usable_mwh": 0.0,
+  "tes_max_mw": 0.0,
+  "tes_hours_at_full_tap": null,
+  "scram_floor_mw": 0.0,
+  "scram_floor_kind": "decay_heat",
+  "house_load_mw": 7.0,
+  "house_load_modelled": true,
+  "house_load_note": null,
+  "horizons_h": [
+   24.0,
+   48.0,
+   72.0
+  ],
+  "horizon_is_a_range_not_a_point": true,
+  "horizon_lower_bound_provenance": "UNSOURCED (F0-a 5.2)",
+  "branches": {
+   "independent": {
+    "firm_mw": -7.0,
+    "firm_basis": "decay heat",
+    "store_mwh": 315.27,
+    "demands": {
+     "held_fabric": {
+      "demand_mw": 18.4,
+      "sustained_deficit_mw": 25.4,
+      "required_import_or_backup_mw": 25.4,
+      "storage_hours_at_deficit": 12.412,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 609.6,
+        "unserved_mwh": 294.3,
+        "storage_covers": false,
+        "sustainable_load_mw": 6.14
+       },
+       "48h": {
+        "energy_needed_mwh": 1219.2,
+        "unserved_mwh": 903.9,
+        "storage_covers": false,
+        "sustainable_load_mw": -0.43
+       },
+       "72h": {
+        "energy_needed_mwh": 1828.8,
+        "unserved_mwh": 1513.5,
+        "storage_covers": false,
+        "sustainable_load_mw": -2.62
+       }
+      }
+     },
+     "reduced_ops": {
+      "demand_mw": 192.38,
+      "sustained_deficit_mw": 199.38,
+      "required_import_or_backup_mw": 199.38,
+      "storage_hours_at_deficit": 1.581,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 4785.0,
+        "unserved_mwh": 4469.8,
+        "storage_covers": false,
+        "sustainable_load_mw": 6.14
+       },
+       "48h": {
+        "energy_needed_mwh": 9570.1,
+        "unserved_mwh": 9254.8,
+        "storage_covers": false,
+        "sustainable_load_mw": -0.43
+       },
+       "72h": {
+        "energy_needed_mwh": 14355.1,
+        "unserved_mwh": 14039.9,
+        "storage_covers": false,
+        "sustainable_load_mw": -2.62
+       }
+      }
+     },
+     "full_campus": {
+      "demand_mw": 250.0,
+      "sustained_deficit_mw": 257.0,
+      "required_import_or_backup_mw": 257.0,
+      "storage_hours_at_deficit": 1.227,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 6168.0,
+        "unserved_mwh": 5852.7,
+        "storage_covers": false,
+        "sustainable_load_mw": 6.14
+       },
+       "48h": {
+        "energy_needed_mwh": 12336.0,
+        "unserved_mwh": 12020.7,
+        "storage_covers": false,
+        "sustainable_load_mw": -0.43
+       },
+       "72h": {
+        "energy_needed_mwh": 18504.0,
+        "unserved_mwh": 18188.7,
+        "storage_covers": false,
+        "sustainable_load_mw": -2.62
+       }
+      }
+     }
+    }
+   },
+   "common_cause": {
+    "firm_mw": -7.0,
+    "firm_basis": "decay heat",
+    "store_mwh": 315.27,
+    "demands": {
+     "held_fabric": {
+      "demand_mw": 18.4,
+      "sustained_deficit_mw": 25.4,
+      "required_import_or_backup_mw": 25.4,
+      "storage_hours_at_deficit": 12.412,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 609.6,
+        "unserved_mwh": 294.3,
+        "storage_covers": false,
+        "sustainable_load_mw": 6.14
+       },
+       "48h": {
+        "energy_needed_mwh": 1219.2,
+        "unserved_mwh": 903.9,
+        "storage_covers": false,
+        "sustainable_load_mw": -0.43
+       },
+       "72h": {
+        "energy_needed_mwh": 1828.8,
+        "unserved_mwh": 1513.5,
+        "storage_covers": false,
+        "sustainable_load_mw": -2.62
+       }
+      }
+     },
+     "reduced_ops": {
+      "demand_mw": 192.38,
+      "sustained_deficit_mw": 199.38,
+      "required_import_or_backup_mw": 199.38,
+      "storage_hours_at_deficit": 1.581,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 4785.0,
+        "unserved_mwh": 4469.8,
+        "storage_covers": false,
+        "sustainable_load_mw": 6.14
+       },
+       "48h": {
+        "energy_needed_mwh": 9570.1,
+        "unserved_mwh": 9254.8,
+        "storage_covers": false,
+        "sustainable_load_mw": -0.43
+       },
+       "72h": {
+        "energy_needed_mwh": 14355.1,
+        "unserved_mwh": 14039.9,
+        "storage_covers": false,
+        "sustainable_load_mw": -2.62
+       }
+      }
+     },
+     "full_campus": {
+      "demand_mw": 250.0,
+      "sustained_deficit_mw": 257.0,
+      "required_import_or_backup_mw": 257.0,
+      "storage_hours_at_deficit": 1.227,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 6168.0,
+        "unserved_mwh": 5852.7,
+        "storage_covers": false,
+        "sustainable_load_mw": 6.14
+       },
+       "48h": {
+        "energy_needed_mwh": 12336.0,
+        "unserved_mwh": 12020.7,
+        "storage_covers": false,
+        "sustainable_load_mw": -0.43
+       },
+       "72h": {
+        "energy_needed_mwh": 18504.0,
+        "unserved_mwh": 18188.7,
+        "storage_covers": false,
+        "sustainable_load_mw": -2.62
+       }
+      }
+     }
+    }
+   }
+  },
+  "tes_credit_vs_horizon_average": null,
+  "bess_covers_shortest_horizon_full_campus": false
+ },
+ "TerraPower Natrium 345+155 MWe  [SFR+TES]": {
+  "reactor": "TerraPower Natrium\n345+155 MWe  [SFR+TES]",
+  "bess_units": 1,
+  "bess_usable_mwh": 315.27,
+  "tes_usable_mwh": 511.5,
+  "tes_max_mw": 155.0,
+  "tes_hours_at_full_tap": 3.3,
+  "scram_floor_mw": 24.15,
+  "scram_floor_kind": "decay_heat",
+  "house_load_mw": null,
+  "house_load_modelled": false,
+  "house_load_note": "station service never sourced for this reactor; firm output below is optimistic by that amount",
+  "horizons_h": [
+   24.0,
+   48.0,
+   72.0
+  ],
+  "horizon_is_a_range_not_a_point": true,
+  "horizon_lower_bound_provenance": "UNSOURCED (F0-a 5.2)",
+  "branches": {
+   "independent": {
+    "firm_mw": 24.15,
+    "firm_basis": "decay heat",
+    "store_mwh": 826.77,
+    "demands": {
+     "held_fabric": {
+      "demand_mw": 18.4,
+      "sustained_deficit_mw": 0.0,
+      "required_import_or_backup_mw": 0.0,
+      "storage_hours_at_deficit": null,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 58.6
+       },
+       "48h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 41.37
+       },
+       "72h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 35.63
+       }
+      }
+     },
+     "reduced_ops": {
+      "demand_mw": 192.38,
+      "sustained_deficit_mw": 168.23,
+      "required_import_or_backup_mw": 168.23,
+      "storage_hours_at_deficit": 4.915,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 4037.4,
+        "unserved_mwh": 3210.7,
+        "storage_covers": false,
+        "sustainable_load_mw": 58.6
+       },
+       "48h": {
+        "energy_needed_mwh": 8074.9,
+        "unserved_mwh": 7248.1,
+        "storage_covers": false,
+        "sustainable_load_mw": 41.37
+       },
+       "72h": {
+        "energy_needed_mwh": 12112.3,
+        "unserved_mwh": 11285.6,
+        "storage_covers": false,
+        "sustainable_load_mw": 35.63
+       }
+      }
+     },
+     "full_campus": {
+      "demand_mw": 250.0,
+      "sustained_deficit_mw": 225.85,
+      "required_import_or_backup_mw": 225.85,
+      "storage_hours_at_deficit": 3.661,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 5420.4,
+        "unserved_mwh": 4593.6,
+        "storage_covers": false,
+        "sustainable_load_mw": 58.6
+       },
+       "48h": {
+        "energy_needed_mwh": 10840.8,
+        "unserved_mwh": 10014.0,
+        "storage_covers": false,
+        "sustainable_load_mw": 41.37
+       },
+       "72h": {
+        "energy_needed_mwh": 16261.2,
+        "unserved_mwh": 15434.4,
+        "storage_covers": false,
+        "sustainable_load_mw": 35.63
+       }
+      }
+     }
+    }
+   },
+   "common_cause": {
+    "firm_mw": 24.15,
+    "firm_basis": "decay heat",
+    "store_mwh": 826.77,
+    "demands": {
+     "held_fabric": {
+      "demand_mw": 18.4,
+      "sustained_deficit_mw": 0.0,
+      "required_import_or_backup_mw": 0.0,
+      "storage_hours_at_deficit": null,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 58.6
+       },
+       "48h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 41.37
+       },
+       "72h": {
+        "energy_needed_mwh": 0.0,
+        "unserved_mwh": 0.0,
+        "storage_covers": true,
+        "sustainable_load_mw": 35.63
+       }
+      }
+     },
+     "reduced_ops": {
+      "demand_mw": 192.38,
+      "sustained_deficit_mw": 168.23,
+      "required_import_or_backup_mw": 168.23,
+      "storage_hours_at_deficit": 4.915,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 4037.4,
+        "unserved_mwh": 3210.7,
+        "storage_covers": false,
+        "sustainable_load_mw": 58.6
+       },
+       "48h": {
+        "energy_needed_mwh": 8074.9,
+        "unserved_mwh": 7248.1,
+        "storage_covers": false,
+        "sustainable_load_mw": 41.37
+       },
+       "72h": {
+        "energy_needed_mwh": 12112.3,
+        "unserved_mwh": 11285.6,
+        "storage_covers": false,
+        "sustainable_load_mw": 35.63
+       }
+      }
+     },
+     "full_campus": {
+      "demand_mw": 250.0,
+      "sustained_deficit_mw": 225.85,
+      "required_import_or_backup_mw": 225.85,
+      "storage_hours_at_deficit": 3.661,
+      "per_horizon": {
+       "24h": {
+        "energy_needed_mwh": 5420.4,
+        "unserved_mwh": 4593.6,
+        "storage_covers": false,
+        "sustainable_load_mw": 58.6
+       },
+       "48h": {
+        "energy_needed_mwh": 10840.8,
+        "unserved_mwh": 10014.0,
+        "storage_covers": false,
+        "sustainable_load_mw": 41.37
+       },
+       "72h": {
+        "energy_needed_mwh": 16261.2,
+        "unserved_mwh": 15434.4,
+        "storage_covers": false,
+        "sustainable_load_mw": 35.63
+       }
+      }
+     }
+    }
+   }
+  },
+  "tes_credit_vs_horizon_average": {
+   "credited_as_firm_by_shed_policy_mw": 155.0,
+   "horizon_average_mw": {
+    "24h": 21.31,
+    "48h": 10.66,
+    "72h": 7.1
+   },
+   "overstatement_factor": {
+    "24h": 7.3,
+    "48h": 14.5,
+    "72h": 21.8
+   }
+  },
+  "bess_covers_shortest_horizon_full_campus": false
+ }
+}

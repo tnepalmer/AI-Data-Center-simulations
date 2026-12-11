@@ -1,0 +1,1160 @@
+{
+ "nuscale|real": {
+  "rows": {
+   "3": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.873",
+    "f_max_hz": "60.177",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -2.0,
+    "stops": []
+   },
+   "6": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.753",
+    "f_max_hz": "60.339",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -6.0,
+    "stops": []
+   },
+   "9": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.625",
+    "f_max_hz": "60.498",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -9.0,
+    "stops": []
+   },
+   "12": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.495",
+    "f_max_hz": "60.653",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -11.0,
+    "stops": []
+   },
+   "15": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.366",
+    "f_max_hz": "60.804",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": 33.0,
+    "stops": []
+   },
+   "18": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on"
+    ],
+    "nadir_hz": "59.237",
+    "f_max_hz": "60.95",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_off",
+      "-0.0478",
+      "60.817",
+      "0.04"
+     ]
+    ]
+   },
+   "24": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on"
+    ],
+    "nadir_hz": "58.976",
+    "f_max_hz": "61.223",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_off",
+      "-0.1478",
+      "60.817",
+      "0.04"
+     ]
+    ]
+   },
+   "30": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.8671",
+      "59.78",
+      "1.173"
+     ],
+     [
+      "dip_off",
+      "-0.2478",
+      "60.817",
+      "0.04"
+     ],
+     [
+      "dip_on_h480",
+      "0.8546",
+      "59.572",
+      "1.171"
+     ]
+    ]
+   },
+   "36": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.6545",
+      "60.709",
+      "1.145"
+     ],
+     [
+      "dip_off",
+      "-0.3478",
+      "60.817",
+      "0.04"
+     ],
+     [
+      "dip_on_h480",
+      "0.6534",
+      "60.59",
+      "1.144"
+     ]
+    ]
+   }
+  },
+  "last_stable": 24,
+  "first_unstable": null,
+  "unresolved": [
+   30,
+   36
+  ],
+  "no_ufls1_up_to": 15
+ },
+ "nuscale|placeholder": {
+  "rows": {
+   "3": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.882",
+    "f_max_hz": "60.156",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": 2.0,
+    "stops": []
+   },
+   "6": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.761",
+    "f_max_hz": "60.317",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": 1.0,
+    "stops": []
+   },
+   "9": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.633",
+    "f_max_hz": "60.476",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -1.0,
+    "stops": []
+   },
+   "12": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.491",
+    "f_max_hz": "60.632",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -14.0,
+    "stops": []
+   },
+   "15": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.361",
+    "f_max_hz": "60.782",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -14.0,
+    "stops": []
+   },
+   "18": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.197",
+    "f_max_hz": "60.928",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -31.0,
+    "stops": []
+   },
+   "24": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.8367",
+      "60.275",
+      "1.155"
+     ],
+     [
+      "dip_off",
+      "-0.0948",
+      "60.951",
+      "0.052"
+     ],
+     [
+      "dip_on_h480",
+      "0.8351",
+      "59.628",
+      "1.155"
+     ]
+    ]
+   },
+   "30": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.7304",
+      "60.498",
+      "1.129"
+     ],
+     [
+      "dip_off",
+      "-0.1948",
+      "60.951",
+      "0.052"
+     ],
+     [
+      "dip_on_h480",
+      "0.7314",
+      "60.352",
+      "1.129"
+     ]
+    ]
+   },
+   "36": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.7033",
+      "60.592",
+      "1.118"
+     ],
+     [
+      "dip_off",
+      "-0.2948",
+      "60.951",
+      "0.052"
+     ],
+     [
+      "dip_on_h480",
+      "0.7029",
+      "60.484",
+      "1.118"
+     ]
+    ]
+   }
+  },
+  "last_stable": 18,
+  "first_unstable": null,
+  "unresolved": [
+   24,
+   30,
+   36
+  ],
+  "no_ufls1_up_to": 15
+ },
+ "natrium|real": {
+  "rows": {
+   "3": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.872",
+    "f_max_hz": "60.177",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -2.0,
+    "stops": []
+   },
+   "6": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_off"
+    ],
+    "nadir_hz": "59.755",
+    "f_max_hz": "60.344",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.0",
+      "60.338",
+      "0.051"
+     ],
+     [
+      "dip_on_h480",
+      "0.0",
+      "60.33",
+      "0.051"
+     ]
+    ]
+   },
+   "9": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.619",
+    "f_max_hz": "60.497",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -10.0,
+    "stops": []
+   },
+   "12": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.489",
+    "f_max_hz": "60.651",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -12.0,
+    "stops": []
+   },
+   "15": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.359",
+    "f_max_hz": "60.8",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -13.0,
+    "stops": []
+   },
+   "18": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.229",
+    "f_max_hz": "60.943",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -13.0,
+    "stops": []
+   },
+   "24": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on"
+    ],
+    "nadir_hz": "58.971",
+    "f_max_hz": "61.208",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_off",
+      "-0.043",
+      "61.123",
+      "0.044"
+     ]
+    ]
+   },
+   "30": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on"
+    ],
+    "nadir_hz": "58.716",
+    "f_max_hz": "61.44",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_off",
+      "-0.143",
+      "61.123",
+      "0.044"
+     ]
+    ]
+   },
+   "36": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on"
+    ],
+    "nadir_hz": "59.147",
+    "f_max_hz": "61.636",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "True",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_off",
+      "-0.243",
+      "61.123",
+      "0.044"
+     ]
+    ]
+   }
+  },
+  "last_stable": 36,
+  "first_unstable": null,
+  "unresolved": [],
+  "no_ufls1_up_to": 15
+ },
+ "natrium|placeholder": {
+  "rows": {
+   "3": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.882",
+    "f_max_hz": "60.156",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": 2.0,
+    "stops": []
+   },
+   "6": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.759",
+    "f_max_hz": "60.318",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": 1.0,
+    "stops": []
+   },
+   "9": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.63",
+    "f_max_hz": "60.476",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -1.0,
+    "stops": []
+   },
+   "12": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.5",
+    "f_max_hz": "60.63",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -2.0,
+    "stops": []
+   },
+   "15": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.371",
+    "f_max_hz": "60.779",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -1.0,
+    "stops": []
+   },
+   "18": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.241",
+    "f_max_hz": "60.923",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": 0.0,
+    "stops": []
+   },
+   "24": {
+    "verdict": "UNRESOLVED",
+    "why": "post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "1.634",
+      "59.543",
+      "1.199"
+     ],
+     [
+      "dip_off",
+      "1.7585",
+      "59.647",
+      "1.199"
+     ],
+     [
+      "dip_on_h480",
+      "1.6186",
+      "59.236",
+      "1.199"
+     ]
+    ]
+   },
+   "30": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "1.248",
+      "59.339",
+      "1.198"
+     ],
+     [
+      "dip_off",
+      "-0.0393",
+      "61.365",
+      "0.059"
+     ],
+     [
+      "dip_on_h480",
+      "1.2664",
+      "59.089",
+      "1.199"
+     ]
+    ]
+   },
+   "36": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.9585",
+      "59.296",
+      "1.199"
+     ],
+     [
+      "dip_off",
+      "-0.1393",
+      "61.365",
+      "0.059"
+     ],
+     [
+      "dip_on_h480",
+      "0.9585",
+      "59.132",
+      "1.199"
+     ]
+    ]
+   }
+  },
+  "last_stable": 18,
+  "first_unstable": null,
+  "unresolved": [
+   24,
+   30,
+   36
+  ],
+  "no_ufls1_up_to": 15
+ },
+ "bwrx300|real": {
+  "rows": {
+   "3": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.866",
+    "f_max_hz": "60.2",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -2.0,
+    "stops": []
+   },
+   "6": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.736",
+    "f_max_hz": "60.382",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -6.0,
+    "stops": []
+   },
+   "9": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.593",
+    "f_max_hz": "60.562",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -10.0,
+    "stops": []
+   },
+   "12": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.448",
+    "f_max_hz": "60.738",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -11.0,
+    "stops": []
+   },
+   "15": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on"
+    ],
+    "nadir_hz": "59.303",
+    "f_max_hz": "60.91",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_off",
+      "-0.0161",
+      "60.861",
+      "0.04"
+     ]
+    ]
+   },
+   "18": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on"
+    ],
+    "nadir_hz": "59.158",
+    "f_max_hz": "61.077",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_off",
+      "-0.0661",
+      "60.861",
+      "0.04"
+     ]
+    ]
+   },
+   "24": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on"
+    ],
+    "nadir_hz": "58.856",
+    "f_max_hz": "61.395",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_off",
+      "-0.1661",
+      "60.861",
+      "0.04"
+     ]
+    ]
+   },
+   "30": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.8556",
+      "60.546",
+      "1.172"
+     ],
+     [
+      "dip_off",
+      "-0.2661",
+      "60.861",
+      "0.04"
+     ],
+     [
+      "dip_on_h480",
+      "0.8513",
+      "60.365",
+      "1.171"
+     ]
+    ]
+   },
+   "36": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.6491",
+      "61.075",
+      "1.142"
+     ],
+     [
+      "dip_off",
+      "-0.3661",
+      "60.861",
+      "0.04"
+     ],
+     [
+      "dip_on_h480",
+      "0.6483",
+      "60.942",
+      "1.142"
+     ]
+    ]
+   }
+  },
+  "last_stable": 24,
+  "first_unstable": null,
+  "unresolved": [
+   30,
+   36
+  ],
+  "no_ufls1_up_to": 15
+ },
+ "bwrx300|placeholder": {
+  "rows": {
+   "3": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.873",
+    "f_max_hz": "60.174",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": 2.0,
+    "stops": []
+   },
+   "6": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.743",
+    "f_max_hz": "60.355",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": 2.0,
+    "stops": []
+   },
+   "9": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.6",
+    "f_max_hz": "60.534",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -1.0,
+    "stops": []
+   },
+   "12": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.446",
+    "f_max_hz": "60.709",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -11.0,
+    "stops": []
+   },
+   "15": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on",
+     "dip_off"
+    ],
+    "nadir_hz": "59.295",
+    "f_max_hz": "60.881",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": -16.0,
+    "stops": []
+   },
+   "18": {
+    "verdict": "STABLE",
+    "why": "",
+    "solved_by": [
+     "dip_on"
+    ],
+    "nadir_hz": "59.147",
+    "f_max_hz": "61.047",
+    "ufls1": true,
+    "ufls2": false,
+    "uv_trip": "False",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_off",
+      "-0.0127",
+      "61.015",
+      "0.051"
+     ]
+    ]
+   },
+   "24": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.8309",
+      "60.513",
+      "1.153"
+     ],
+     [
+      "dip_off",
+      "-0.1127",
+      "61.015",
+      "0.051"
+     ],
+     [
+      "dip_on_h480",
+      "0.8348",
+      "60.349",
+      "1.154"
+     ]
+    ]
+   },
+   "30": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.7313",
+      "60.779",
+      "1.129"
+     ],
+     [
+      "dip_off",
+      "-0.2127",
+      "61.015",
+      "0.051"
+     ],
+     [
+      "dip_on_h480",
+      "0.7317",
+      "60.637",
+      "1.128"
+     ]
+    ]
+   },
+   "36": {
+    "verdict": "UNRESOLVED",
+    "why": "dip_off stops while the fault is on; post-clearing overvoltage: the stop is at the converters' 1.2 pu thresholds",
+    "solved_by": [],
+    "nadir_hz": "",
+    "f_max_hz": "",
+    "ufls1": false,
+    "ufls2": false,
+    "uv_trip": "",
+    "dip_on_minus_off_mhz": null,
+    "stops": [
+     [
+      "dip_on",
+      "0.7072",
+      "60.901",
+      "1.118"
+     ],
+     [
+      "dip_off",
+      "-0.3127",
+      "61.015",
+      "0.051"
+     ],
+     [
+      "dip_on_h480",
+      "0.7069",
+      "60.79",
+      "1.119"
+     ]
+    ]
+   }
+  },
+  "last_stable": 18,
+  "first_unstable": null,
+  "unresolved": [
+   24,
+   30,
+   36
+  ],
+  "no_ufls1_up_to": 12
+ },
+ "_agreement_mhz": {
+  "n": 31,
+  "max_abs": 33.0,
+  "median_abs": 6.0
+ },
+ "_env": {
+  "andes": "1.10.1"
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "none": {
+  "best": {
+   "NuScale 4x77 MWe": [
+    78.663,
+    "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh"
+   ],
+   "BWRX-300 300 MWe": [
+    60.613,
+    "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh"
+   ],
+   "Natrium 345+155 MWe": [
+    71.263,
+    "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh"
+   ]
+  },
+  "mean_over_27": {
+   "NuScale 4x77 MWe": 78.21,
+   "BWRX-300 300 MWe": 59.796,
+   "Natrium 345+155 MWe": 70.518
+  },
+  "margin_nuscale_minus_natrium_best": 7.4,
+  "top": [
+   "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+   78.663
+  ]
+ },
+ "ERCOT": {
+  "best": {
+   "NuScale 4x77 MWe": [
+    78.663,
+    "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh"
+   ],
+   "BWRX-300 300 MWe": [
+    60.613,
+    "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh"
+   ],
+   "Natrium 345+155 MWe": [
+    77.573,
+    "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh"
+   ]
+  },
+  "mean_over_27": {
+   "NuScale 4x77 MWe": 78.21,
+   "BWRX-300 300 MWe": 59.796,
+   "Natrium 345+155 MWe": 76.93
+  },
+  "margin_nuscale_minus_natrium_best": 1.09,
+  "top": [
+   "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+   78.663
+  ]
+ },
+ "PJM_interim": {
+  "best": {
+   "NuScale 4x77 MWe": [
+    78.663,
+    "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh"
+   ],
+   "BWRX-300 300 MWe": [
+    60.613,
+    "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh"
+   ],
+   "Natrium 345+155 MWe": [
+    77.023,
+    "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh"
+   ]
+  },
+  "mean_over_27": {
+   "NuScale 4x77 MWe": 78.21,
+   "BWRX-300 300 MWe": 59.796,
+   "Natrium 345+155 MWe": 76.363
+  },
+  "margin_nuscale_minus_natrium_best": 1.64,
+  "top": [
+   "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+   78.663
+  ]
+ },
+ "PJM_firm": {
+  "best": {
+   "NuScale 4x77 MWe": [
+    78.663,
+    "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh"
+   ],
+   "BWRX-300 300 MWe": [
+    60.613,
+    "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh"
+   ],
+   "Natrium 345+155 MWe": [
+    77.593,
+    "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh"
+   ]
+  },
+  "mean_over_27": {
+   "NuScale 4x77 MWe": 78.21,
+   "BWRX-300 300 MWe": 59.796,
+   "Natrium 345+155 MWe": 76.943
+  },
+  "margin_nuscale_minus_natrium_best": 1.07,
+  "top": [
+   "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+   78.663
+  ]
+ },
+ "Other_ISO": {
+  "best": {
+   "NuScale 4x77 MWe": [
+    78.663,
+    "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh"
+   ],
+   "BWRX-300 300 MWe": [
+    60.613,
+    "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh"
+   ],
+   "Natrium 345+155 MWe": [
+    77.593,
+    "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh"
+   ]
+  },
+  "mean_over_27": {
+   "NuScale 4x77 MWe": 78.21,
+   "BWRX-300 300 MWe": 59.796,
+   "Natrium 345+155 MWe": 76.942
+  },
+  "margin_nuscale_minus_natrium_best": 1.07,
+  "top": [
+   "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+   78.663
+  ]
+ }
+}

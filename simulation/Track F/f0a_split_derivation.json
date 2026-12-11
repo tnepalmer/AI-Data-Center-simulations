@@ -1,0 +1,38 @@
+{
+ "record": "f0a_split_derivation",
+ "method": "daily zero-power runs in NRC Power Reactor Status Reports",
+ "source_url_pattern": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/power-reactor-status-reports/<YYYY>/<YYYY>PowerStatus.txt",
+ "years": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "units": 99,
+ "unit_years_approx": 495,
+ "conventions_assumed": {
+  "refuel_min_days": 15,
+  "dip_threshold_pct": 90
+ },
+ "counts": {
+  "1_day": 43,
+  "2_3_days": 123,
+  "4_7_days": 107,
+  "8_14_days": 50,
+  "refuelling_excluded": 299,
+  "scram_like_total": 323,
+  "dips_not_reaching_zero": 602
+ },
+ "split": {
+  "prompt_upper_bound_pct": 13.3,
+  "extended_pct": 86.7
+ },
+ "limitations": [
+  "Day resolution cannot resolve S7a (1.42-2.0 h power-ascension floor alone).",
+  "The <=1 day bucket is an UPPER BOUND on prompt restarts, not a measurement.",
+  "Scram vs planned shutdown is not separable without an LER cross-reference.",
+  "Refuelling excluded by an assumed >= 15 day rule, not by cause."
+ ],
+ "provenance": "measured (primary NRC data) with assumed classification conventions"
+}

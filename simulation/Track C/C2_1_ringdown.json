@@ -1,0 +1,62 @@
+{
+ "250MW_2pct": {
+  "former_mw": 250.0,
+  "droop_pct": 2.0,
+  "step_mw": 25.0,
+  "dip_hz": -0.2721,
+  "settle_hz": 59.5822,
+  "peak_amps": [
+   0.0508,
+   0.2721,
+   0.2717,
+   0.2612
+  ],
+  "half_period_s": 0.13166666666667126,
+  "zeta_logdec": -0.258
+ },
+ "250MW_5pct": {
+  "former_mw": 250.0,
+  "droop_pct": 5.0,
+  "step_mw": 25.0,
+  "dip_hz": -0.737,
+  "settle_hz": 59.9468,
+  "peak_amps": [
+   0.1603,
+   0.737,
+   0.7305,
+   0.7319
+  ],
+  "half_period_s": 0.13166666666667126,
+  "zeta_logdec": -0.236
+ },
+ "150MW_2pct": {
+  "former_mw": 150.0,
+  "droop_pct": 2.0,
+  "step_mw": 25.0,
+  "dip_hz": -0.4858,
+  "settle_hz": 59.6778,
+  "peak_amps": [
+   0.1414,
+   0.4858,
+   0.4808,
+   0.4672
+  ],
+  "half_period_s": 0.09833333333333627,
+  "zeta_logdec": -0.1928
+ },
+ "250MW_0.5pct": {
+  "former_mw": 250.0,
+  "droop_pct": 0.5,
+  "step_mw": 25.0,
+  "dip_hz": -0.0518,
+  "settle_hz": 59.9076,
+  "peak_amps": [
+   0.0518,
+   0.0474,
+   0.0478,
+   0.0464
+  ],
+  "half_period_s": 0.06666666666666998,
+  "zeta_logdec": 0.014
+ }
+}

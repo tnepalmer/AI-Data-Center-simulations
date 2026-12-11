@@ -1,0 +1,58 @@
+{
+ "scenario": "S3: Cooling Failure",
+ "loads": {
+  "gpu_mw": 143.69625649526745,
+  "cool_mw": 18.217184483305246,
+  "net_mw": 12.271400287742008,
+  "bop_mw": 0.3
+ },
+ "A_pre_rotor_nometers": {
+  "n": 1954,
+  "f_min_rotor_hz": 59.993972,
+  "f_end_hz": 60.007615,
+  "v_min_pu": 0.965094,
+  "events": [],
+  "ufls": []
+ },
+ "B_post_rotor_nometers": {
+  "n": 1954,
+  "f_min_rotor_hz": 59.993972,
+  "f_end_hz": 60.007615,
+  "v_min_pu": 0.965094,
+  "events": [],
+  "ufls": []
+ },
+ "C_post_rotor_meters": {
+  "n": 1954,
+  "f_min_rotor_hz": 59.993972,
+  "f_end_hz": 60.007615,
+  "v_min_pu": 0.965094,
+  "events": [],
+  "ufls": []
+ },
+ "D_post_island": {
+  "n": 1954,
+  "f_min_rotor_hz": 59.993972,
+  "f_end_hz": 60.007615,
+  "v_min_pu": 0.965094,
+  "events": [],
+  "ufls": []
+ },
+ "delta_A_to_B_code_change": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_B_to_C_meter_effect": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_C_to_D_signal_change": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_A_to_D_total": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "ufls_changed": false
+}

@@ -1,0 +1,219 @@
+{
+  "method": "phase-average energy accounting and read-only evidence audit; no new dynamic simulation",
+  "decision": "Nathan selected evaluation of both utility operating cases",
+  "clock": "elapsed minutes after reactor trip and start of shutdown; excludes pre-trip island setup",
+  "source": {
+    "path": "/sessions/rcw-012umzsu4hztg9f7eho87opy/mnt/AI Data Centers/Current V13/Track C/c3_enforce.json",
+    "sha256": "1b414e36204cab46e0a56cda85a361eb50395bf54aa5ff0141893204133eda69"
+  },
+  "source_phases": [
+    {
+      "phase": "checkpoint",
+      "seconds": 240.0,
+      "mw_held": 90.8,
+      "mw_shed": 90.8,
+      "mwh_held": 6.053,
+      "mwh_shed": 6.053
+    },
+    {
+      "phase": "gpu shutdown",
+      "seconds": 120.0,
+      "mw_held": 21.1,
+      "mw_shed": 21.1,
+      "mwh_held": 0.703,
+      "mwh_shed": 0.703
+    },
+    {
+      "phase": "thermal decay",
+      "seconds": 1200.0,
+      "mw_held": 19.2,
+      "mw_shed": 4.5,
+      "mwh_held": 6.4,
+      "mwh_shed": 1.5
+    }
+  ],
+  "hold_mw": {
+    "held": 18.4,
+    "shed": 3.7
+  },
+  "safe_state_min": 26.0,
+  "cases": {
+    "S7-U": {
+      "utility": "unavailable; no import credited during assumed outage",
+      "duration_basis": "115 min retained only as a sensitivity/reference point, not a sourced restoration requirement",
+      "operating_policy": "safe shutdown then hold, consistent with C-P1",
+      "dynamic_survival": "conditional; existing Track C constraints still apply"
+    },
+    "S7-H": {
+      "utility": "healthy",
+      "tie_stays_closed": "no intentional island; grid supplies post-trip deficit subject to import capability",
+      "tie_is_open": "island must survive until a permitted, synchronized reclose succeeds",
+      "earliest_permitted_reconnect_min": null,
+      "missing_evidence": [
+        "site/operator permission and service conditions",
+        "active synchronization and dwell",
+        "breaker closing time and POI import capability",
+        "coupled dynamic/dispatch implementation"
+      ],
+      "duration_rows_mean": "conditional bridge energy to an assumed successful reclose; these are not proven closure times"
+    }
+  },
+  "rows": [
+    {
+      "post_trip_minutes": 0,
+      "campus_held_mwh": 0.0,
+      "campus_shed_mwh": 0.0,
+      "safe_state_reached_if_sequence_completed": false,
+      "station_service_addition_mwh": {
+        "5": 0.0,
+        "7": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "post_trip_minutes": 5,
+      "campus_held_mwh": 6.405,
+      "campus_shed_mwh": 6.405,
+      "safe_state_reached_if_sequence_completed": false,
+      "station_service_addition_mwh": {
+        "5": 0.4167,
+        "7": 0.5833,
+        "10": 0.8333
+      }
+    },
+    {
+      "post_trip_minutes": 15,
+      "campus_held_mwh": 9.6367,
+      "campus_shed_mwh": 7.4317,
+      "safe_state_reached_if_sequence_completed": false,
+      "station_service_addition_mwh": {
+        "5": 1.25,
+        "7": 1.75,
+        "10": 2.5
+      }
+    },
+    {
+      "post_trip_minutes": 26,
+      "campus_held_mwh": 13.1567,
+      "campus_shed_mwh": 8.2567,
+      "safe_state_reached_if_sequence_completed": true,
+      "station_service_addition_mwh": {
+        "5": 2.1667,
+        "7": 3.0333,
+        "10": 4.3333
+      }
+    },
+    {
+      "post_trip_minutes": 60,
+      "campus_held_mwh": 23.5833,
+      "campus_shed_mwh": 10.3533,
+      "safe_state_reached_if_sequence_completed": true,
+      "station_service_addition_mwh": {
+        "5": 5.0,
+        "7": 7.0,
+        "10": 10.0
+      }
+    },
+    {
+      "post_trip_minutes": 115,
+      "campus_held_mwh": 40.45,
+      "campus_shed_mwh": 13.745,
+      "safe_state_reached_if_sequence_completed": true,
+      "station_service_addition_mwh": {
+        "5": 9.5833,
+        "7": 13.4167,
+        "10": 19.1667
+      }
+    },
+    {
+      "post_trip_minutes": 120,
+      "campus_held_mwh": 41.9833,
+      "campus_shed_mwh": 14.0533,
+      "safe_state_reached_if_sequence_completed": true,
+      "station_service_addition_mwh": {
+        "5": 10.0,
+        "7": 14.0,
+        "10": 20.0
+      }
+    },
+    {
+      "post_trip_minutes": 240,
+      "campus_held_mwh": 78.7833,
+      "campus_shed_mwh": 21.4533,
+      "safe_state_reached_if_sequence_completed": true,
+      "station_service_addition_mwh": {
+        "5": 20.0,
+        "7": 28.0,
+        "10": 40.0
+      }
+    }
+  ],
+  "limitations": [
+    "No new nadir, relay, synchronization, reactor ranking, or storage-rating result is claimed.",
+    "Campus energy is AC load energy; no generation credit, SOC reserve, discharge efficiency, degradation, or fleet nameplate conversion.",
+    "Station service is separate and added only if this storage boundary supplies it; 7 MW with 5-10 MW band remains an assumption.",
+    "Partial-phase energy is a phase-average interpolation, not an exact transient integral.",
+    "Old dispatch 35->150 min is 115 min islanded but 120 min after its 30 min trip."
+  ],
+  "checks": {
+    "c3_held_at_safe_state": 13.156667,
+    "c3_shed_at_safe_state": 8.256667
+  },
+  "saved_s7_audit": {
+    "count": 81,
+    "combined_sha256": "606966ef46413cd6d3ff31c4fe3fcd574a71e02a2cb617908e7b3493df70ed94",
+    "by_reactor": {
+      "NuScale 4x77 MWe": {
+        "runs": 27,
+        "verdicts": {
+          "DEGRADED": 27
+        },
+        "timelines_min": {
+          "(30.0, 35.0, 150.0)": 27
+        },
+        "blocked_flag_true": 0,
+        "blocked_flag_missing": 27,
+        "grid_closed_at_150_min": 27,
+        "grid_status_at_150_missing": 0,
+        "pretrip_gpu_mean_range_mw": [
+          160.637,
+          160.637
+        ]
+      },
+      "BWRX-300 300 MWe": {
+        "runs": 27,
+        "verdicts": {
+          "FAIL": 27
+        },
+        "timelines_min": {
+          "(30.0, 35.0, 150.0)": 27
+        },
+        "blocked_flag_true": 0,
+        "blocked_flag_missing": 27,
+        "grid_closed_at_150_min": 27,
+        "grid_status_at_150_missing": 0,
+        "pretrip_gpu_mean_range_mw": [
+          160.637,
+          160.637
+        ]
+      },
+      "Natrium 345+155 MWe": {
+        "runs": 27,
+        "verdicts": {
+          "DEGRADED": 27
+        },
+        "timelines_min": {
+          "(30.0, 35.0, 150.0)": 27
+        },
+        "blocked_flag_true": 0,
+        "blocked_flag_missing": 27,
+        "grid_closed_at_150_min": 27,
+        "grid_status_at_150_missing": 0,
+        "pretrip_gpu_mean_range_mw": [
+          160.637,
+          160.637
+        ]
+      }
+    }
+  }
+}

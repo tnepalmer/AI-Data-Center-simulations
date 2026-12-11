@@ -1,0 +1,51 @@
+{
+ "record": "f2a_reconcile_published_s7",
+ "what": "Isolation of why the F2-a grid-following baseline arm's nadir differs from the published S7 headline nadir for NuScale.",
+ "case": "nuscale x S7 x LOAD_S7 (249.97 MW), grid-FOLLOWING (published architecture)",
+ "signals": {
+  "rotor": "GENROU.omega \u2014 what run_tds returns and what the published metric is",
+  "island": "BusFreq bus 8 \u2014 what island_freq returns"
+ },
+ "rows": [
+  {
+   "h_s": 0.03333333333333333,
+   "tf_s": 70.0,
+   "reconnect_at_50s": true,
+   "relay_shunts": 4,
+   "rotor_nadir_hz": 59.516779,
+   "island_nadir_hz": 59.669859,
+   "note": "this is the published configuration; published run_s7_scram gives 59.516779 Hz"
+  },
+  {
+   "h_s": 0.03333333333333333,
+   "tf_s": 70.0,
+   "reconnect_at_50s": false,
+   "relay_shunts": 0,
+   "rotor_nadir_hz": 59.663456,
+   "island_nadir_hz": 59.669859
+  },
+  {
+   "h_s": 0.03333333333333333,
+   "tf_s": 40.0,
+   "reconnect_at_50s": false,
+   "relay_shunts": 0,
+   "rotor_nadir_hz": 59.663456,
+   "island_nadir_hz": 59.669859
+  },
+  {
+   "h_s": 0.004166666666666667,
+   "tf_s": 40.0,
+   "reconnect_at_50s": false,
+   "relay_shunts": 0,
+   "rotor_nadir_hz": 59.663433,
+   "island_nadir_hz": 59.669832
+  }
+ ],
+ "findings": [
+  "The published S7 headline nadir for NuScale (59.516779 Hz) is set by the GRID RECONNECT at t=50 s, not by the SCRAM at t=10 s. Removing the reconnect raises the rotor nadir by 146.7 mHz to 59.663456 Hz.",
+  "The ISLAND frequency (BusFreq bus 8) nadir is 59.669859 Hz in EVERY row \u2014 identical to 6 decimals across step, horizon and reconnect. On reclose the slack bus pins bus 8 while the rotor swings against it, so the reconnect excursion is a rotor phenomenon that the island bus never sees.",
+  "Solver step: rotor nadir moves 0.023 mHz between 1/30 s and 1/240 s, reproducing Q13's <2 mHz result for grid-following cases.",
+  "Consequence for Track F: in the ISLANDED architecture there is no reconnect, so S7's reported severity for NuScale is 146.7 mHz milder than the grid-parallel number the 567-run sweep published."
+ ],
+ "provenance": "measured, 2026-09-24, ANDES 1.10.1"
+}

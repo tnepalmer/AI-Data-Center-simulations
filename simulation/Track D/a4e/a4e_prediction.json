@@ -1,0 +1,78 @@
+{
+ "full/runs_A": {
+  "charged": {
+   "S1 BWRX-300": 7,
+   "S4 BWRX-300": 27,
+   "S4 Natrium": 27,
+   "S4 NuScale": 27,
+   "S7a Natrium": 27
+  },
+  "best_before": {
+   "NuScale": [
+    "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+    78.66
+   ],
+   "Natrium": [
+    "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+    77.57
+   ],
+   "BWRX-300": [
+    "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh",
+    60.61
+   ]
+  },
+  "best_after": {
+   "NuScale": [
+    "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+    74.66
+   ],
+   "Natrium": [
+    "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+    70.57
+   ],
+   "BWRX-300": [
+    "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh",
+    56.61
+   ]
+  },
+  "mean_shift": -5.346
+ },
+ "full/runs_B": {
+  "charged": {
+   "S1 BWRX-300": 7,
+   "S4 BWRX-300": 27,
+   "S4 Natrium": 27,
+   "S4 NuScale": 27,
+   "S7a Natrium": 27
+  },
+  "best_before": {
+   "NuScale": [
+    "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh",
+    76.03
+   ],
+   "Natrium": [
+    "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+    68.48
+   ],
+   "BWRX-300": [
+    "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh",
+    56.31
+   ]
+  },
+  "best_after": {
+   "NuScale": [
+    "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh",
+    71.42
+   ],
+   "Natrium": [
+    "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+    60.41
+   ],
+   "BWRX-300": [
+    "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh",
+    51.69
+   ]
+  },
+  "mean_shift": -6.168
+ }
+}

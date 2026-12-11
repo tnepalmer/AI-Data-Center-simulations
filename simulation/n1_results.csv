@@ -1,0 +1,11 @@
+smr,case,slow_mw,fast_mw,tes_mw,nadir_hz,settle45_hz,f_max_hz,v_min_pu,ufls_s1,ufls_s2,reconnect_blocked
+natrium,all assets,150.0,75.0,155.0,58.766,59.516,60.042,0.992,1,0,1
+natrium,slow BESS out,0.0,75.0,155.0,57.845,59.073,60.436,0.9847,1,1,0
+natrium,fast BESS out,150.0,0.0,155.0,57.806,59.38,60.19,0.9811,1,1,1
+natrium,TES out,150.0,75.0,0.0,58.607,59.371,60.042,0.992,1,0,1
+nuscale,all assets,150.0,75.0,0,58.793,59.363,60.05,0.9917,1,0,1
+nuscale,slow BESS out,0.0,75.0,0,57.419,58.357,60.09,0.959,1,1,1
+nuscale,fast BESS out,150.0,0.0,0,57.372,59.092,60.109,0.9788,1,1,1
+bwrx300,all assets,150.0,75.0,0,58.948,59.362,60.1,0.9915,1,0,1
+bwrx300,slow BESS out,0.0,75.0,0,57.763,58.348,60.879,0.9825,1,1,0
+bwrx300,fast BESS out,150.0,0.0,0,57.575,59.089,60.503,0.9783,1,1,0

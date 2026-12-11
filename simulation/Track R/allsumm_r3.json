@@ -1,0 +1,839 @@
+{
+ "runs": {
+  "NuScale": {
+   "mean": 72.55,
+   "best": 75.77,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 22,
+    "S7a": 27
+   }
+  },
+  "BWRX-300": {
+   "mean": 56.91,
+   "best": 57.17,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 73.0,
+   "best": 73.52,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27
+   }
+  }
+ },
+ "runs_B": {
+  "NuScale": {
+   "mean": 71.14,
+   "best": 75.14,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 22,
+    "S7a": 27
+   }
+  },
+  "BWRX-300": {
+   "mean": 53.9,
+   "best": 54.12,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 64.42,
+   "best": 65.12,
+   "best_label": "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27,
+    "S7b": 27
+   }
+  }
+ },
+ "runs_A_h6_gfm": {
+  "NuScale": {
+   "mean": 75.15,
+   "best": 79.2,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 25 MW / 50 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 2,
+   "fails": {
+    "S1": 2,
+    "S7a": 2
+   }
+  },
+  "BWRX-300": {
+   "mean": 72.5,
+   "best": 72.59,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 200 MW / 400 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  },
+  "Natrium": {
+   "mean": 75.97,
+   "best": 76.0,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 200 MW / 400 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  }
+ },
+ "runs_A_h7_gfm": {
+  "NuScale": {
+   "mean": 75.02,
+   "best": 78.91,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 50 MW / 100 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 2,
+   "fails": {
+    "S1": 2,
+    "S7a": 2
+   }
+  },
+  "BWRX-300": {
+   "mean": 71.98,
+   "best": 72.04,
+   "best_label": "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Grid-forming 250 MW / 500 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  },
+  "Natrium": {
+   "mean": 75.54,
+   "best": 75.58,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 250 MW / 500 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  }
+ },
+ "runs_A_h8_gfm": {
+  "NuScale": {
+   "mean": 71.94,
+   "best": 74.62,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 50 MW / 100 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 4,
+    "S7a": 3
+   }
+  },
+  "BWRX-300": {
+   "mean": 71.54,
+   "best": 71.64,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 275 MW / 550 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  },
+  "Natrium": {
+   "mean": 75.15,
+   "best": 75.18,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 275 MW / 550 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  }
+ },
+ "runs_A_h9_gfm": {
+  "NuScale": {
+   "mean": 74.54,
+   "best": 74.82,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 75 MW / 150 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 4
+   }
+  },
+  "BWRX-300": {
+   "mean": 70.76,
+   "best": 70.86,
+   "best_label": "BWRX-300 300 MWe | No fast layer | Grid-forming 300 MW / 600 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  },
+  "Natrium": {
+   "mean": 74.37,
+   "best": 74.43,
+   "best_label": "Natrium 345+155 MWe | No fast layer | Grid-forming 300 MW / 600 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  }
+ },
+ "runs_A_h10_gfm": {
+  "NuScale": {
+   "mean": 74.16,
+   "best": 74.35,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 100 MW / 200 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 4
+   }
+  },
+  "BWRX-300": {
+   "mean": 69.76,
+   "best": 69.8,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 350 MW / 700 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  },
+  "Natrium": {
+   "mean": 74.32,
+   "best": 74.36,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 350 MW / 700 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  }
+ },
+ "runs_A_h11_gfm": {
+  "NuScale": {
+   "mean": 71.2,
+   "best": 71.37,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 125 MW / 250 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 4
+   }
+  },
+  "BWRX-300": {
+   "mean": 67.6,
+   "best": 67.66,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 300 MW / 600 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  },
+  "Natrium": {
+   "mean": 73.65,
+   "best": 73.68,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 375 MW / 750 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4
+   }
+  }
+ },
+ "runs_B_h6_gfm": {
+  "NuScale": {
+   "mean": 73.95,
+   "best": 78.57,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 25 MW / 50 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 2,
+   "fails": {
+    "S1": 2,
+    "S7a": 2
+   }
+  },
+  "BWRX-300": {
+   "mean": 62.99,
+   "best": 63.09,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 200 MW / 400 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  },
+  "Natrium": {
+   "mean": 67.37,
+   "best": 67.42,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 200 MW / 400 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  }
+ },
+ "runs_B_h7_gfm": {
+  "NuScale": {
+   "mean": 74.22,
+   "best": 78.7,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 50 MW / 100 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 2,
+   "fails": {
+    "S1": 2,
+    "S7a": 2
+   }
+  },
+  "BWRX-300": {
+   "mean": 62.43,
+   "best": 62.51,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 250 MW / 500 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  },
+  "Natrium": {
+   "mean": 66.8,
+   "best": 66.82,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 250 MW / 500 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  }
+ },
+ "runs_B_h8_gfm": {
+  "NuScale": {
+   "mean": 70.14,
+   "best": 73.2,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 50 MW / 100 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 4,
+    "S7a": 3
+   }
+  },
+  "BWRX-300": {
+   "mean": 61.92,
+   "best": 61.98,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 275 MW / 550 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  },
+  "Natrium": {
+   "mean": 66.23,
+   "best": 66.27,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 275 MW / 550 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  }
+ },
+ "runs_B_h9_gfm": {
+  "NuScale": {
+   "mean": 73.61,
+   "best": 73.92,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 75 MW / 150 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 4
+   }
+  },
+  "BWRX-300": {
+   "mean": 61.22,
+   "best": 61.29,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 300 MW / 600 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  },
+  "Natrium": {
+   "mean": 65.69,
+   "best": 65.75,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 300 MW / 600 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  }
+ },
+ "runs_B_h10_gfm": {
+  "NuScale": {
+   "mean": 73.18,
+   "best": 73.39,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 100 MW / 200 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 4
+   }
+  },
+  "BWRX-300": {
+   "mean": 60.04,
+   "best": 60.08,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 350 MW / 700 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  },
+  "Natrium": {
+   "mean": 65.1,
+   "best": 65.15,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 350 MW / 700 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  }
+ },
+ "runs_B_h11_gfm": {
+  "NuScale": {
+   "mean": 63.31,
+   "best": 63.49,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 125 MW / 250 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 4,
+    "S7a": 4
+   }
+  },
+  "BWRX-300": {
+   "mean": 57.09,
+   "best": 57.18,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 300 MW / 600 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  },
+  "Natrium": {
+   "mean": 63.32,
+   "best": 63.37,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Grid-forming 375 MW / 750 MWh (G2 min)",
+   "n": 4,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 4,
+    "S7b": 4
+   }
+  }
+ },
+ "runs_A_h6": {
+  "NuScale": {
+   "mean": 80.24,
+   "best": 80.46,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh",
+   "n": 27,
+   "zero_fail": 27,
+   "fails": {}
+  },
+  "BWRX-300": {
+   "mean": 62.36,
+   "best": 62.51,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 74.34,
+   "best": 74.49,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27
+   }
+  }
+ },
+ "runs_A_h7": {
+  "NuScale": {
+   "mean": 76.79,
+   "best": 79.34,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 6,
+   "fails": {
+    "S7a": 21
+   }
+  },
+  "BWRX-300": {
+   "mean": 59.23,
+   "best": 61.53,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 15,
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 73.51,
+   "best": 73.89,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27
+   }
+  }
+ },
+ "runs_A_h9": {
+  "NuScale": {
+   "mean": 74.42,
+   "best": 74.67,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27
+   }
+  },
+  "BWRX-300": {
+   "mean": 53.94,
+   "best": 56.36,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S4": 15,
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 72.09,
+   "best": 72.56,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27
+   }
+  }
+ },
+ "runs_A_h10": {
+  "NuScale": {
+   "mean": 65.98,
+   "best": 73.92,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S4": 12,
+    "S7a": 9,
+    "S7b": 9
+   }
+  },
+  "BWRX-300": {
+   "mean": 50.51,
+   "best": 50.96,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S4": 27,
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 71.26,
+   "best": 71.87,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27
+   }
+  }
+ },
+ "runs_A_h11": {
+  "NuScale": {
+   "mean": 52.58,
+   "best": 67.75,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S4": 27,
+    "S6": 9,
+    "S7a": 19,
+    "S7b": 18
+   }
+  },
+  "BWRX-300": {
+   "mean": 44.83,
+   "best": 49.63,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S4": 27,
+    "S6": 9,
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 68.46,
+   "best": 70.8,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 12,
+    "S7a": 27
+   }
+  }
+ },
+ "runs_B_h6": {
+  "NuScale": {
+   "mean": 79.85,
+   "best": 80.03,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh",
+   "n": 27,
+   "zero_fail": 27,
+   "fails": {}
+  },
+  "BWRX-300": {
+   "mean": 59.9,
+   "best": 60.03,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 65.94,
+   "best": 66.24,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27,
+    "S7b": 27
+   }
+  }
+ },
+ "runs_B_h7": {
+  "NuScale": {
+   "mean": 76.14,
+   "best": 79.07,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 6,
+   "fails": {
+    "S7a": 21
+   }
+  },
+  "BWRX-300": {
+   "mean": 56.53,
+   "best": 59.11,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 15,
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 65.27,
+   "best": 65.83,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27,
+    "S7b": 27
+   }
+  }
+ },
+ "runs_B_h9": {
+  "NuScale": {
+   "mean": 73.79,
+   "best": 74.04,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27
+   }
+  },
+  "BWRX-300": {
+   "mean": 50.47,
+   "best": 53.2,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S4": 15,
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 63.56,
+   "best": 64.18,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27,
+    "S7b": 27
+   }
+  }
+ },
+ "runs_B_h10": {
+  "NuScale": {
+   "mean": 64.01,
+   "best": 73.17,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S4": 12,
+    "S7a": 9,
+    "S7b": 9
+   }
+  },
+  "BWRX-300": {
+   "mean": 46.46,
+   "best": 46.91,
+   "best_label": "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S4": 27,
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 62.35,
+   "best": 63.13,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S7a": 27,
+    "S7b": 27
+   }
+  }
+ },
+ "runs_B_h11": {
+  "NuScale": {
+   "mean": 47.72,
+   "best": 65.15,
+   "best_label": "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S4": 27,
+    "S6": 9,
+    "S7a": 21,
+    "S7b": 18
+   }
+  },
+  "BWRX-300": {
+   "mean": 39.81,
+   "best": 45.28,
+   "best_label": "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 27,
+    "S4": 27,
+    "S6": 9,
+    "S7a": 27,
+    "S7b": 27
+   }
+  },
+  "Natrium": {
+   "mean": 58.44,
+   "best": 60.98,
+   "best_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+   "n": 27,
+   "zero_fail": 0,
+   "fails": {
+    "S1": 12,
+    "S7a": 27,
+    "S7b": 27
+   }
+  }
+ }
+}

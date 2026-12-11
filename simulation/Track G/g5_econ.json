@@ -1,0 +1,1528 @@
+{
+ "note": "\ng5_economics.py -- Track G, G5 (7 Oct 2026): economics for the G5 points.\n\nImports g4_economics (and through it trackd_model) UNMODIFIED and evaluates:\n\n  1. the three new minimum-inverter points from the G5 ladders\n     (NuScale 11 halls 50 MW, BWRX-300 11 halls 300 MW, Natrium 6 halls 250 MW),\n     priced exactly like G4 (battery = 2 h x inverter, no fast layer);\n  2. the \"G5 design\" at every reactor x size 6-11: the minimum inverter PLUS the\n     fast layer that scored best for it in the full sweep (G5 finding 2: the\n     sweep's S7a needs a fast layer the G2 ladder did not).  Chosen per\n     architecture from Track G/g5_results.json.\n\nASSUMPTION (stated, not sourced): trackd_model prices only a flywheel ($392-600/kW).\nThe supercapacitor share of a fast layer is priced at that same $/kW.  The fast\nlayer is <3 % of campus CAPEX at every point, so this moves no conclusion.\n\nOutput: g5_econ.json next to this file.\n",
+ "new_points": [
+  {
+   "reactor": "NuScale",
+   "halls": 11,
+   "campus_mw": 326.27,
+   "fraction": 1.059,
+   "inverter_mw": 125,
+   "bess_mwh": 250.0,
+   "flywheel_mw": 0.0,
+   "capex_A_ERCOT": {
+    "stack_low": 8521368421.296296,
+    "mid": 9738741858.628258,
+    "stack_high": 10967416990.178308,
+    "p10": 9084471974.152124,
+    "p50": 9737448926.890781,
+    "p90": 10404334563.116934
+   },
+   "capex_B": {
+    "stack_low": 8503560000.0,
+    "mid": 9683210125.0,
+    "stack_high": 10865541500.0,
+    "p10": 9028434805.659653,
+    "p50": 9683730416.998466,
+    "p90": 10349374927.256365
+   },
+   "capex_storage": {
+    "stack_low": 68400000.0,
+    "mid": 98515625.0,
+    "stack_high": 131312500.0,
+    "p10": 87647133.0454633,
+    "p50": 98514732.78391522,
+    "p90": 109523825.17036408
+   },
+   "capex_per_mw_it_A_ERCOT_mid": 35431322.419858135,
+   "capex_per_gpu_A_ERCOT_mid": 69865.85929341898,
+   "allin_A_ERCOT": {
+    "stack_low": 185.66590157455212,
+    "mid": 201.31568400145497,
+    "stack_high": 215.6213316239456,
+    "p10": 184.34953293841087,
+    "p50": 201.91183152210942,
+    "p90": 220.4268083734147
+   },
+   "energy_A_ERCOT": {
+    "stack_low": 185.6504218574035,
+    "mid": 201.27546983745918,
+    "stack_high": 215.56015218199954,
+    "p10": 184.305686182825,
+    "p50": 201.87773789416954,
+    "p90": 220.40431980443563
+   },
+   "allin_A_PJM": {
+    "stack_low": 214.60990367939388,
+    "mid": 230.25117609800228,
+    "stack_high": 244.51395588636572,
+    "p10": 212.20734750748525,
+    "p50": 230.62163334745114,
+    "p90": 251.59000818965683
+   },
+   "energy_A_PJM": {
+    "stack_low": 214.60427469133984,
+    "mid": 230.23655276564017,
+    "stack_high": 244.49170881656713,
+    "p10": 212.20013288831558,
+    "p50": 230.6082782136531,
+    "p90": 251.57818490523167
+   },
+   "allin_B": {
+    "stack_low": 204.08188939565866,
+    "mid": 244.6313359875616,
+    "stack_high": 738.5164577783822,
+    "p10": 221.30399530074578,
+    "p50": 256.18356663868826,
+    "p90": 291.88305063766154
+   },
+   "energy_B": {
+    "stack_low": 184.5777839631407,
+    "mid": 194.0804322283081,
+    "stack_high": 202.3651236332103,
+    "p10": 177.56257616368924,
+    "p50": 194.51440241597953,
+    "p90": 212.81217552197884
+   }
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 11,
+   "campus_mw": 326.27,
+   "fraction": 1.088,
+   "inverter_mw": 300,
+   "bess_mwh": 600.0,
+   "flywheel_mw": 0.0,
+   "capex_A_ERCOT": {
+    "stack_low": 8501418421.296296,
+    "mid": 10036891858.628258,
+    "stack_high": 11583666990.178308,
+    "p10": 9253464222.04101,
+    "p50": 10037775907.48125,
+    "p90": 10830523886.90763
+   },
+   "capex_B": {
+    "stack_low": 8483610000.0,
+    "mid": 9981360125.0,
+    "stack_high": 11481791500.0,
+    "p10": 9200689559.06235,
+    "p50": 9983835267.090557,
+    "p90": 10777106362.435894
+   },
+   "capex_storage": {
+    "stack_low": 160450000.0,
+    "mid": 220665625.0,
+    "stack_high": 283562500.0,
+    "p10": 196933614.16228628,
+    "p50": 220376255.28184494,
+    "p90": 244311136.94207639
+   },
+   "capex_per_mw_it_A_ERCOT_mid": 36516046.60013009,
+   "capex_per_gpu_A_ERCOT_mid": 72004.791226385,
+   "allin_A_ERCOT": {
+    "stack_low": 188.33239641793924,
+    "mid": 215.7669025073261,
+    "stack_high": 241.21217693124436,
+    "p10": 193.04729821395344,
+    "p50": 216.00288151799072,
+    "p90": 241.16170655788224
+   },
+   "energy_A_ERCOT": {
+    "stack_low": 188.05163558485654,
+    "mid": 215.03912922718857,
+    "stack_high": 240.10741306001063,
+    "p10": 192.27960836484854,
+    "p50": 215.3254688924493,
+    "p90": 240.3691750934468
+   },
+   "allin_A_PJM": {
+    "stack_low": 217.65025987179212,
+    "mid": 244.55440629617294,
+    "stack_high": 269.6076278470192,
+    "p10": 221.0998205309761,
+    "p50": 245.25927383276706,
+    "p90": 271.2552925912806
+   },
+   "energy_A_PJM": {
+    "stack_low": 217.5481650233984,
+    "mid": 244.289761467032,
+    "stack_high": 269.205895530207,
+    "p10": 220.8516099404805,
+    "p50": 244.95795797372256,
+    "p90": 270.93134189642205
+   },
+   "allin_B": {
+    "stack_low": 249.2437368312441,
+    "mid": 371.40123296926544,
+    "stack_high": 880.8600649630322,
+    "p10": 297.4243748662231,
+    "p50": 401.19961311050315,
+    "p90": 611.8234112596117
+   },
+   "energy_B": {
+    "stack_low": 185.43445658517794,
+    "mid": 205.99821475618936,
+    "stack_high": 223.29565807259868,
+    "p10": 183.61430450030082,
+    "p50": 206.05805570832973,
+    "p90": 230.51948451581364
+   }
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 6,
+   "campus_mw": 177.97,
+   "fraction": 0.516,
+   "inverter_mw": 200,
+   "bess_mwh": 400.0,
+   "flywheel_mw": 0.0,
+   "capex_A_ERCOT": {
+    "stack_low": 6375456638.888889,
+    "mid": 7819004991.069959,
+    "stack_high": 9272717903.733622,
+    "p10": 6991765165.988761,
+    "p50": 7816041973.783535,
+    "p90": 8653628774.661879
+   },
+   "capex_B": {
+    "stack_low": 6358197500.0,
+    "mid": 7773669500.0,
+    "stack_high": 9190604000.0,
+    "p10": 6946834352.305648,
+    "p50": 7775630340.346725,
+    "p90": 8609783797.876158
+   },
+   "capex_storage": {
+    "stack_low": 107100000.0,
+    "mid": 146881250.0,
+    "stack_high": 188125000.0,
+    "p10": 131117494.97232403,
+    "p50": 146668408.39948785,
+    "p90": 162675053.86749962
+   },
+   "capex_per_mw_it_A_ERCOT_mid": 52152776.3286307,
+   "capex_per_gpu_A_ERCOT_mid": 102838.34426386205,
+   "allin_A_ERCOT": {
+    "stack_low": 327.5944221103939,
+    "mid": 393.70320231996067,
+    "stack_high": 451.5717450136321,
+    "p10": 340.7351263501087,
+    "p50": 394.20634710440544,
+    "p90": 447.9646507127426
+   },
+   "energy_A_ERCOT": {
+    "stack_low": 327.3136612773112,
+    "mid": 392.97542903982315,
+    "stack_high": 450.4669811423984,
+    "p10": 340.06475213647747,
+    "p50": 393.5766875949554,
+    "p90": 447.1689346238869
+   },
+   "allin_A_PJM": {
+    "stack_low": 356.90922924848786,
+    "mid": 422.48791176297095,
+    "stack_high": 479.8733391986233,
+    "p10": 369.51107855605096,
+    "p50": 423.66271350740794,
+    "p90": 477.0497997006625
+   },
+   "energy_A_PJM": {
+    "stack_low": 356.8071344000942,
+    "mid": 422.22326693382996,
+    "stack_high": 479.47160688181106,
+    "p10": 369.2770537408516,
+    "p50": 423.4460872601852,
+    "p90": 476.879334093557
+   },
+   "allin_B": {
+    "stack_low": 387.9984141077212,
+    "mid": 548.4126043099492,
+    "stack_high": 685.2126583867715,
+    "p10": 450.8606421407153,
+    "p50": 548.6480027810812,
+    "p90": 650.8361004707205
+   },
+   "energy_B": {
+    "stack_low": 324.1891338616551,
+    "mid": 383.00958609687314,
+    "stack_high": 434.12996037911034,
+    "p10": 331.1526493031816,
+    "p50": 383.5128071143811,
+    "p90": 436.4439644294639
+   }
+  }
+ ],
+ "g5_design": [
+  {
+   "reactor": "NuScale",
+   "halls": 6,
+   "arch": "A",
+   "inverter_mw": 25.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 79.2,
+   "fails": [],
+   "nofast_score": 71.21,
+   "nofast_fails": [
+    "S1",
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 80.46,
+    "fails": [],
+    "fast": "Both 66.5",
+    "ess": "TENER 64u 200MW/400MWh"
+   },
+   "capex_mid": 7501338991.069959,
+   "capex_storage_mid": 57715250.0,
+   "allin": [
+    316.3156000945117,
+    347.01472217639133,
+    381.17409267478405
+   ],
+   "allin_PJM": [
+    344.5876242718349,
+    375.8356906999516,
+    412.5361437395548
+   ]
+  },
+  {
+   "reactor": "NuScale",
+   "halls": 6,
+   "arch": "B",
+   "inverter_mw": 25.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 78.57,
+   "fails": [],
+   "nofast_score": 69.48,
+   "nofast_fails": [
+    "S1",
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 80.03,
+    "fails": [],
+    "fast": "Both 66.5",
+    "ess": "Megapack 38u 148MW/593MWh"
+   },
+   "capex_mid": 7456003500.0,
+   "capex_storage_mid": 57715250.0,
+   "allin": [
+    317.98034060107204,
+    348.7063984806917,
+    383.03532542799496
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 6,
+   "arch": "A",
+   "inverter_mw": 200.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 72.59,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 72.42,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 62.51,
+    "fails": [
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 7799488991.069959,
+   "capex_storage_mid": 179865250.0,
+   "allin": [
+    330.81294578015445,
+    372.3331941639273,
+    417.8917179127737
+   ],
+   "allin_PJM": [
+    358.9603041802161,
+    401.11790360693755,
+    448.19561429962096
+   ]
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 6,
+   "arch": "B",
+   "inverter_mw": 200.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 63.09,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 62.96,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 60.03,
+    "fails": [
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 7754153500.0,
+   "capex_storage_mid": 179865250.0,
+   "allin": [
+    432.61687515626727,
+    527.0425961539158,
+    624.9478969031668
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 6,
+   "arch": "A",
+   "inverter_mw": 200.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 76.0,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 75.94,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 74.49,
+    "fails": [
+     "S7a"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 7851988991.069959,
+   "capex_storage_mid": 179865250.0,
+   "allin": [
+    343.4706938906157,
+    396.5286507762822,
+    450.75998650654134
+   ],
+   "allin_PJM": [
+    372.33192486327465,
+    425.31336021929246,
+    480.080224481108
+   ]
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 6,
+   "arch": "B",
+   "inverter_mw": 200.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 67.42,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 67.35,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 66.24,
+    "fails": [
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 7806653500.0,
+   "capex_storage_mid": 179865250.0,
+   "allin": [
+    453.66381177981907,
+    551.2380527662708,
+    653.9682353563214
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "NuScale",
+   "halls": 7,
+   "arch": "A",
+   "inverter_mw": 50.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 78.91,
+   "fails": [],
+   "nofast_score": 71.22,
+   "nofast_fails": [
+    "S1",
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 79.34,
+    "fails": [],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 7958906364.581618,
+   "capex_storage_mid": 75962125.0,
+   "allin": [
+    275.4115287278917,
+    301.87087179567953,
+    331.4037209382046
+   ],
+   "allin_PJM": [
+    303.5454187497904,
+    330.6927185422171,
+    362.6858615797438
+   ]
+  },
+  {
+   "reactor": "NuScale",
+   "halls": 7,
+   "arch": "B",
+   "inverter_mw": 50.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 78.7,
+   "fails": [],
+   "nofast_score": 69.81,
+   "nofast_fails": [
+    "S1",
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 79.07,
+    "fails": [],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 7911531625.0,
+   "capex_storage_mid": 75962125.0,
+   "allin": [
+    277.3981105302088,
+    303.85323990545015,
+    333.72028912618845
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 7,
+   "arch": "A",
+   "inverter_mw": 250.0,
+   "fast": "Flywheel 42.5",
+   "fast_mw": 42.5,
+   "score": 72.04,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 71.95,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 61.53,
+    "fails": [
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "TENER 64u 200MW/400MWh"
+   },
+   "capex_mid": 8262602364.581618,
+   "capex_storage_mid": 203658125.0,
+   "allin": [
+    289.084311147618,
+    324.69415576004576,
+    363.85561085092803
+   ],
+   "allin_PJM": [
+    316.8351470223186,
+    353.47974342603317,
+    394.3293036509857
+   ]
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 7,
+   "arch": "B",
+   "inverter_mw": 250.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 62.51,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 62.35,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 59.11,
+    "fails": [
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "TENER 64u 200MW/400MWh"
+   },
+   "capex_mid": 8227131625.0,
+   "capex_storage_mid": 215562125.0,
+   "allin": [
+    388.3081541613325,
+    480.56828731642895,
+    576.0287104343455
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 7,
+   "arch": "A",
+   "inverter_mw": 250.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 75.58,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 75.53,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 73.89,
+    "fails": [
+     "S7a"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 8327006364.581618,
+   "capex_storage_mid": 215562125.0,
+   "allin": [
+    302.72730470430497,
+    348.5324131808751,
+    395.4737133242624
+   ],
+   "allin_PJM": [
+    331.4736414343052,
+    377.3180008468625,
+    424.57057747778174
+   ]
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 7,
+   "arch": "B",
+   "inverter_mw": 250.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 66.82,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 66.79,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 65.83,
+    "fails": [
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 8279631625.0,
+   "capex_storage_mid": 215562125.0,
+   "allin": [
+    408.48989965939137,
+    503.5325069763339,
+    602.1071963439052
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "NuScale",
+   "halls": 8,
+   "arch": "A",
+   "inverter_mw": 50.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 74.62,
+   "fails": [
+    "S1"
+   ],
+   "nofast_score": 70.78,
+   "nofast_fails": [
+    "S1",
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 75.77,
+    "fails": [
+     "S7a"
+    ],
+    "fast": "Both 66.5",
+    "ess": "TENER 64u 200MW/400MWh"
+   },
+   "capex_mid": 8399023738.093278,
+   "capex_storage_mid": 76759000.0,
+   "allin": [
+    243.40275715942846,
+    266.58586953137103,
+    292.46290247081043
+   ],
+   "allin_PJM": [
+    271.39937845950567,
+    295.40837494514153,
+    323.684650062499
+   ]
+  },
+  {
+   "reactor": "NuScale",
+   "halls": 8,
+   "arch": "B",
+   "inverter_mw": 50.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 73.2,
+   "fails": [
+    "S1"
+   ],
+   "nofast_score": 68.8,
+   "nofast_fails": [
+    "S1",
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 75.14,
+    "fails": [
+     "S7a"
+    ],
+    "fast": "Both 66.5",
+    "ess": "TENER 64u 200MW/400MWh"
+   },
+   "capex_mid": 8349609750.0,
+   "capex_storage_mid": 76759000.0,
+   "allin": [
+    245.48158144262402,
+    268.78625649524434,
+    295.07849137528285
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 8,
+   "arch": "A",
+   "inverter_mw": 275.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 71.64,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 71.5,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 57.17,
+    "fails": [
+     "S1",
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 8732073738.093279,
+   "capex_storage_mid": 233809000.0,
+   "allin": [
+    257.7151352071418,
+    289.0673285599776,
+    323.64871348843025
+   ],
+   "allin_PJM": [
+    285.5237515862075,
+    317.85357489319796,
+    353.9549125246618
+   ]
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 8,
+   "arch": "B",
+   "inverter_mw": 275.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 61.98,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 61.87,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 54.12,
+    "fails": [
+     "S1",
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 38u 148MW/593MWh"
+   },
+   "capex_mid": 8682659750.0,
+   "capex_storage_mid": 233809000.0,
+   "allin": [
+    353.4746281542927,
+    444.2854412095391,
+    537.9950120275473
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 8,
+   "arch": "A",
+   "inverter_mw": 275.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 75.18,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 75.14,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 73.52,
+    "fails": [
+     "S7a"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 8784573738.093279,
+   "capex_storage_mid": 233809000.0,
+   "allin": [
+    270.79361612253126,
+    311.1081205055452,
+    352.0794527373566
+   ],
+   "allin_PJM": [
+    299.34862297488456,
+    339.89436683876545,
+    381.53821003066025
+   ]
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 8,
+   "arch": "B",
+   "inverter_mw": 275.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 66.27,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 66.19,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 65.12,
+    "fails": [
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Flywheel 42.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 8735159750.0,
+   "capex_storage_mid": 233809000.0,
+   "allin": [
+    373.81715515531425,
+    466.32623315510665,
+    562.5655584814002
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "NuScale",
+   "halls": 9,
+   "arch": "A",
+   "inverter_mw": 75.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 74.82,
+   "fails": [
+    "S1"
+   ],
+   "nofast_score": 74.24,
+   "nofast_fails": [
+    "S1"
+   ],
+   "catalogue": {
+    "score": 74.67,
+    "fails": [
+     "S1"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 8856591111.604939,
+   "capex_storage_mid": 95005875.0,
+   "allin": [
+    219.8143456562443,
+    240.44061846023058,
+    263.58444355551666
+   ],
+   "allin_PJM": [
+    247.69548808418455,
+    269.2701078643985,
+    294.7632767856199
+   ]
+  },
+  {
+   "reactor": "NuScale",
+   "halls": 9,
+   "arch": "B",
+   "inverter_mw": 75.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 73.92,
+   "fails": [
+    "S1"
+   ],
+   "nofast_score": 73.27,
+   "nofast_fails": [
+    "S1"
+   ],
+   "catalogue": {
+    "score": 74.04,
+    "fails": [
+     "S1"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 8805137875.0,
+   "capex_storage_mid": 95005875.0,
+   "allin": [
+    236.22741978594672,
+    268.07623700589306,
+    278.35819503240793
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 9,
+   "arch": "A",
+   "inverter_mw": 300.0,
+   "fast": "None",
+   "fast_mw": 0.0,
+   "score": 70.86,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 70.86,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 56.36,
+    "fails": [
+     "S1",
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9156657111.604939,
+   "capex_storage_mid": 219071875.0,
+   "allin": [
+    230.80391923072304,
+    258.79413461943574,
+    289.5206615715818
+   ],
+   "allin_PJM": [
+    258.8236482478082,
+    287.58089324939283,
+    319.68859842070344
+   ]
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 9,
+   "arch": "B",
+   "inverter_mw": 300.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 61.29,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 61.18,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 53.2,
+    "fails": [
+     "S1",
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9138187875.0,
+   "capex_storage_mid": 252055875.0,
+   "allin": [
+    326.38538184145847,
+    416.0654497930692,
+    508.35419734507065
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 9,
+   "arch": "A",
+   "inverter_mw": 300.0,
+   "fast": "None",
+   "fast_mw": 0.0,
+   "score": 74.43,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 74.43,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 72.56,
+    "fails": [
+     "S7a"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9209157111.604939,
+   "capex_storage_mid": 219071875.0,
+   "allin": [
+    244.26262577523204,
+    280.11670500940744,
+    316.7963844980215
+   ],
+   "allin_PJM": [
+    272.78205322731924,
+    308.90346363936453,
+    346.1528856898067
+   ]
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 9,
+   "arch": "B",
+   "inverter_mw": 300.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 65.75,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 65.64,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 64.18,
+    "fails": [
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9190687875.0,
+   "capex_storage_mid": 252055875.0,
+   "allin": [
+    346.87290014255234,
+    437.38802018304096,
+    532.0040059367327
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "NuScale",
+   "halls": 10,
+   "arch": "A",
+   "inverter_mw": 100.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 74.35,
+   "fails": [
+    "S1"
+   ],
+   "nofast_score": 73.97,
+   "nofast_fails": [
+    "S1"
+   ],
+   "catalogue": {
+    "score": 73.92,
+    "fails": [
+     "S1"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9314158485.116598,
+   "capex_storage_mid": 113252750.0,
+   "allin": [
+    201.08614742589253,
+    219.76953904480047,
+    240.66119455395383
+   ],
+   "allin_PJM": [
+    228.82609158408926,
+    248.65732992977703,
+    271.8240616088918
+   ]
+  },
+  {
+   "reactor": "NuScale",
+   "halls": 10,
+   "arch": "B",
+   "inverter_mw": 100.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 73.39,
+   "fails": [
+    "S1"
+   ],
+   "nofast_score": 72.97,
+   "nofast_fails": [
+    "S1"
+   ],
+   "catalogue": {
+    "score": 73.17,
+    "fails": [
+     "S1"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9260666000.0,
+   "capex_storage_mid": 113252750.0,
+   "allin": [
+    229.35166865979193,
+    244.64106269864905,
+    281.7622706832368
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 10,
+   "arch": "A",
+   "inverter_mw": 350.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 69.8,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 69.76,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 50.96,
+    "fails": [
+     "S1",
+     "S4",
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9664658485.116598,
+   "capex_storage_mid": 287752750.0,
+   "allin": [
+    213.68169602553363,
+    239.10780919760776,
+    267.1716807252344
+   ],
+   "allin_PJM": [
+    241.6393055259831,
+    267.89497766495424,
+    297.2309332044286
+   ]
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 10,
+   "arch": "B",
+   "inverter_mw": 350.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 60.08,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 60.02,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 46.91,
+    "fails": [
+     "S1",
+     "S4",
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Flywheel 42.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9611166000.0,
+   "capex_storage_mid": 287752750.0,
+   "allin": [
+    305.6830126509501,
+    394.631148242913,
+    486.04876496617817
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 10,
+   "arch": "A",
+   "inverter_mw": 350.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 74.36,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 74.29,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 71.87,
+    "fails": [
+     "S7a"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9717158485.116598,
+   "capex_storage_mid": 287752750.0,
+   "allin": [
+    227.50046489160715,
+    259.8558023431029,
+    293.0766453635098
+   ],
+   "allin_PJM": [
+    255.8207536289148,
+    288.6429708104493,
+    322.6184865793753
+   ]
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 10,
+   "arch": "B",
+   "inverter_mw": 350.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 65.15,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 65.08,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 63.13,
+    "fails": [
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9663666000.0,
+   "capex_storage_mid": 287752750.0,
+   "allin": [
+    326.07033643616666,
+    415.37914138840813,
+    509.25450661007403
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "NuScale",
+   "halls": 11,
+   "arch": "A",
+   "inverter_mw": 125.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 71.37,
+   "fails": [
+    "S1"
+   ],
+   "nofast_score": 70.99,
+   "nofast_fails": [
+    "S1"
+   ],
+   "catalogue": {
+    "score": 67.75,
+    "fails": [
+     "S1",
+     "S4"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9771725858.628258,
+   "capex_storage_mid": 131499625.0,
+   "allin": [
+    185.82535153335684,
+    202.85683770490306,
+    221.99340399074845
+   ],
+   "allin_PJM": [
+    213.6105221999856,
+    231.79232980145036,
+    253.26756772615514
+   ]
+  },
+  {
+   "reactor": "NuScale",
+   "halls": 11,
+   "arch": "B",
+   "inverter_mw": 125.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 63.49,
+   "fails": [
+    "S1",
+    "S7a"
+   ],
+   "nofast_score": 63.09,
+   "nofast_fails": [
+    "S1",
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 65.15,
+    "fails": [
+     "S1",
+     "S4"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 9716194125.0,
+   "capex_storage_mid": 131499625.0,
+   "allin": [
+    222.87628466519152,
+    246.1724896910097,
+    293.3953043276265
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 11,
+   "arch": "A",
+   "inverter_mw": 300.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 67.66,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 67.57,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 49.63,
+    "fails": [
+     "S1",
+     "S4",
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 10069875858.628258,
+   "capex_storage_mid": 253649625.0,
+   "allin": [
+    194.60457989664422,
+    217.3080562107742,
+    242.81639710549734
+   ],
+   "allin_PJM": [
+    222.52090081098586,
+    246.09555999962103,
+    272.82890552159427
+   ]
+  },
+  {
+   "reactor": "BWRX-300",
+   "halls": 11,
+   "arch": "B",
+   "inverter_mw": 300.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 57.18,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 57.03,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 45.28,
+    "fails": [
+     "S1",
+     "S4",
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 10014344125.0,
+   "capex_storage_mid": 253649625.0,
+   "allin": [
+    298.89813304870864,
+    372.9423866727135,
+    613.1180393633357
+   ],
+   "allin_PJM": null
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 11,
+   "arch": "A",
+   "inverter_mw": 375.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 73.68,
+   "fails": [
+    "S7a"
+   ],
+   "nofast_score": 73.62,
+   "nofast_fails": [
+    "S7a"
+   ],
+   "catalogue": {
+    "score": 70.8,
+    "fails": [
+     "S7a"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 10174725858.628258,
+   "capex_storage_mid": 305999625.0,
+   "allin": [
+    210.95685900965896,
+    240.699645019024,
+    270.87045987638476
+   ],
+   "allin_PJM": [
+    239.31597064584275,
+    269.4871488078709,
+    300.51704677038805
+   ]
+  },
+  {
+   "reactor": "Natrium",
+   "halls": 11,
+   "arch": "B",
+   "inverter_mw": 375.0,
+   "fast": "Both 66.5",
+   "fast_mw": 66.5,
+   "score": 63.37,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "nofast_score": 63.29,
+   "nofast_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "catalogue": {
+    "score": 60.98,
+    "fails": [
+     "S7a",
+     "S7b"
+    ],
+    "fast": "Both 66.5",
+    "ess": "Megapack 48u 187MW/749MWh"
+   },
+   "capex_mid": 10119194125.0,
+   "capex_storage_mid": 305999625.0,
+   "allin": [
+    308.5169282764157,
+    396.3339754809633,
+    489.8713143585303
+   ],
+   "allin_PJM": null
+  }
+ ]
+}

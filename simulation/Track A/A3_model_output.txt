@@ -1,0 +1,176 @@
+==============================================================================
+A3.1 §1 — THE FOUR CONSTRAINTS ON THE 8-RACK POD
+==============================================================================
+  Reference rack: 142 kW nominal, 155 kW peak (factor 1.092)
+  LV plane 480 VAC 3-ph = 831.4 W/A; NEC continuous factor 1.25
+
+  Constraint                          max kW/rack  GB300 peak uses
+------------------------------------------------------------------------------
+  Rack whip — 250 kcmil Cu, NEC 310.16     169.6 kW             91 %
+  Pod busway — 2000 A, 8 racks           166.3 kW             93 %
+  In-row CDU — 1.3 MW, 8 racks           162.5 kW             95 %
+  Unit substation — 3000 kVA, 2 pods     171.0 kW             91 %
+------------------------------------------------------------------------------
+  BINDING: In-row CDU — 1.3 MW, 8 racks at 162.5 kW/rack peak
+  Headroom above the GB300 peak: 4.8 %
+
+  The three pod-level limits — cable ampacity, busway ampacity and
+  CDU thermal capacity — are independent and land within 7.1 kW (4.4 %) of each other.
+
+==============================================================================
+A3.1 §2 — PER-RACK CURRENT AND THE 800 VDC QUESTION
+==============================================================================
+   kW/rack  480VAC 3ph    x1.25  415VAC 3ph    800VDC    x1.25              connection
+------------------------------------------------------------------------------
+       130         171      213         197       177      222          250 kcmil whip
+       142         186      233         216       194      242          250 kcmil whip
+       165         217      271         251       225      281        2x parallel whip
+       200         263      328         304       273      341        2x parallel whip
+       250         328      410         380       341      426        2x parallel whip
+       300         394      492         456       409      512        2x parallel whip
+       400         525      656         607       546      682    4x parallel / busbar
+       600         788      985         911       819     1023    4x parallel / busbar
+       710         932     1165        1078       969     1211      BOLTED BUSBAR ONLY
+      1000        1313     1641        1519      1364     1706      BOLTED BUSBAR ONLY
+------------------------------------------------------------------------------
+  800 VDC conductor metal vs 415 VAC 3-ph: 40 % less  (vendor claim ~45 %)
+  800 VDC conductor metal vs 480 VAC 3-ph: 31 % less
+
+  480 VAC 3-ph moves 831 W/A against 800 VDC's 800 —
+  so the AC plane carries MORE power per amp.  The DC benefit is
+  conductor COUNT (2 vs 3), not amps.  A2.4-a's 480 V selection has
+  already banked 14 % of it.
+
+==============================================================================
+A3.1 §3 — TIER RATIOS vs DENSITY, AT A FIXED 199.9 MW IT CAMPUS
+==============================================================================
+
+  MECHANISM A — more GPUs per rack, per-GPU TDP unchanged
+   kW/rack   racks      GPUs   net MW  net %IT  cool MW  BOP MW  facility
+------------------------------------------------------------------------------
+       142    1408    101358    16.49    8.25%    18.99   0.290     235.7
+       200    1000    101358    16.49    8.25%    18.99   0.206     235.6
+       300     666    101358    16.49    8.25%    18.99   0.137     235.5
+       600     333    101358    16.49    8.25%    18.99   0.069     235.4
+       710     282    101358    16.49    8.25%    18.99   0.058     235.4
+      1000     200    101358    16.49    8.25%    18.99   0.041     235.4
+
+  MECHANISM B — same 72 GPUs per rack, per-GPU TDP scales
+   kW/rack   racks      GPUs   net MW  net %IT  cool MW  BOP MW  facility
+------------------------------------------------------------------------------
+       142    1408    101358    16.49    8.25%    18.99   0.290     235.7
+       200    1000     71964    11.71    5.86%    18.99   0.206     230.8
+       300     666     47976     7.80    3.90%    18.99   0.137     226.8
+       600     333     23988     3.90    1.95%    18.99   0.069     222.9
+       710     282     20272     3.30    1.65%    18.99   0.058     222.2
+      1000     200     14393     2.34    1.17%    18.99   0.041     221.3
+------------------------------------------------------------------------------
+  Mechanism A leaves the network tier EXACTLY unchanged: packing more
+  GPUs into a rack does not change how many GPUs a 200 MW campus has.
+  Mechanism B halves it when per-GPU power doubles.
+
+  => kW/rack does not drive the network tier.  W/GPU does.
+
+==============================================================================
+A3.1 §4 — THE COOLING RATIO IS NOT THE DENSITY-SENSITIVE TIER
+==============================================================================
+  The A3 scope note predicted 'the cooling ratio drops further as the
+  liquid fraction rises'.  A1.3's own sensitivity table settles it:
+
+     f_liq = 0.75  ->  cooling ratio 0.0970
+     f_liq = 0.80  ->  cooling ratio 0.0960
+     f_liq = 0.85  ->  cooling ratio 0.0950
+     f_liq = 0.90  ->  cooling ratio 0.0940
+     f_liq = 0.95  ->  cooling ratio 0.0930
+
+  Span over the whole plausible range: 0.004
+  Against CHILLER_FRACTION's span of 0.079 — twenty times larger.
+
+  The ratio is set by how much heat goes through a CHILLER and by
+  pump/fan pressure drops, both of which are per-MW-of-heat terms.
+  Density changes W/m2, not W, and the plant is sized on W.
+
+  => COOLING RATIO IS DENSITY-INVARIANT to within 0.004.
+     The A3 scope note was wrong, and in the direction that would
+     have flattered a high-density design.
+
+==============================================================================
+A3.2 — DOES THE A2 ARCHITECTURE SURVIVE 5x DENSITY?
+==============================================================================
+  5x the reference rack = 710 kW nominal, 775 kW peak
+
+  Element                                       today        at 5x
+------------------------------------------------------------------------------
+  Racks per in-row CDU                              8          1.7
+  Racks per 2000 A busway run                       8          1.7
+  Racks per 3000 kVA substation                    16          3.5
+  Rack whip current (peak, x1.25)               233 A       1165 A
+  Racks per 24.99 MW hall                         176         35.2
+  Halls per 199.9 MW campus                         8            8
+------------------------------------------------------------------------------
+  Everything defined in MW is unchanged.  Everything defined in
+  RACKS shrinks by 5x.  The pod stops being 8 racks and becomes ~2.
+
+==============================================================================
+A3.2 §6 — RE-SIZING THE POD: IT IS A 1.3 MW BLOCK, NOT AN 8-RACK BLOCK
+==============================================================================
+   kW/rack  racks/pod   pod MW  CDU used  racks/xfmr  racks/hall    limited by
+------------------------------------------------------------------------------
+       130          9    1.170       98%        19.3       192.2           CDU
+       142          8    1.136       95%        17.7       176.0           CDU
+       165          7    1.155       97%        15.2       151.5           CDU
+       200          5    1.000       84%        12.5       125.0           CDU
+       250          4    1.000       84%        10.0       100.0           CDU
+       300          3    0.900       76%         8.4        83.3           CDU
+       400          2    0.800       67%         6.3        62.5           CDU
+       600          1    0.600       50%         4.2        41.6           CDU
+       710          1    0.710       60%         3.5        35.2           CDU
+      1000          1    1.000       84%         2.5        25.0           CDU
+------------------------------------------------------------------------------
+  The busway caps a pod at 1.330 MW and the CDU at 1.300 MW.
+  Those two numbers were chosen independently — A2.5 from NEC ampacity,
+  A1.2 from a vendor CDU catalogue — and they agree to 2 %.
+
+  => The pod is a ~1.3 MW thermal-electrical block.  Density sets how
+     many racks fit inside it.  The BLOCK survives 5x; the 8 does not.
+
+  And note the CDU-used column: racks are LUMPY.  At the reference
+  density the 8-rack pod fills 95 % of a 1.3 MW CDU; above it the
+  quantisation strands capacity, down to 50 % at 600 kW/rack.  Higher
+  density does not automatically mean better plant utilisation.
+
+==============================================================================
+A3.2 §7 — A2 DECISION BY DECISION
+==============================================================================
+  A2 decision                                                 at 5x
+------------------------------------------------------------------------------
+  A2.1-a  34.5 kV distribution                             SURVIVES
+                                         fault duty is source-driven; density does not move it
+  A2.2    3000 kVA unit substation                         SURVIVES
+                                         defined in kVA; serves fewer racks, same MW
+  A2.2    1 substation per 2 pods                          SURVIVES
+                                         pod stays ~1.3 MW, so 2 pods stays ~2.6 MW
+  A2.3    LV fault duty 58.7 kA                           SURVIVES*
+                                         *only if the 3000 kVA block is kept; scaling the xfmr raises it
+  A2.4-a  480 VAC LV plane                 SURVIVES to ~170 kW/rack
+                                         then the whip, not the plane, is what fails
+  A2.4-b  no UPS, ride-through only                        SURVIVES
+                                         a topology choice, independent of density
+  A2.5    2 x 2000 A busway per sub       SURVIVES as a 1.33 MW cap
+                                         racks per run falls 8 -> 2 at 5x
+  A2.5    250 kcmil rack whip                 BREAKS at 170 kW/rack
+                                         at 5x needs ~1165 A: a bolted busbar, not a whip
+  A1.2    8-rack pod / 1.3 MW CDU             BREAKS at 162 kW/rack
+                                         the binding constraint, and it is thermal not electrical
+  A2.6    device 27 / 49 / 81 settings                     SURVIVES
+                                         all per-device or per-cent-of-load; none is per-rack
+  A2.9-a  secondary restoration                            SURVIVES
+                                         a control decision on the SMR speed reference
+  A2.10-a constant-power load model                        SURVIVES
+                                         a load-class property, not a density property
+  A1.2    24.99 MW hall = 1 UFLS block                     SURVIVES
+                                         defined in MW; 176 racks becomes 35
+------------------------------------------------------------------------------
+  11 of 13 survive.  Both failures are at or
+  below the rack connection, and the FIRST one is thermal.
+==============================================================================

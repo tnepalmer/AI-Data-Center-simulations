@@ -1,0 +1,5727 @@
+{
+ "cases": {
+  "NuScale|6|A": {
+   "reactor": "NuScale",
+   "halls": 6,
+   "arch": "A",
+   "S": 600.0,
+   "S_pack": 465.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 68139,
+   "built_acres": 16.8,
+   "equip_acres": 22.7,
+   "coverage": 0.189,
+   "it_mw": 149.94,
+   "facility_mw": 177.96,
+   "racks": 1056,
+   "subs": 72,
+   "frac": 0.578,
+   "mw_it_per_acre": 1.69,
+   "q_dc": 174.7,
+   "n_dry": 117,
+   "dry_rows": 8,
+   "field": [
+    200.0,
+    52.6
+   ],
+   "block": [
+    170.0,
+    103.4
+   ],
+   "cols": 3,
+   "inv": 25.0,
+   "mwh": 50.0,
+   "n_mp": 13,
+   "mp_rows": 2,
+   "yard": [
+    94.0,
+    9.3
+   ],
+   "mp_mwh": 50.1,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 692.0,
+   "reject_ratio": 3.96,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 79.2,
+   "fails": [],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 212.25,
+     "y": 227.29,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 105.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 52.64
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 325.0,
+     "y": 30.0,
+     "w": 170.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 240.0,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 261.35,
+     "w": 94.0,
+     "h": 9.3
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 290.65,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 330.65,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 53.4,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "NuScale|6|B": {
+   "reactor": "NuScale",
+   "halls": 6,
+   "arch": "B",
+   "S": 600.0,
+   "S_pack": 465.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 70758,
+   "built_acres": 17.5,
+   "equip_acres": 23.6,
+   "coverage": 0.197,
+   "it_mw": 149.94,
+   "facility_mw": 177.96,
+   "racks": 1056,
+   "subs": 72,
+   "frac": 0.578,
+   "mw_it_per_acre": 1.69,
+   "q_dc": 174.7,
+   "n_dry": 117,
+   "dry_rows": 8,
+   "field": [
+    200.0,
+    52.6
+   ],
+   "block": [
+    170.0,
+    103.4
+   ],
+   "cols": 3,
+   "inv": 25.0,
+   "mwh": 50.0,
+   "n_mp": 13,
+   "mp_rows": 2,
+   "yard": [
+    94.0,
+    9.3
+   ],
+   "mp_mwh": 50.1,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "bs",
+    "label": "Black-start generation",
+    "units": 3,
+    "unit_mw": 9.7,
+    "mw": 29.1,
+    "firm": 19.4,
+    "dims": [
+     80.9,
+     32.4
+    ],
+    "note": "F-bs R-bs2: 16-20 MW firm with N+1"
+   },
+   "reject": 692.0,
+   "reject_ratio": 3.96,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 78.57,
+   "fails": [],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 212.25,
+     "y": 227.29,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 105.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 52.64
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 325.0,
+     "y": 30.0,
+     "w": 170.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 240.0,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 261.35,
+     "w": 94.0,
+     "h": 9.3
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 290.65,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 330.65,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "bs",
+     "x": 259.54,
+     "y": 537.63,
+     "w": 80.92,
+     "h": 32.37
+    }
+   ],
+   "epz_sens": {
+    "200": 53.4,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "NuScale|7|A": {
+   "reactor": "NuScale",
+   "halls": 7,
+   "arch": "A",
+   "S": 600.0,
+   "S_pack": 505.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 75478,
+   "built_acres": 18.7,
+   "equip_acres": 25.2,
+   "coverage": 0.21,
+   "it_mw": 174.93,
+   "facility_mw": 207.62,
+   "racks": 1232,
+   "subs": 84,
+   "frac": 0.674,
+   "mw_it_per_acre": 1.97,
+   "q_dc": 203.8,
+   "n_dry": 136,
+   "dry_rows": 9,
+   "field": [
+    200.0,
+    59.2
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 50.0,
+   "mwh": 100.0,
+   "n_mp": 26,
+   "mp_rows": 3,
+   "yard": [
+    94.0,
+    14.0
+   ],
+   "mp_mwh": 100.2,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 692.0,
+   "reject_ratio": 3.4,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 78.91,
+   "fails": [],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 212.25,
+     "y": 227.29,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 78.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 59.22
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 298.0,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 240.0,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 259.02,
+     "w": 94.0,
+     "h": 13.95
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 292.97,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 332.97,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 63.0,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "NuScale|7|B": {
+   "reactor": "NuScale",
+   "halls": 7,
+   "arch": "B",
+   "S": 600.0,
+   "S_pack": 505.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 78097,
+   "built_acres": 19.3,
+   "equip_acres": 26.1,
+   "coverage": 0.217,
+   "it_mw": 174.93,
+   "facility_mw": 207.62,
+   "racks": 1232,
+   "subs": 84,
+   "frac": 0.674,
+   "mw_it_per_acre": 1.97,
+   "q_dc": 203.8,
+   "n_dry": 136,
+   "dry_rows": 9,
+   "field": [
+    200.0,
+    59.2
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 50.0,
+   "mwh": 100.0,
+   "n_mp": 26,
+   "mp_rows": 3,
+   "yard": [
+    94.0,
+    14.0
+   ],
+   "mp_mwh": 100.2,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "bs",
+    "label": "Black-start generation",
+    "units": 3,
+    "unit_mw": 9.7,
+    "mw": 29.1,
+    "firm": 19.4,
+    "dims": [
+     80.9,
+     32.4
+    ],
+    "note": "F-bs R-bs2: 16-20 MW firm with N+1"
+   },
+   "reject": 692.0,
+   "reject_ratio": 3.4,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 78.7,
+   "fails": [],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 212.25,
+     "y": 227.29,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 78.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 59.22
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 298.0,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 240.0,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 259.02,
+     "w": 94.0,
+     "h": 13.95
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 292.97,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 332.97,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "bs",
+     "x": 259.54,
+     "y": 537.63,
+     "w": 80.92,
+     "h": 32.37
+    }
+   ],
+   "epz_sens": {
+    "200": 63.0,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "NuScale|8|A": {
+   "reactor": "NuScale",
+   "halls": 8,
+   "arch": "A",
+   "S": 600.0,
+   "S_pack": 505.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 76794,
+   "built_acres": 19.0,
+   "equip_acres": 25.6,
+   "coverage": 0.213,
+   "it_mw": 199.92,
+   "facility_mw": 237.28,
+   "racks": 1408,
+   "subs": 96,
+   "frac": 0.77,
+   "mw_it_per_acre": 2.25,
+   "q_dc": 232.9,
+   "n_dry": 156,
+   "dry_rows": 10,
+   "field": [
+    200.0,
+    65.8
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 50.0,
+   "mwh": 100.0,
+   "n_mp": 26,
+   "mp_rows": 3,
+   "yard": [
+    94.0,
+    14.0
+   ],
+   "mp_mwh": 100.2,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 692.0,
+   "reject_ratio": 2.97,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 74.62,
+   "fails": [
+    "S1"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 212.25,
+     "y": 227.29,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 78.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 65.8
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 298.0,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 240.0,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 259.02,
+     "w": 94.0,
+     "h": 13.95
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 292.97,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 332.97,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 63.0,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "NuScale|8|B": {
+   "reactor": "NuScale",
+   "halls": 8,
+   "arch": "B",
+   "S": 600.0,
+   "S_pack": 505.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 79413,
+   "built_acres": 19.6,
+   "equip_acres": 26.5,
+   "coverage": 0.221,
+   "it_mw": 199.92,
+   "facility_mw": 237.28,
+   "racks": 1408,
+   "subs": 96,
+   "frac": 0.77,
+   "mw_it_per_acre": 2.25,
+   "q_dc": 232.9,
+   "n_dry": 156,
+   "dry_rows": 10,
+   "field": [
+    200.0,
+    65.8
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 50.0,
+   "mwh": 100.0,
+   "n_mp": 26,
+   "mp_rows": 3,
+   "yard": [
+    94.0,
+    14.0
+   ],
+   "mp_mwh": 100.2,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "bs",
+    "label": "Black-start generation",
+    "units": 3,
+    "unit_mw": 9.7,
+    "mw": 29.1,
+    "firm": 19.4,
+    "dims": [
+     80.9,
+     32.4
+    ],
+    "note": "F-bs R-bs2: 16-20 MW firm with N+1"
+   },
+   "reject": 692.0,
+   "reject_ratio": 2.97,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 73.2,
+   "fails": [
+    "S1"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 212.25,
+     "y": 227.29,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 78.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 65.8
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 298.0,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 240.0,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 259.02,
+     "w": 94.0,
+     "h": 13.95
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 292.97,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 332.97,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "bs",
+     "x": 259.54,
+     "y": 537.63,
+     "w": 80.92,
+     "h": 32.37
+    }
+   ],
+   "epz_sens": {
+    "200": 63.0,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "NuScale|9|A": {
+   "reactor": "NuScale",
+   "halls": 9,
+   "arch": "A",
+   "S": 600.0,
+   "S_pack": 560.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 84133,
+   "built_acres": 20.8,
+   "equip_acres": 28.1,
+   "coverage": 0.234,
+   "it_mw": 224.91,
+   "facility_mw": 266.94,
+   "racks": 1584,
+   "subs": 108,
+   "frac": 0.867,
+   "mw_it_per_acre": 2.53,
+   "q_dc": 262.0,
+   "n_dry": 175,
+   "dry_rows": 11,
+   "field": [
+    200.0,
+    72.4
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 75.0,
+   "mwh": 150.0,
+   "n_mp": 39,
+   "mp_rows": 4,
+   "yard": [
+    94.0,
+    18.6
+   ],
+   "mp_mwh": 150.3,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 692.0,
+   "reject_ratio": 2.64,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 74.82,
+   "fails": [
+    "S1"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 212.25,
+     "y": 227.29,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 51.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 72.38
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 271.0,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 256.7,
+     "w": 94.0,
+     "h": 18.6
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 295.3,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 335.3,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 77.5,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "NuScale|9|B": {
+   "reactor": "NuScale",
+   "halls": 9,
+   "arch": "B",
+   "S": 600.0,
+   "S_pack": 560.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 86752,
+   "built_acres": 21.4,
+   "equip_acres": 28.9,
+   "coverage": 0.241,
+   "it_mw": 224.91,
+   "facility_mw": 266.94,
+   "racks": 1584,
+   "subs": 108,
+   "frac": 0.867,
+   "mw_it_per_acre": 2.53,
+   "q_dc": 262.0,
+   "n_dry": 175,
+   "dry_rows": 11,
+   "field": [
+    200.0,
+    72.4
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 75.0,
+   "mwh": 150.0,
+   "n_mp": 39,
+   "mp_rows": 4,
+   "yard": [
+    94.0,
+    18.6
+   ],
+   "mp_mwh": 150.3,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "bs",
+    "label": "Black-start generation",
+    "units": 3,
+    "unit_mw": 9.7,
+    "mw": 29.1,
+    "firm": 19.4,
+    "dims": [
+     80.9,
+     32.4
+    ],
+    "note": "F-bs R-bs2: 16-20 MW firm with N+1"
+   },
+   "reject": 692.0,
+   "reject_ratio": 2.64,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 73.92,
+   "fails": [
+    "S1"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 212.25,
+     "y": 227.29,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 51.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 72.38
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 271.0,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 256.7,
+     "w": 94.0,
+     "h": 18.6
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 295.3,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 335.3,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "bs",
+     "x": 259.54,
+     "y": 537.63,
+     "w": 80.92,
+     "h": 32.37
+    }
+   ],
+   "epz_sens": {
+    "200": 77.5,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "NuScale|10|A": {
+   "reactor": "NuScale",
+   "halls": 10,
+   "arch": "A",
+   "S": 600.0,
+   "S_pack": 560.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 87639,
+   "built_acres": 21.7,
+   "equip_acres": 29.2,
+   "coverage": 0.243,
+   "it_mw": 249.9,
+   "facility_mw": 296.6,
+   "racks": 1760,
+   "subs": 120,
+   "frac": 0.963,
+   "mw_it_per_acre": 2.81,
+   "q_dc": 291.1,
+   "n_dry": 195,
+   "dry_rows": 13,
+   "field": [
+    200.0,
+    85.5
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 100.0,
+   "mwh": 200.0,
+   "n_mp": 52,
+   "mp_rows": 6,
+   "yard": [
+    94.0,
+    27.9
+   ],
+   "mp_mwh": 200.4,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 692.0,
+   "reject_ratio": 2.38,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 74.35,
+   "fails": [
+    "S1"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 212.25,
+     "y": 227.29,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 51.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 85.54
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 271.0,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 252.05,
+     "w": 94.0,
+     "h": 27.9
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 299.95,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 339.95,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 77.5,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "NuScale|10|B": {
+   "reactor": "NuScale",
+   "halls": 10,
+   "arch": "B",
+   "S": 600.0,
+   "S_pack": 560.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 90258,
+   "built_acres": 22.3,
+   "equip_acres": 30.1,
+   "coverage": 0.251,
+   "it_mw": 249.9,
+   "facility_mw": 296.6,
+   "racks": 1760,
+   "subs": 120,
+   "frac": 0.963,
+   "mw_it_per_acre": 2.81,
+   "q_dc": 291.1,
+   "n_dry": 195,
+   "dry_rows": 13,
+   "field": [
+    200.0,
+    85.5
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 100.0,
+   "mwh": 200.0,
+   "n_mp": 52,
+   "mp_rows": 6,
+   "yard": [
+    94.0,
+    27.9
+   ],
+   "mp_mwh": 200.4,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "bs",
+    "label": "Black-start generation",
+    "units": 3,
+    "unit_mw": 9.7,
+    "mw": 29.1,
+    "firm": 19.4,
+    "dims": [
+     80.9,
+     32.4
+    ],
+    "note": "F-bs R-bs2: 16-20 MW firm with N+1"
+   },
+   "reject": 692.0,
+   "reject_ratio": 2.38,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 73.39,
+   "fails": [
+    "S1"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 212.25,
+     "y": 227.29,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 51.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 85.54
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 271.0,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 252.05,
+     "w": 94.0,
+     "h": 27.9
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 299.95,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 339.95,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "bs",
+     "x": 259.54,
+     "y": 537.63,
+     "w": 80.92,
+     "h": 32.37
+    }
+   ],
+   "epz_sens": {
+    "200": 77.5,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "NuScale|11|A": {
+   "reactor": "NuScale",
+   "halls": 11,
+   "arch": "A",
+   "S": 612.5,
+   "S_pack": 612.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 92.7,
+   "site_ha": 37.5,
+   "built_m2": 94978,
+   "built_acres": 23.5,
+   "equip_acres": 31.7,
+   "coverage": 0.253,
+   "it_mw": 274.89,
+   "facility_mw": 326.26,
+   "racks": 1936,
+   "subs": 132,
+   "frac": 1.059,
+   "mw_it_per_acre": 2.97,
+   "q_dc": 320.2,
+   "n_dry": 214,
+   "dry_rows": 14,
+   "field": [
+    200.0,
+    92.1
+   ],
+   "block": [
+    332.0,
+    103.4
+   ],
+   "cols": 6,
+   "inv": 125.0,
+   "mwh": 250.0,
+   "n_mp": 65,
+   "mp_rows": 7,
+   "yard": [
+    94.0,
+    32.6
+   ],
+   "mp_mwh": 250.5,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 692.0,
+   "reject_ratio": 2.16,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 71.37,
+   "fails": [
+    "S1"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 218.5,
+     "y": 233.54,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 30.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 92.12
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 250.25,
+     "y": 30.0,
+     "w": 332.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 261.25,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 542.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 488.5,
+     "y": 255.97,
+     "w": 94.0,
+     "h": 32.55
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 552.5,
+     "y": 308.52,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 553.5,
+     "y": 348.52,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 92.7,
+    "300": 92.7,
+    "400": 158.1
+   }
+  },
+  "NuScale|11|B": {
+   "reactor": "NuScale",
+   "halls": 11,
+   "arch": "B",
+   "S": 612.5,
+   "S_pack": 612.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 92.7,
+   "site_ha": 37.5,
+   "built_m2": 97597,
+   "built_acres": 24.1,
+   "equip_acres": 32.6,
+   "coverage": 0.26,
+   "it_mw": 274.89,
+   "facility_mw": 326.26,
+   "racks": 1936,
+   "subs": 132,
+   "frac": 1.059,
+   "mw_it_per_acre": 2.97,
+   "q_dc": 320.2,
+   "n_dry": 214,
+   "dry_rows": 14,
+   "field": [
+    200.0,
+    92.1
+   ],
+   "block": [
+    332.0,
+    103.4
+   ],
+   "cols": 6,
+   "inv": 125.0,
+   "mwh": 250.0,
+   "n_mp": 65,
+   "mp_rows": 7,
+   "yard": [
+    94.0,
+    32.6
+   ],
+   "mp_mwh": 250.5,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "bs",
+    "label": "Black-start generation",
+    "units": 3,
+    "unit_mw": 9.7,
+    "mw": 29.1,
+    "firm": 19.4,
+    "dims": [
+     80.9,
+     32.4
+    ],
+    "note": "F-bs R-bs2: 16-20 MW firm with N+1"
+   },
+   "reject": 692.0,
+   "reject_ratio": 2.16,
+   "reactor_drycoolers": 462,
+   "island": [
+    175.5,
+    145.4
+   ],
+   "island_acres": 6.3,
+   "pipe_run": 20.0,
+   "score": 63.49,
+   "fails": [
+    "S1",
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 218.5,
+     "y": 233.54,
+     "w": 175.5,
+     "h": 145.41
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 30.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 92.12
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 250.25,
+     "y": 30.0,
+     "w": 332.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 261.25,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 542.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 488.5,
+     "y": 255.97,
+     "w": 94.0,
+     "h": 32.55
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 552.5,
+     "y": 308.52,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 553.5,
+     "y": 348.52,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "bs",
+     "x": 265.79,
+     "y": 550.13,
+     "w": 80.92,
+     "h": 32.37
+    }
+   ],
+   "epz_sens": {
+    "200": 92.7,
+    "300": 92.7,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|6|A": {
+   "reactor": "BWRX-300",
+   "halls": 6,
+   "arch": "A",
+   "S": 600.0,
+   "S_pack": 450.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 64764,
+   "built_acres": 16.0,
+   "equip_acres": 21.6,
+   "coverage": 0.18,
+   "it_mw": 149.94,
+   "facility_mw": 177.96,
+   "racks": 1056,
+   "subs": 72,
+   "frac": 0.593,
+   "mw_it_per_acre": 1.69,
+   "q_dc": 174.7,
+   "n_dry": 117,
+   "dry_rows": 8,
+   "field": [
+    200.0,
+    52.6
+   ],
+   "block": [
+    170.0,
+    103.4
+   ],
+   "cols": 3,
+   "inv": 200.0,
+   "mwh": 400.0,
+   "n_mp": 104,
+   "mp_rows": 11,
+   "yard": [
+    94.0,
+    51.2
+   ],
+   "mp_mwh": 400.8,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 554.0,
+   "reject_ratio": 3.17,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 72.59,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 225.87,
+     "y": 238.58,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 105.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 52.64
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 325.0,
+     "y": 30.0,
+     "w": 170.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 240.0,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 240.43,
+     "w": 94.0,
+     "h": 51.15
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 311.58,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 351.58,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 50.0,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|6|B": {
+   "reactor": "BWRX-300",
+   "halls": 6,
+   "arch": "B",
+   "S": 600.0,
+   "S_pack": 450.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 81684,
+   "built_acres": 20.2,
+   "equip_acres": 27.2,
+   "coverage": 0.227,
+   "it_mw": 149.94,
+   "facility_mw": 177.96,
+   "racks": 1056,
+   "subs": 72,
+   "frac": 0.593,
+   "mw_it_per_acre": 1.69,
+   "q_dc": 174.7,
+   "n_dry": 117,
+   "dry_rows": 8,
+   "field": [
+    200.0,
+    52.6
+   ],
+   "block": [
+    170.0,
+    103.4
+   ],
+   "cols": 3,
+   "inv": 200.0,
+   "mwh": 400.0,
+   "n_mp": 104,
+   "mp_rows": 11,
+   "yard": [
+    94.0,
+    51.2
+   ],
+   "mp_mwh": 400.8,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 10,
+    "unit_mw": 18.8,
+    "mw": 188.0,
+    "firm": 188.0,
+    "dims": [
+     205.7,
+     82.3
+    ],
+    "note": "sized to the 178.0 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 554.0,
+   "reject_ratio": 3.17,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 63.09,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 225.87,
+     "y": 238.58,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 105.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 52.64
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 325.0,
+     "y": 30.0,
+     "w": 170.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 240.0,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 240.43,
+     "w": 94.0,
+     "h": 51.15
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 311.58,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 351.58,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 197.17,
+     "y": 487.73,
+     "w": 205.67,
+     "h": 82.27
+    }
+   ],
+   "epz_sens": {
+    "200": 50.0,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|7|A": {
+   "reactor": "BWRX-300",
+   "halls": 7,
+   "arch": "A",
+   "S": 600.0,
+   "S_pack": 505.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 72308,
+   "built_acres": 17.9,
+   "equip_acres": 24.1,
+   "coverage": 0.201,
+   "it_mw": 174.93,
+   "facility_mw": 207.62,
+   "racks": 1232,
+   "subs": 84,
+   "frac": 0.692,
+   "mw_it_per_acre": 1.97,
+   "q_dc": 203.8,
+   "n_dry": 136,
+   "dry_rows": 9,
+   "field": [
+    200.0,
+    59.2
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 250.0,
+   "mwh": 500.0,
+   "n_mp": 130,
+   "mp_rows": 13,
+   "yard": [
+    94.0,
+    60.5
+   ],
+   "mp_mwh": 501.0,
+   "fast": "Flywheel 42.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 554.0,
+   "reject_ratio": 2.72,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 72.04,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 225.87,
+     "y": 238.58,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 78.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 59.22
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 298.0,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 249.78,
+     "w": 94.0,
+     "h": 60.45
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 330.23,
+     "w": 30.0,
+     "h": 20.0
+    }
+   ],
+   "epz_sens": {
+    "200": 63.0,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|7|B": {
+   "reactor": "BWRX-300",
+   "halls": 7,
+   "arch": "B",
+   "S": 600.0,
+   "S_pack": 505.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 92844,
+   "built_acres": 22.9,
+   "equip_acres": 31.0,
+   "coverage": 0.258,
+   "it_mw": 174.93,
+   "facility_mw": 207.62,
+   "racks": 1232,
+   "subs": 84,
+   "frac": 0.692,
+   "mw_it_per_acre": 1.97,
+   "q_dc": 203.8,
+   "n_dry": 136,
+   "dry_rows": 9,
+   "field": [
+    200.0,
+    59.2
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 250.0,
+   "mwh": 500.0,
+   "n_mp": 130,
+   "mp_rows": 13,
+   "yard": [
+    94.0,
+    60.5
+   ],
+   "mp_mwh": 501.0,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 12,
+    "unit_mw": 18.8,
+    "mw": 225.6,
+    "firm": 225.6,
+    "dims": [
+     225.3,
+     90.1
+    ],
+    "note": "sized to the 207.6 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 554.0,
+   "reject_ratio": 2.72,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 62.51,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 225.87,
+     "y": 238.58,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 78.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 59.22
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 298.0,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 235.78,
+     "w": 94.0,
+     "h": 60.45
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 316.23,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 356.23,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 187.35,
+     "y": 479.88,
+     "w": 225.3,
+     "h": 90.12
+    }
+   ],
+   "epz_sens": {
+    "200": 63.0,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|8|A": {
+   "reactor": "BWRX-300",
+   "halls": 8,
+   "arch": "A",
+   "S": 600.0,
+   "S_pack": 505.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 74730,
+   "built_acres": 18.5,
+   "equip_acres": 24.9,
+   "coverage": 0.208,
+   "it_mw": 199.92,
+   "facility_mw": 237.28,
+   "racks": 1408,
+   "subs": 96,
+   "frac": 0.791,
+   "mw_it_per_acre": 2.25,
+   "q_dc": 232.9,
+   "n_dry": 156,
+   "dry_rows": 10,
+   "field": [
+    200.0,
+    65.8
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 275.0,
+   "mwh": 550.0,
+   "n_mp": 143,
+   "mp_rows": 15,
+   "yard": [
+    94.0,
+    69.8
+   ],
+   "mp_mwh": 551.1,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 554.0,
+   "reject_ratio": 2.38,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 71.64,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 225.87,
+     "y": 238.58,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 78.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 65.8
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 298.0,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 231.12,
+     "w": 94.0,
+     "h": 69.75
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 320.88,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 360.88,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 63.0,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|8|B": {
+   "reactor": "BWRX-300",
+   "halls": 8,
+   "arch": "B",
+   "S": 600.0,
+   "S_pack": 505.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 96726,
+   "built_acres": 23.9,
+   "equip_acres": 32.3,
+   "coverage": 0.269,
+   "it_mw": 199.92,
+   "facility_mw": 237.28,
+   "racks": 1408,
+   "subs": 96,
+   "frac": 0.791,
+   "mw_it_per_acre": 2.25,
+   "q_dc": 232.9,
+   "n_dry": 156,
+   "dry_rows": 10,
+   "field": [
+    200.0,
+    65.8
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 275.0,
+   "mwh": 550.0,
+   "n_mp": 143,
+   "mp_rows": 15,
+   "yard": [
+    94.0,
+    69.8
+   ],
+   "mp_mwh": 551.1,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 13,
+    "unit_mw": 18.8,
+    "mw": 244.4,
+    "firm": 244.4,
+    "dims": [
+     234.5,
+     93.8
+    ],
+    "note": "sized to the 237.3 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 554.0,
+   "reject_ratio": 2.38,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 61.98,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 225.87,
+     "y": 238.58,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 78.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 65.8
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 298.0,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 231.12,
+     "w": 94.0,
+     "h": 69.75
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 320.88,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 360.88,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 182.75,
+     "y": 476.2,
+     "w": 234.5,
+     "h": 93.8
+    }
+   ],
+   "epz_sens": {
+    "200": 63.0,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|9|A": {
+   "reactor": "BWRX-300",
+   "halls": 9,
+   "arch": "A",
+   "S": 600.0,
+   "S_pack": 560.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 81237,
+   "built_acres": 20.1,
+   "equip_acres": 27.1,
+   "coverage": 0.226,
+   "it_mw": 224.91,
+   "facility_mw": 266.94,
+   "racks": 1584,
+   "subs": 108,
+   "frac": 0.89,
+   "mw_it_per_acre": 2.53,
+   "q_dc": 262.0,
+   "n_dry": 175,
+   "dry_rows": 11,
+   "field": [
+    200.0,
+    72.4
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 300.0,
+   "mwh": 600.0,
+   "n_mp": 156,
+   "mp_rows": 16,
+   "yard": [
+    94.0,
+    74.4
+   ],
+   "mp_mwh": 601.2,
+   "fast": "None",
+   "fast_items": [],
+   "gen": null,
+   "reject": 554.0,
+   "reject_ratio": 2.11,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 70.86,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 225.87,
+     "y": 238.58,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 51.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 72.38
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 271.0,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 262.8,
+     "w": 94.0,
+     "h": 74.4
+    }
+   ],
+   "epz_sens": {
+    "200": 77.5,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|9|B": {
+   "reactor": "BWRX-300",
+   "halls": 9,
+   "arch": "B",
+   "S": 600.0,
+   "S_pack": 560.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 107449,
+   "built_acres": 26.6,
+   "equip_acres": 35.8,
+   "coverage": 0.298,
+   "it_mw": 224.91,
+   "facility_mw": 266.94,
+   "racks": 1584,
+   "subs": 108,
+   "frac": 0.89,
+   "mw_it_per_acre": 2.53,
+   "q_dc": 262.0,
+   "n_dry": 175,
+   "dry_rows": 11,
+   "field": [
+    200.0,
+    72.4
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 300.0,
+   "mwh": 600.0,
+   "n_mp": 156,
+   "mp_rows": 16,
+   "yard": [
+    94.0,
+    74.4
+   ],
+   "mp_mwh": 601.2,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 15,
+    "unit_mw": 18.8,
+    "mw": 282.0,
+    "firm": 282.0,
+    "dims": [
+     251.9,
+     100.8
+    ],
+    "note": "sized to the 266.9 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 554.0,
+   "reject_ratio": 2.11,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 61.29,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 225.87,
+     "y": 238.58,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 51.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 72.38
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 271.0,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 228.8,
+     "w": 94.0,
+     "h": 74.4
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 323.2,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 363.2,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 174.05,
+     "y": 469.24,
+     "w": 251.89,
+     "h": 100.76
+    }
+   ],
+   "epz_sens": {
+    "200": 77.5,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|10|A": {
+   "reactor": "BWRX-300",
+   "halls": 10,
+   "arch": "A",
+   "S": 600.0,
+   "S_pack": 560.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 86012,
+   "built_acres": 21.3,
+   "equip_acres": 28.7,
+   "coverage": 0.239,
+   "it_mw": 249.9,
+   "facility_mw": 296.6,
+   "racks": 1760,
+   "subs": 120,
+   "frac": 0.989,
+   "mw_it_per_acre": 2.81,
+   "q_dc": 291.1,
+   "n_dry": 195,
+   "dry_rows": 13,
+   "field": [
+    200.0,
+    85.5
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 350.0,
+   "mwh": 700.0,
+   "n_mp": 182,
+   "mp_rows": 19,
+   "yard": [
+    94.0,
+    88.4
+   ],
+   "mp_mwh": 701.4,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 554.0,
+   "reject_ratio": 1.9,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 69.8,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 225.87,
+     "y": 238.58,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 51.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 85.54
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 271.0,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 221.82,
+     "w": 94.0,
+     "h": 88.35
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 330.18,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 370.18,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 77.5,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|10|B": {
+   "reactor": "BWRX-300",
+   "halls": 10,
+   "arch": "B",
+   "S": 600.0,
+   "S_pack": 560.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "EPZ",
+   "template": "beside",
+   "site_acres": 89.0,
+   "site_ha": 36.0,
+   "built_m2": 113084,
+   "built_acres": 27.9,
+   "equip_acres": 37.7,
+   "coverage": 0.314,
+   "it_mw": 249.9,
+   "facility_mw": 296.6,
+   "racks": 1760,
+   "subs": 120,
+   "frac": 0.989,
+   "mw_it_per_acre": 2.81,
+   "q_dc": 291.1,
+   "n_dry": 195,
+   "dry_rows": 13,
+   "field": [
+    200.0,
+    85.5
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 350.0,
+   "mwh": 700.0,
+   "n_mp": 182,
+   "mp_rows": 19,
+   "yard": [
+    94.0,
+    88.4
+   ],
+   "mp_mwh": 701.4,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 16,
+    "unit_mw": 18.8,
+    "mw": 300.8,
+    "firm": 300.8,
+    "dims": [
+     260.2,
+     104.1
+    ],
+    "note": "sized to the 296.6 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 554.0,
+   "reject_ratio": 1.9,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 60.08,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 225.87,
+     "y": 238.58,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 51.0,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 85.54
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 271.0,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 255.0,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 530.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 476.0,
+     "y": 221.82,
+     "w": 94.0,
+     "h": 88.35
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 540.0,
+     "y": 330.18,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 541.0,
+     "y": 370.18,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 169.92,
+     "y": 465.94,
+     "w": 260.15,
+     "h": 104.06
+    }
+   ],
+   "epz_sens": {
+    "200": 77.5,
+    "300": 89.0,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|11|A": {
+   "reactor": "BWRX-300",
+   "halls": 11,
+   "arch": "A",
+   "S": 612.5,
+   "S_pack": 612.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 92.7,
+   "site_ha": 37.5,
+   "built_m2": 91603,
+   "built_acres": 22.6,
+   "equip_acres": 30.6,
+   "coverage": 0.244,
+   "it_mw": 274.89,
+   "facility_mw": 326.26,
+   "racks": 1936,
+   "subs": 132,
+   "frac": 1.088,
+   "mw_it_per_acre": 2.97,
+   "q_dc": 320.2,
+   "n_dry": 214,
+   "dry_rows": 14,
+   "field": [
+    200.0,
+    92.1
+   ],
+   "block": [
+    332.0,
+    103.4
+   ],
+   "cols": 6,
+   "inv": 300.0,
+   "mwh": 600.0,
+   "n_mp": 156,
+   "mp_rows": 16,
+   "yard": [
+    94.0,
+    74.4
+   ],
+   "mp_mwh": 601.2,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 554.0,
+   "reject_ratio": 1.73,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 67.66,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 232.12,
+     "y": 244.83,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 30.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 92.12
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 250.25,
+     "y": 30.0,
+     "w": 332.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 261.25,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 542.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 488.5,
+     "y": 235.05,
+     "w": 94.0,
+     "h": 74.4
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 552.5,
+     "y": 329.45,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 553.5,
+     "y": 369.45,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 92.7,
+    "300": 92.7,
+    "400": 158.1
+   }
+  },
+  "BWRX-300|11|B": {
+   "reactor": "BWRX-300",
+   "halls": 11,
+   "arch": "B",
+   "S": 612.5,
+   "S_pack": 612.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 92.7,
+   "site_ha": 37.5,
+   "built_m2": 122059,
+   "built_acres": 30.2,
+   "equip_acres": 40.7,
+   "coverage": 0.325,
+   "it_mw": 274.89,
+   "facility_mw": 326.26,
+   "racks": 1936,
+   "subs": 132,
+   "frac": 1.088,
+   "mw_it_per_acre": 2.97,
+   "q_dc": 320.2,
+   "n_dry": 214,
+   "dry_rows": 14,
+   "field": [
+    200.0,
+    92.1
+   ],
+   "block": [
+    332.0,
+    103.4
+   ],
+   "cols": 6,
+   "inv": 300.0,
+   "mwh": 600.0,
+   "n_mp": 156,
+   "mp_rows": 16,
+   "yard": [
+    94.0,
+    74.4
+   ],
+   "mp_mwh": 601.2,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 18,
+    "unit_mw": 18.8,
+    "mw": 338.4,
+    "firm": 338.4,
+    "dims": [
+     275.9,
+     110.4
+    ],
+    "note": "sized to the 326.3 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 554.0,
+   "reject_ratio": 1.73,
+   "reactor_drycoolers": 370,
+   "island": [
+    148.3,
+    122.8
+   ],
+   "island_acres": 4.5,
+   "pipe_run": 20.0,
+   "score": 57.18,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 232.12,
+     "y": 244.83,
+     "w": 148.25,
+     "h": 122.84
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 30.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 92.12
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 250.25,
+     "y": 30.0,
+     "w": 332.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 261.25,
+     "w": 120.0,
+     "h": 90.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 542.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 488.5,
+     "y": 235.05,
+     "w": 94.0,
+     "h": 74.4
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 552.5,
+     "y": 329.45,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 553.5,
+     "y": 369.45,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 168.28,
+     "y": 472.13,
+     "w": 275.93,
+     "h": 110.37
+    }
+   ],
+   "epz_sens": {
+    "200": 92.7,
+    "300": 92.7,
+    "400": 158.1
+   }
+  },
+  "Natrium|6|A": {
+   "reactor": "Natrium",
+   "halls": 6,
+   "arch": "A",
+   "S": 752.5,
+   "S_pack": 752.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 139.9,
+   "site_ha": 56.6,
+   "built_m2": 224615,
+   "built_acres": 55.5,
+   "equip_acres": 74.9,
+   "coverage": 0.397,
+   "it_mw": 149.94,
+   "facility_mw": 177.96,
+   "racks": 1056,
+   "subs": 72,
+   "frac": 0.516,
+   "mw_it_per_acre": 1.07,
+   "q_dc": 174.7,
+   "n_dry": 117,
+   "dry_rows": 8,
+   "field": [
+    200.0,
+    52.6
+   ],
+   "block": [
+    170.0,
+    103.4
+   ],
+   "cols": 3,
+   "inv": 200.0,
+   "mwh": 400.0,
+   "n_mp": 104,
+   "mp_rows": 11,
+   "yard": [
+    94.0,
+    51.2
+   ],
+   "mp_mwh": 400.8,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 495.0,
+   "reject_ratio": 2.83,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 76.0,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 145.13,
+     "y": 183.65,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 181.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 52.64
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 401.25,
+     "y": 30.0,
+     "w": 170.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 316.25,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 682.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 628.5,
+     "y": 316.68,
+     "w": 94.0,
+     "h": 51.15
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 692.5,
+     "y": 387.83,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 693.5,
+     "y": 427.83,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 139.9,
+    "300": 139.9,
+    "400": 158.1
+   }
+  },
+  "Natrium|6|B": {
+   "reactor": "Natrium",
+   "halls": 6,
+   "arch": "B",
+   "S": 752.5,
+   "S_pack": 752.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 139.9,
+   "site_ha": 56.6,
+   "built_m2": 241535,
+   "built_acres": 59.7,
+   "equip_acres": 80.6,
+   "coverage": 0.427,
+   "it_mw": 149.94,
+   "facility_mw": 177.96,
+   "racks": 1056,
+   "subs": 72,
+   "frac": 0.516,
+   "mw_it_per_acre": 1.07,
+   "q_dc": 174.7,
+   "n_dry": 117,
+   "dry_rows": 8,
+   "field": [
+    200.0,
+    52.6
+   ],
+   "block": [
+    170.0,
+    103.4
+   ],
+   "cols": 3,
+   "inv": 200.0,
+   "mwh": 400.0,
+   "n_mp": 104,
+   "mp_rows": 11,
+   "yard": [
+    94.0,
+    51.2
+   ],
+   "mp_mwh": 400.8,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 10,
+    "unit_mw": 18.8,
+    "mw": 188.0,
+    "firm": 188.0,
+    "dims": [
+     205.7,
+     82.3
+    ],
+    "note": "sized to the 178.0 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 495.0,
+   "reject_ratio": 2.83,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 67.42,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 145.13,
+     "y": 183.65,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 181.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 52.64
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 401.25,
+     "y": 30.0,
+     "w": 170.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 316.25,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 682.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 628.5,
+     "y": 316.68,
+     "w": 94.0,
+     "h": 51.15
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 692.5,
+     "y": 387.83,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 693.5,
+     "y": 427.83,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 273.42,
+     "y": 640.23,
+     "w": 205.67,
+     "h": 82.27
+    }
+   ],
+   "epz_sens": {
+    "200": 139.9,
+    "300": 139.9,
+    "400": 158.1
+   }
+  },
+  "Natrium|7|A": {
+   "reactor": "Natrium",
+   "halls": 7,
+   "arch": "A",
+   "S": 752.5,
+   "S_pack": 752.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 139.9,
+   "site_ha": 56.6,
+   "built_m2": 232391,
+   "built_acres": 57.4,
+   "equip_acres": 77.5,
+   "coverage": 0.41,
+   "it_mw": 174.93,
+   "facility_mw": 207.62,
+   "racks": 1232,
+   "subs": 84,
+   "frac": 0.602,
+   "mw_it_per_acre": 1.25,
+   "q_dc": 203.8,
+   "n_dry": 136,
+   "dry_rows": 9,
+   "field": [
+    200.0,
+    59.2
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 250.0,
+   "mwh": 500.0,
+   "n_mp": 130,
+   "mp_rows": 13,
+   "yard": [
+    94.0,
+    60.5
+   ],
+   "mp_mwh": 501.0,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 495.0,
+   "reject_ratio": 2.43,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 75.58,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 145.13,
+     "y": 183.65,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 154.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 59.22
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 374.25,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 316.25,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 682.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 628.5,
+     "y": 312.02,
+     "w": 94.0,
+     "h": 60.45
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 692.5,
+     "y": 392.47,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 693.5,
+     "y": 432.47,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 139.9,
+    "300": 139.9,
+    "400": 158.1
+   }
+  },
+  "Natrium|7|B": {
+   "reactor": "Natrium",
+   "halls": 7,
+   "arch": "B",
+   "S": 752.5,
+   "S_pack": 752.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 139.9,
+   "site_ha": 56.6,
+   "built_m2": 252695,
+   "built_acres": 62.4,
+   "equip_acres": 84.3,
+   "coverage": 0.446,
+   "it_mw": 174.93,
+   "facility_mw": 207.62,
+   "racks": 1232,
+   "subs": 84,
+   "frac": 0.602,
+   "mw_it_per_acre": 1.25,
+   "q_dc": 203.8,
+   "n_dry": 136,
+   "dry_rows": 9,
+   "field": [
+    200.0,
+    59.2
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 250.0,
+   "mwh": 500.0,
+   "n_mp": 130,
+   "mp_rows": 13,
+   "yard": [
+    94.0,
+    60.5
+   ],
+   "mp_mwh": 501.0,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 12,
+    "unit_mw": 18.8,
+    "mw": 225.6,
+    "firm": 225.6,
+    "dims": [
+     225.3,
+     90.1
+    ],
+    "note": "sized to the 207.6 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 495.0,
+   "reject_ratio": 2.43,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 66.82,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 145.13,
+     "y": 183.65,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 154.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 59.22
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 374.25,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 316.25,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 682.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 628.5,
+     "y": 312.02,
+     "w": 94.0,
+     "h": 60.45
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 692.5,
+     "y": 392.47,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 693.5,
+     "y": 432.47,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 263.6,
+     "y": 632.38,
+     "w": 225.3,
+     "h": 90.12
+    }
+   ],
+   "epz_sens": {
+    "200": 139.9,
+    "300": 139.9,
+    "400": 158.1
+   }
+  },
+  "Natrium|8|A": {
+   "reactor": "Natrium",
+   "halls": 8,
+   "arch": "A",
+   "S": 755.0,
+   "S_pack": 755.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 140.9,
+   "site_ha": 57.0,
+   "built_m2": 234581,
+   "built_acres": 58.0,
+   "equip_acres": 78.3,
+   "coverage": 0.412,
+   "it_mw": 199.92,
+   "facility_mw": 237.28,
+   "racks": 1408,
+   "subs": 96,
+   "frac": 0.688,
+   "mw_it_per_acre": 1.42,
+   "q_dc": 232.9,
+   "n_dry": 156,
+   "dry_rows": 10,
+   "field": [
+    200.0,
+    65.8
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 275.0,
+   "mwh": 550.0,
+   "n_mp": 143,
+   "mp_rows": 15,
+   "yard": [
+    94.0,
+    69.8
+   ],
+   "mp_mwh": 551.1,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 495.0,
+   "reject_ratio": 2.13,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 75.18,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 146.38,
+     "y": 184.9,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 155.5,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 65.8
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 375.5,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 317.5,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 685.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 631.0,
+     "y": 308.62,
+     "w": 94.0,
+     "h": 69.75
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 695.0,
+     "y": 398.38,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 696.0,
+     "y": 438.38,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 140.9,
+    "300": 140.9,
+    "400": 158.1
+   }
+  },
+  "Natrium|8|B": {
+   "reactor": "Natrium",
+   "halls": 8,
+   "arch": "B",
+   "S": 755.0,
+   "S_pack": 755.0,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 140.9,
+   "site_ha": 57.0,
+   "built_m2": 256577,
+   "built_acres": 63.4,
+   "equip_acres": 85.6,
+   "coverage": 0.45,
+   "it_mw": 199.92,
+   "facility_mw": 237.28,
+   "racks": 1408,
+   "subs": 96,
+   "frac": 0.688,
+   "mw_it_per_acre": 1.42,
+   "q_dc": 232.9,
+   "n_dry": 156,
+   "dry_rows": 10,
+   "field": [
+    200.0,
+    65.8
+   ],
+   "block": [
+    224.0,
+    103.4
+   ],
+   "cols": 4,
+   "inv": 275.0,
+   "mwh": 550.0,
+   "n_mp": 143,
+   "mp_rows": 15,
+   "yard": [
+    94.0,
+    69.8
+   ],
+   "mp_mwh": 551.1,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 13,
+    "unit_mw": 18.8,
+    "mw": 244.4,
+    "firm": 244.4,
+    "dims": [
+     234.5,
+     93.8
+    ],
+    "note": "sized to the 237.3 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 495.0,
+   "reject_ratio": 2.13,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 66.27,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 146.38,
+     "y": 184.9,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 155.5,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 65.8
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 375.5,
+     "y": 30.0,
+     "w": 224.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 317.5,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 685.0,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 631.0,
+     "y": 308.62,
+     "w": 94.0,
+     "h": 69.75
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 695.0,
+     "y": 398.38,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 696.0,
+     "y": 438.38,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 260.25,
+     "y": 631.2,
+     "w": 234.5,
+     "h": 93.8
+    }
+   ],
+   "epz_sens": {
+    "200": 140.9,
+    "300": 140.9,
+    "400": 158.1
+   }
+  },
+  "Natrium|9|A": {
+   "reactor": "Natrium",
+   "halls": 9,
+   "arch": "A",
+   "S": 752.5,
+   "S_pack": 752.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 139.9,
+   "site_ha": 56.6,
+   "built_m2": 241088,
+   "built_acres": 59.6,
+   "equip_acres": 80.4,
+   "coverage": 0.426,
+   "it_mw": 224.91,
+   "facility_mw": 266.94,
+   "racks": 1584,
+   "subs": 108,
+   "frac": 0.774,
+   "mw_it_per_acre": 1.61,
+   "q_dc": 262.0,
+   "n_dry": 175,
+   "dry_rows": 11,
+   "field": [
+    200.0,
+    72.4
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 300.0,
+   "mwh": 600.0,
+   "n_mp": 156,
+   "mp_rows": 16,
+   "yard": [
+    94.0,
+    74.4
+   ],
+   "mp_mwh": 601.2,
+   "fast": "None",
+   "fast_items": [],
+   "gen": null,
+   "reject": 495.0,
+   "reject_ratio": 1.89,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 74.43,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 145.13,
+     "y": 183.65,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 127.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 72.38
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 347.25,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 316.25,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 682.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 628.5,
+     "y": 339.05,
+     "w": 94.0,
+     "h": 74.4
+    }
+   ],
+   "epz_sens": {
+    "200": 139.9,
+    "300": 139.9,
+    "400": 158.1
+   }
+  },
+  "Natrium|9|B": {
+   "reactor": "Natrium",
+   "halls": 9,
+   "arch": "B",
+   "S": 752.5,
+   "S_pack": 752.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 139.9,
+   "site_ha": 56.6,
+   "built_m2": 267300,
+   "built_acres": 66.1,
+   "equip_acres": 89.2,
+   "coverage": 0.472,
+   "it_mw": 224.91,
+   "facility_mw": 266.94,
+   "racks": 1584,
+   "subs": 108,
+   "frac": 0.774,
+   "mw_it_per_acre": 1.61,
+   "q_dc": 262.0,
+   "n_dry": 175,
+   "dry_rows": 11,
+   "field": [
+    200.0,
+    72.4
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 300.0,
+   "mwh": 600.0,
+   "n_mp": 156,
+   "mp_rows": 16,
+   "yard": [
+    94.0,
+    74.4
+   ],
+   "mp_mwh": 601.2,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 15,
+    "unit_mw": 18.8,
+    "mw": 282.0,
+    "firm": 282.0,
+    "dims": [
+     251.9,
+     100.8
+    ],
+    "note": "sized to the 266.9 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 495.0,
+   "reject_ratio": 1.89,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 65.75,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 145.13,
+     "y": 183.65,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 127.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 72.38
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 347.25,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 316.25,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 682.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 628.5,
+     "y": 305.05,
+     "w": 94.0,
+     "h": 74.4
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 692.5,
+     "y": 399.45,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 693.5,
+     "y": 439.45,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 250.3,
+     "y": 621.74,
+     "w": 251.89,
+     "h": 100.76
+    }
+   ],
+   "epz_sens": {
+    "200": 139.9,
+    "300": 139.9,
+    "400": 158.1
+   }
+  },
+  "Natrium|10|A": {
+   "reactor": "Natrium",
+   "halls": 10,
+   "arch": "A",
+   "S": 752.5,
+   "S_pack": 752.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 139.9,
+   "site_ha": 56.6,
+   "built_m2": 245864,
+   "built_acres": 60.8,
+   "equip_acres": 82.0,
+   "coverage": 0.434,
+   "it_mw": 249.9,
+   "facility_mw": 296.6,
+   "racks": 1760,
+   "subs": 120,
+   "frac": 0.86,
+   "mw_it_per_acre": 1.79,
+   "q_dc": 291.1,
+   "n_dry": 195,
+   "dry_rows": 13,
+   "field": [
+    200.0,
+    85.5
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 350.0,
+   "mwh": 700.0,
+   "n_mp": 182,
+   "mp_rows": 19,
+   "yard": [
+    94.0,
+    88.4
+   ],
+   "mp_mwh": 701.4,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 495.0,
+   "reject_ratio": 1.7,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 74.36,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 145.13,
+     "y": 183.65,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 127.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 85.54
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 347.25,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 316.25,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 682.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 628.5,
+     "y": 298.07,
+     "w": 94.0,
+     "h": 88.35
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 692.5,
+     "y": 406.43,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 693.5,
+     "y": 446.43,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 139.9,
+    "300": 139.9,
+    "400": 158.1
+   }
+  },
+  "Natrium|10|B": {
+   "reactor": "Natrium",
+   "halls": 10,
+   "arch": "B",
+   "S": 752.5,
+   "S_pack": 752.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 139.9,
+   "site_ha": 56.6,
+   "built_m2": 272936,
+   "built_acres": 67.4,
+   "equip_acres": 91.0,
+   "coverage": 0.482,
+   "it_mw": 249.9,
+   "facility_mw": 296.6,
+   "racks": 1760,
+   "subs": 120,
+   "frac": 0.86,
+   "mw_it_per_acre": 1.79,
+   "q_dc": 291.1,
+   "n_dry": 195,
+   "dry_rows": 13,
+   "field": [
+    200.0,
+    85.5
+   ],
+   "block": [
+    278.0,
+    103.4
+   ],
+   "cols": 5,
+   "inv": 350.0,
+   "mwh": 700.0,
+   "n_mp": 182,
+   "mp_rows": 19,
+   "yard": [
+    94.0,
+    88.4
+   ],
+   "mp_mwh": 701.4,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 16,
+    "unit_mw": 18.8,
+    "mw": 300.8,
+    "firm": 300.8,
+    "dims": [
+     260.2,
+     104.1
+    ],
+    "note": "sized to the 296.6 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 495.0,
+   "reject_ratio": 1.7,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 65.15,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 145.13,
+     "y": 183.65,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 127.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 85.54
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 347.25,
+     "y": 30.0,
+     "w": 278.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 316.25,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 682.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 628.5,
+     "y": 298.07,
+     "w": 94.0,
+     "h": 88.35
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 692.5,
+     "y": 406.43,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 693.5,
+     "y": 446.43,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 246.17,
+     "y": 618.44,
+     "w": 260.15,
+     "h": 104.06
+    }
+   ],
+   "epz_sens": {
+    "200": 139.9,
+    "300": 139.9,
+    "400": 158.1
+   }
+  },
+  "Natrium|11|A": {
+   "reactor": "Natrium",
+   "halls": 11,
+   "arch": "A",
+   "S": 752.5,
+   "S_pack": 752.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 139.9,
+   "site_ha": 56.6,
+   "built_m2": 253203,
+   "built_acres": 62.6,
+   "equip_acres": 84.5,
+   "coverage": 0.447,
+   "it_mw": 274.89,
+   "facility_mw": 326.26,
+   "racks": 1936,
+   "subs": 132,
+   "frac": 0.946,
+   "mw_it_per_acre": 1.96,
+   "q_dc": 320.2,
+   "n_dry": 214,
+   "dry_rows": 14,
+   "field": [
+    200.0,
+    92.1
+   ],
+   "block": [
+    332.0,
+    103.4
+   ],
+   "cols": 6,
+   "inv": 375.0,
+   "mwh": 750.0,
+   "n_mp": 195,
+   "mp_rows": 20,
+   "yard": [
+    94.0,
+    93.0
+   ],
+   "mp_mwh": 751.5,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": null,
+   "reject": 495.0,
+   "reject_ratio": 1.55,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 73.68,
+   "fails": [
+    "S7a"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 145.13,
+     "y": 183.65,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 100.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 92.12
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 320.25,
+     "y": 30.0,
+     "w": 332.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 316.25,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 682.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 628.5,
+     "y": 295.75,
+     "w": 94.0,
+     "h": 93.0
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 692.5,
+     "y": 408.75,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 693.5,
+     "y": 448.75,
+     "w": 29.0,
+     "h": 8.0
+    }
+   ],
+   "epz_sens": {
+    "200": 139.9,
+    "300": 139.9,
+    "400": 158.1
+   }
+  },
+  "Natrium|11|B": {
+   "reactor": "Natrium",
+   "halls": 11,
+   "arch": "B",
+   "S": 752.5,
+   "S_pack": 752.5,
+   "S_epz": 600.0,
+   "epz": 300.0,
+   "binding": "layout",
+   "template": "beside",
+   "site_acres": 139.9,
+   "site_ha": 56.6,
+   "built_m2": 283659,
+   "built_acres": 70.1,
+   "equip_acres": 94.6,
+   "coverage": 0.501,
+   "it_mw": 274.89,
+   "facility_mw": 326.26,
+   "racks": 1936,
+   "subs": 132,
+   "frac": 0.946,
+   "mw_it_per_acre": 1.96,
+   "q_dc": 320.2,
+   "n_dry": 214,
+   "dry_rows": 14,
+   "field": [
+    200.0,
+    92.1
+   ],
+   "block": [
+    332.0,
+    103.4
+   ],
+   "cols": 6,
+   "inv": 375.0,
+   "mwh": 750.0,
+   "n_mp": 195,
+   "mp_rows": 20,
+   "yard": [
+    94.0,
+    93.0
+   ],
+   "mp_mwh": 751.5,
+   "fast": "Both 66.5",
+   "fast_items": [
+    {
+     "id": "fly",
+     "label": "Flywheel 42.5 MW"
+    },
+    {
+     "id": "scap",
+     "label": "Supercapacitor 24 MW"
+    }
+   ],
+   "gen": {
+    "kind": "gas",
+    "label": "Gas backup plant",
+    "units": 18,
+    "unit_mw": 18.8,
+    "mw": 338.4,
+    "firm": 338.4,
+    "dims": [
+     275.9,
+     110.4
+    ],
+    "note": "sized to the 326.3 MW campus (D2); also the black-start source (F-bs)"
+   },
+   "reject": 495.0,
+   "reject_ratio": 1.55,
+   "reactor_drycoolers": 330,
+   "island": [
+    462.2,
+    385.2
+   ],
+   "island_acres": 44.0,
+   "pipe_run": 20.0,
+   "score": 63.37,
+   "fails": [
+    "S7a",
+    "S7b"
+   ],
+   "rects": [
+    {
+     "id": "island",
+     "kind": "island",
+     "x": 145.13,
+     "y": 183.65,
+     "w": 462.25,
+     "h": 385.21
+    },
+    {
+     "id": "field",
+     "kind": "field",
+     "x": 100.25,
+     "y": 30.0,
+     "w": 200.0,
+     "h": 92.12
+    },
+    {
+     "id": "block",
+     "kind": "block",
+     "x": 320.25,
+     "y": 30.0,
+     "w": 332.0,
+     "h": 103.44
+    },
+    {
+     "id": "switchyard",
+     "kind": "switchyard",
+     "x": 30.0,
+     "y": 316.25,
+     "w": 90.0,
+     "h": 120.0
+    },
+    {
+     "id": "admin",
+     "kind": "admin",
+     "x": 30.0,
+     "y": 682.5,
+     "w": 50.0,
+     "h": 40.0
+    },
+    {
+     "id": "bess",
+     "kind": "bess",
+     "x": 628.5,
+     "y": 295.75,
+     "w": 94.0,
+     "h": 93.0
+    },
+    {
+     "id": "fly",
+     "kind": "fly",
+     "x": 692.5,
+     "y": 408.75,
+     "w": 30.0,
+     "h": 20.0
+    },
+    {
+     "id": "scap",
+     "kind": "scap",
+     "x": 693.5,
+     "y": 448.75,
+     "w": 29.0,
+     "h": 8.0
+    },
+    {
+     "id": "gen",
+     "kind": "gas",
+     "x": 238.28,
+     "y": 612.13,
+     "w": 275.93,
+     "h": 110.37
+    }
+   ],
+   "epz_sens": {
+    "200": 139.9,
+    "300": 139.9,
+    "400": 158.1
+   }
+  }
+ },
+ "reactors": {
+  "NuScale": {
+   "label": "NuScale VOYGR-4",
+   "units": "4 x 77 MWe",
+   "mwe": 308.0,
+   "mwe_gross": 308.0,
+   "mwt": 1000.0,
+   "mwe_src": "PROJECT",
+   "mwt_src": "SOURCED -- NuScale Power Module 250 MWt x 4",
+   "epz": 300.0,
+   "epz_cls": "SOURCED",
+   "epz_src": "NuScale site-boundary EPZ methodology (NRC-approved); ~1,000 ft / 300 m reference point. Confirm by dose analysis",
+   "island_cls": "ASSUMED",
+   "island_src": "A9.1 envelope: buildings + cooling tower, x2.2. No published plant-site area found; treat as a lower bound",
+   "single_unit": false,
+   "reject": 692.0,
+   "island_m2": 25520.000000000004,
+   "island_wh": [
+    175.5,
+    145.4
+   ],
+   "cool_note": "mechanical-draft tower 6000 m2",
+   "bldgs": [
+    [
+     "Reactor building",
+     60.0,
+     40.0
+    ],
+    [
+     "Turbine hall",
+     80.0,
+     40.0
+    ]
+   ]
+  },
+  "BWRX-300": {
+   "label": "GE Vernova BWRX-300",
+   "units": "1 x 300 MWe",
+   "mwe": 300.0,
+   "mwe_gross": 316.0,
+   "mwt": 870.0,
+   "mwe_src": "SOURCED -- GE Vernova: ~316 MWe gross, 300 net",
+   "mwt_src": "SOURCED -- GE Vernova: 870 MWt",
+   "epz": 300.0,
+   "epz_cls": "ASSUMED",
+   "epz_src": "Assumed equal to NuScale's. TVA's Clinch River ESP carries a site-boundary EPZ plan option (Part 5A); the distance is set by dose analysis for the design",
+   "island_cls": "ASSUMED",
+   "island_src": "Reactor building ~31 m across (64,000 m3 over ~67 m height, published estimate); turbine building and cooling tower assumed; x2.2. Treat as a lower bound",
+   "single_unit": true,
+   "reject": 554.0,
+   "island_m2": 18210.43005780347,
+   "island_wh": [
+    148.3,
+    122.8
+   ],
+   "cool_note": "mechanical-draft tower 4803 m2",
+   "bldgs": [
+    [
+     "Reactor building",
+     32.0,
+     32.0
+    ],
+    [
+     "Turbine building",
+     70.0,
+     35.0
+    ]
+   ]
+  },
+  "Natrium": {
+   "label": "TerraPower Natrium",
+   "units": "345 MWe + 155 MW TES",
+   "mwe": 345.0,
+   "mwe_gross": 345.0,
+   "mwt": 840.0,
+   "mwe_src": "SOURCED -- TerraPower: 345 MWe, 500 MWe peak from salt storage",
+   "mwt_src": "SOURCED -- 840 MWt (Kemmerer Unit 1)",
+   "epz": 300.0,
+   "epz_cls": "ASSUMED",
+   "epz_src": "Assumed equal to NuScale's. TerraPower's EPZ methodology (NAT-3056) starts from the site boundary; the Kemmerer distance was not found",
+   "site_acres": 44.0,
+   "island_cls": "SOURCED",
+   "island_src": "Kemmerer Unit 1: ~44-acre plant site including a ~16-acre nuclear island (POWER, 2024). Reactor assumed at the island centre",
+   "single_unit": true,
+   "reject": 495.0,
+   "island_m2": 178061.84,
+   "island_wh": [
+    462.2,
+    385.2
+   ],
+   "cool_note": "inside the 44-acre site",
+   "bldgs": null
+  }
+ },
+ "provenance": {
+  "hall_it_mw": {
+   "value": 24.99,
+   "unit": "MW",
+   "cls": "PROJECT",
+   "source": "A1.2 / A1.9 -- 176 racks; 8 halls = 199.9 MW of GPU tier"
+  },
+  "hall_facility_mw": {
+   "value": 29.66,
+   "unit": "MW",
+   "cls": "PROJECT",
+   "source": "A1.9 -- 237.29 MW / 8; campus_scale.py scales by halls/8"
+  },
+  "racks_per_hall": {
+   "value": 176,
+   "unit": "racks",
+   "cls": "PROJECT",
+   "source": "A1.2"
+  },
+  "subs_per_hall": {
+   "value": 12,
+   "unit": "units",
+   "cls": "PROJECT",
+   "source": "A2.2 -- 11 + 1 x 3000 kVA"
+  },
+  "hall_plot_ew": {
+   "value": 46.0,
+   "unit": "m",
+   "cls": "DERIVED",
+   "source": "A9.1 -- hall length 46.0 m (11 rows at 3.6 m + aisles)"
+  },
+  "hall_plot_ns": {
+   "value": 39.721,
+   "unit": "m",
+   "cls": "DERIVED",
+   "source": "A9.1 -- 27.7 m envelope + 6.0 m pad strip each long face"
+  },
+  "road_width": {
+   "value": 8.0,
+   "unit": "m",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- two-way fire-apparatus road between hall plots"
+  },
+  "q_datacenter_8halls": {
+   "value": 232.9,
+   "unit": "MWt",
+   "cls": "DERIVED",
+   "source": "A9.1 -- IT + network + BOP + 75 % of cooling work, 8 halls"
+  },
+  "drycooler_l": {
+   "value": 12.5,
+   "unit": "m",
+   "cls": "SOURCED",
+   "source": "DCX 2 MW dry cooler 12,500 x 2,580 mm"
+  },
+  "drycooler_w": {
+   "value": 2.58,
+   "unit": "m",
+   "cls": "SOURCED",
+   "source": "as above"
+  },
+  "drycooler_kw_site": {
+   "value": 1500.0,
+   "unit": "kW",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- 2,000 kW rated, 25 % hot-dry derate (A1.3 A12)"
+  },
+  "drycooler_row_gap": {
+   "value": 4.0,
+   "unit": "m",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- air path / service aisle"
+  },
+  "drycoolers_per_row": {
+   "value": 16,
+   "unit": "units",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- 200 m rows"
+  },
+  "megapack_mw": {
+   "value": 1.927,
+   "unit": "MW",
+   "cls": "SOURCED",
+   "source": "Tesla Megapack 2 XL datasheet, 2 h configuration"
+  },
+  "megapack_mwh": {
+   "value": 3.854,
+   "unit": "MWh",
+   "cls": "SOURCED",
+   "source": "as above"
+  },
+  "megapack_dims": {
+   "value": "8.80 x 1.65",
+   "unit": "m",
+   "cls": "SOURCED",
+   "source": "Tesla Megapack 2 XL, 8,800 x 1,650 mm"
+  },
+  "megapack_pitch_along": {
+   "value": 9.4,
+   "unit": "m",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- 0.6 m end gap"
+  },
+  "megapack_row_pitch": {
+   "value": 4.65,
+   "unit": "m",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- 3.0 m row separation; NFPA 855 siting to be confirmed"
+  },
+  "megapacks_per_row": {
+   "value": 10,
+   "unit": "units",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- 94 m rows"
+  },
+  "battery_hours": {
+   "value": 2.0,
+   "unit": "h",
+   "cls": "PROJECT",
+   "source": "G2 -- battery = 2 h x inverter rating"
+  },
+  "flywheel_building": {
+   "value": [
+    30.0,
+    20.0
+   ],
+   "unit": "m",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- CleanSource HD 42.5 MW in a 30 x 20 m building"
+  },
+  "supercap_yard": {
+   "value": [
+    29.0,
+    8.0
+   ],
+   "unit": "m",
+   "cls": "ASSUMED",
+   "source": "SkelGrid 24 MW: 8 cabinets in 20 ft-class enclosures, 2 rows of 4"
+  },
+  "blackstart_unit_mw": {
+   "value": 9.7,
+   "unit": "MW",
+   "cls": "ASSUMED",
+   "source": "34SG-class gas engine; 3 units = 19.4 MW firm with N+1 (F-bs R-bs2: 16-20 MW)"
+  },
+  "gas_unit_mw": {
+   "value": 18.8,
+   "unit": "MW",
+   "cls": "ASSUMED",
+   "source": "50SG-class gas engine"
+  },
+  "gas_plant_density": {
+   "value": 90.0,
+   "unit": "m2/MW",
+   "cls": "ASSUMED",
+   "source": "engine hall, radiators, gas conditioning, stacks and plant roads; order-of-magnitude for RICE plants"
+  },
+  "gas_backup_basis": {
+   "value": "campus facility MW",
+   "unit": "-",
+   "cls": "PROJECT",
+   "source": "D2 -- single-unit reactors islanded carry gas backup sized to the campus (N units; no spare priced)"
+  },
+  "switchyard": {
+   "value": [
+    120.0,
+    90.0
+   ],
+   "unit": "m",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- 138 kV collector / 34.5 kV campus MV, 2 x 200 MVA split bus"
+  },
+  "admin": {
+   "value": [
+    50.0,
+    40.0
+   ],
+   "unit": "m",
+   "cls": "PROJECT",
+   "source": "A1.4 -- 2,000 m2 admin / NOC / security"
+  },
+  "perimeter_setback": {
+   "value": 30.0,
+   "unit": "m",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- security standoff and perimeter road"
+  },
+  "element_clearance": {
+   "value": 20.0,
+   "unit": "m",
+   "cls": "ASSUMED",
+   "source": "road plus fire separation between yards and buildings"
+  },
+  "circulation_grossup": {
+   "value": 1.35,
+   "unit": "-",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- roads, stormwater, laydown"
+  },
+  "smr_island_grossup": {
+   "value": 2.2,
+   "unit": "-",
+   "cls": "ASSUMED",
+   "source": "A9.1 -- roads, security perimeter, aux buildings"
+  },
+  "cooling_tower_area_per_mwt": {
+   "value": 8.670520231213873,
+   "unit": "m2/MWt",
+   "cls": "DERIVED",
+   "source": "A9.1 -- 100 x 60 m MDCT + basin for NuScale's 692 MWt"
+  }
+ },
+ "a91_check": [
+  {
+   "item": "block",
+   "model": [
+    224.0,
+    103.4
+   ],
+   "a91": [
+    224.0,
+    103.4
+   ],
+   "ok": true
+  },
+  {
+   "item": "n_dry",
+   "model": 156,
+   "a91": 156,
+   "ok": true
+  },
+  {
+   "item": "field",
+   "model": [
+    200.0,
+    65.8
+   ],
+   "a91": [
+    200.0,
+    65.8
+   ],
+   "ok": true
+  },
+  {
+   "item": "n_mp",
+   "model": 156,
+   "a91": 156,
+   "ok": true
+  },
+  {
+   "item": "yard",
+   "model": [
+    94.0,
+    74.4
+   ],
+   "a91": [
+    94.0,
+    74.4
+   ],
+   "ok": true
+  },
+  {
+   "item": "island_m2",
+   "model": 25520.0,
+   "a91": 25520.0,
+   "ok": true
+  },
+  {
+   "item": "built_m2",
+   "model": 82244.6,
+   "a91": 82244.7,
+   "ok": true
+  },
+  {
+   "item": "equip_acres",
+   "model": 27.4,
+   "a91": 27.4,
+   "ok": true
+  },
+  {
+   "item": "epz_parcel_acres",
+   "model": 89.0,
+   "a91": 89.0,
+   "ok": true
+  }
+ ]
+}

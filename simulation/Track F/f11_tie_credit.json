@@ -1,0 +1,91 @@
+{
+ "u_phys": {
+  "value": 0.001,
+  "band": [
+   0.0002,
+   0.005
+  ],
+  "prov": "assumed",
+  "why": "single 138 kV tie, ~9 h/yr forced + unplanned; not from TADS"
+ },
+ "kappa": {
+  "value": 10.0,
+  "band": [
+   1.0,
+   30.0
+  ],
+  "prov": "assumed",
+  "why": "weather common cause; STP-1 trip inside the Uri load shed (sourced) shows kappa > 1, its size is not measured"
+ },
+ "published_region": "ERCOT",
+ "regions": {
+  "ERCOT": {
+   "credit": 0.9956,
+   "credit_band": [
+    0.9837,
+    0.9995
+   ],
+   "firm_capacity_basis": 0.9956,
+   "service": "new large load (>=75 MW, interconnected after 31 Dec 2025), curtailable ONLY during firm load shed (SB 6, PURA 39.170)",
+   "h_curt": 3.0,
+   "band": [
+    2.4,
+    3.3
+   ],
+   "prov": "sourced-partial",
+   "why": "rotating outages 4x in ERCOT history (1989, 2006, 2011, 2021); Uri EEA3 01:20 15 Feb to normal 10:36 19 Feb 2021 dominates (~70-105 h); ~87-122 h over 37 yr. 2006/2011/1989 durations not individually sourced.",
+   "firm": true
+  },
+  "PJM_interim": {
+   "credit": 0.9077,
+   "credit_band": [
+    0.4813,
+    0.9952
+   ],
+   "firm_capacity_basis": 0.0,
+   "service": "Interim NITS (FERC Dec 2025 co-location order): non-firm, curtailed IN ADVANCE OF system emergency conditions until network upgrades are in service",
+   "h_curt": 80.0,
+   "band": [
+    40.0,
+    150.0
+   ],
+   "prov": "assumed (anchored)",
+   "why": "anchor: PJM ran six load-management events in summer 2025 (~30 h of emergency operation); pre-emergency curtailment on alert days extends it. Terms still in FERC paper hearing.",
+   "firm": false
+  },
+  "PJM_firm": {
+   "credit": 0.9984,
+   "credit_band": [
+    0.9882,
+    0.9998
+   ],
+   "firm_capacity_basis": 0.9984,
+   "service": "NITS / Firm Contract Demand after upgrades",
+   "h_curt": 0.5,
+   "band": [
+    0.1,
+    2.0
+   ],
+   "prov": "assumed (anchored)",
+   "why": "PJM firm load shed is rare and local (Aug 2025: ~20 MW for 28 min)",
+   "firm": true
+  },
+  "Other_ISO": {
+   "credit": 0.9979,
+   "credit_band": [
+    0.9813,
+    0.9997
+   ],
+   "firm_capacity_basis": 0.9979,
+   "service": "firm network service (MISO / SPP class)",
+   "h_curt": 1.0,
+   "band": [
+    0.5,
+    4.0
+   ],
+   "prov": "assumed (anchored)",
+   "why": "MISO and SPP shed load for a few hours in Feb 2021; otherwise rare",
+   "firm": true
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "all on": {
+  "ok": true,
+  "ring_pp_hz": 0.2839,
+  "nadir": 59.5399,
+  "settle": 59.8529
+ },
+ "no former ctrl": {
+  "ok": true,
+  "ring_pp_hz": 0.2634,
+  "nadir": 59.4755,
+  "settle": 59.7521
+ },
+ "no v12 secondary": {
+  "ok": true,
+  "ring_pp_hz": 0.2839,
+  "nadir": 59.5399,
+  "settle": 59.8529
+ },
+ "no fast deadband": {
+  "ok": true,
+  "ring_pp_hz": 0.2836,
+  "nadir": 59.5348,
+  "settle": 59.8264
+ },
+ "former ctrl only": {
+  "ok": true,
+  "ring_pp_hz": 0.2836,
+  "nadir": 59.5348,
+  "settle": 59.8264
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "250MW_2pct": {
+  "f_osc_hz": 3.8,
+  "decay_per_cycle_pct": 4.0,
+  "zeta": 0.0065,
+  "dip_hz": -0.2721,
+  "settle": 59.5822
+ },
+ "250MW_5pct": {
+  "f_osc_hz": 3.8,
+  "decay_per_cycle_pct": 0.7,
+  "zeta": 0.0011,
+  "dip_hz": -0.737,
+  "settle": 59.9468
+ },
+ "150MW_2pct": {
+  "f_osc_hz": 5.08,
+  "decay_per_cycle_pct": 3.8,
+  "zeta": 0.0062,
+  "dip_hz": -0.4858,
+  "settle": 59.6778
+ },
+ "250MW_0.5pct": {
+  "f_osc_hz": 7.5,
+  "decay_per_cycle_pct": 2.1,
+  "zeta": 0.0034,
+  "dip_hz": -0.0518,
+  "settle": 59.9076
+ }
+}

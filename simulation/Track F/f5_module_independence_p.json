@@ -1,0 +1,124 @@
+{
+  "record": "f5_module_independence_p",
+  "question": "p = P(other NuScale modules remain available | one module scrams)",
+  "rates_1988_2021_per_rcry": {
+    "general_transient": 0.965327,
+    "loss_of_main_feedwater": 0.071736,
+    "loss_of_offsite_power": 0.029945,
+    "loss_of_vital_ac_bus": 0.005594,
+    "loss_of_vital_dc_bus": 0.000658,
+    "loss_of_instrument_air": 0.008911,
+    "stuck_open_relief_valve": 0.00099
+  },
+  "rates_2012_2021_per_rcry": {
+    "general_transient": 0.492104,
+    "loss_of_main_feedwater": 0.022034,
+    "loss_of_offsite_power": 0.024237,
+    "loss_of_vital_ac_bus": 0.005508,
+    "loss_of_vital_dc_bus": 0.0,
+    "loss_of_instrument_air": 0.0,
+    "stuck_open_relief_valve": 0.0
+  },
+  "total_1988_2021": 1.083161,
+  "total_2012_2021": 0.543884,
+  "sourced_scram_rate_band": [
+    0.43,
+    0.56
+  ],
+  "classification": {
+    "general_transient": "module",
+    "loss_of_main_feedwater": "module",
+    "loss_of_offsite_power": "shared",
+    "loss_of_vital_ac_bus": "shared",
+    "loss_of_vital_dc_bus": "shared",
+    "loss_of_instrument_air": "shared",
+    "stuck_open_relief_valve": "module"
+  },
+  "variants": {
+    "1988-2021 / rate": {
+      "f": 0.0416,
+      "p": 0.9584
+    },
+    "1988-2021 / count": {
+      "f": 0.0557,
+      "p": 0.9443
+    },
+    "2012-2021 / rate": {
+      "f": 0.0547,
+      "p": 0.9453
+    },
+    "2012-2021 / count": {
+      "f": 0.0796,
+      "p": 0.9204
+    }
+  },
+  "p_range": [
+    0.9204,
+    0.9584
+  ],
+  "p_conservative_floor": 0.9204,
+  "lwr_sitewide_fraction_crosscheck": 0.0131,
+  "lwr_loop_coupling_weighted": 0.2528,
+  "nuscale_penalty_multiple_vs_lwr": 6.1,
+  "general_transient_share_recent": 0.9048,
+  "sensitivity_phi": [
+    {
+      "phi": 0.0,
+      "f": 0.0796,
+      "p": 0.9204,
+      "verdict": "NuScale leads"
+    },
+    {
+      "phi": 0.05,
+      "f": 0.1249,
+      "p": 0.8751,
+      "verdict": "NuScale leads"
+    },
+    {
+      "phi": 0.1,
+      "f": 0.1701,
+      "p": 0.8299,
+      "verdict": "NuScale leads"
+    },
+    {
+      "phi": 0.25,
+      "f": 0.3058,
+      "p": 0.6942,
+      "verdict": "NuScale leads"
+    },
+    {
+      "phi": 0.5,
+      "f": 0.532,
+      "p": 0.468,
+      "verdict": "NuScale leads"
+    },
+    {
+      "phi": 0.75,
+      "f": 0.7582,
+      "p": 0.2418,
+      "verdict": "B2 flips to Natrium"
+    },
+    {
+      "phi": 1.0,
+      "f": 0.9844,
+      "p": 0.0156,
+      "verdict": "both branches flip"
+    }
+  ],
+  "phi_required_to_flip": {
+    "B1": 0.8315,
+    "B2": 0.7298
+  },
+  "break_even_from_F4": {
+    "B1": 0.168,
+    "B2": 0.26
+  },
+  "p_extended_band_bounded": 0.9092,
+  "f_extended_band_bounded": 0.0908,
+  "extended_fraction_module_causes_F0a": 0.867,
+  "flip_threshold_f": 0.74,
+  "flip_threshold_multiple_of_f": 9.29,
+  "verdict": "A-W5-f supported; NuScale lead robust",
+  "provenance": "derived from sourced primary data; the CWS share (phi) is UNSOURCEABLE and carried as a sensitivity",
+  "conservatism": "every shared category coupled at 1.0, maximising f"
+}

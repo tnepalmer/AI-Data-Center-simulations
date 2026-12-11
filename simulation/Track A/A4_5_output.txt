@@ -1,0 +1,110 @@
+================================================================================================
+BANDWIDTH vs MW  --  why does storage rating not move the score?
+================================================================================================
+
+  scenario   S1 job launch, islanded, relays OFF, natrium
+  events     [{'kind': 'ramp', 't': 10.0, 'dur_s': 2.0, 'delta_mw': 75.0}, {'kind': 'osc', 't': 14.0, 'amp_mw': 22.5, 'period_s': 5.0, 'cycles': 8}]
+  loads      gpu_mw 81.6, cool_mw 9.0, net_mw 7.3, bop_mw 0.3  = 98.3 MW
+  as-built   rating 150 MW, Kpg 0.1 (ANDES default 1.0), Kig 0.5 (default 0.1), Tft/Tfv 1.0
+    ...rating 112 MW done (20s)
+    ...rating 150 MW done (39s)
+    ...rating 200 MW done (59s)
+
+------------------------------------------------------------------------------------------------
+  SWEEP A - RATING at as-built bandwidth (this is the axis the 567-run sweep varies)
+------------------------------------------------------------------------------------------------
+  slow BESS rating             dev mHz    nadir  BESS peak  BESS rms   energy    util
+                                             Hz         MW        MW      MWh % rated
+  112 MW  (Kpg 0.1)              539.1  59.4609      29.13     19.25    0.424    26.0
+  150 MW  (Kpg 0.1)              517.9  59.4821      34.94     23.18    0.511    23.3
+  200 MW  (Kpg 0.1)              505.0  59.4950      40.44     27.25    0.603    20.2
+                               spread: 34.1 mHz   BESS peak spread 11.31 MW
+    ...Kpg 0.02 done (78s)
+    ...Kpg 0.1 done (97s)
+    ...Kpg 0.5 done (119s)
+    ...Kpg 2.0 done (141s)
+
+------------------------------------------------------------------------------------------------
+  SWEEP B - PLANT BANDWIDTH at fixed 150 MW rating
+------------------------------------------------------------------------------------------------
+  plant P-gain                 dev mHz    nadir  BESS peak  BESS rms   energy    util
+                                             Hz         MW        MW      MWh % rated
+  Kpg 0.02                       546.7  59.4533      35.10     23.05    0.506    23.4
+  Kpg 0.1  <- as built           517.9  59.4821      34.94     23.18    0.511    23.3
+  Kpg 0.5                        447.8  59.5522      34.45     23.22    0.513    23.0
+  Kpg 2.0                        390.1  59.6099      36.75     23.42    0.510    24.5
+                               spread: 156.6 mHz   BESS peak spread 2.30 MW
+    ...Tf 1.0 done (162s)
+    ...Tf 0.2 done (183s)
+
+------------------------------------------------------------------------------------------------
+  SWEEP C - PLANT LOOP LAG at fixed 150 MW rating
+------------------------------------------------------------------------------------------------
+  lead-lag constant            dev mHz    nadir  BESS peak  BESS rms   energy    util
+                                             Hz         MW        MW      MWh % rated
+  Tft=Tfv 1.0  <- default        517.9  59.4821      34.94     23.18    0.511    23.3
+  Tft=Tfv 0.2                    517.9  59.4821      34.94     23.18    0.511    23.3
+                               spread: 0.0 mHz   BESS peak spread 0.00 MW
+
+================================================================================================
+  HOW TO READ THIS
+================================================================================================
+  The 567-run sweep already showed the SCORE is flat in rating.
+  So:
+    A spreads, B flat   -> the score is blind; fix the scoring.
+    A flat, B spreads   -> bandwidth is binding; C2 is a CONTROL
+                           problem, not an MW-sizing problem.
+    A and B both flat   -> the device is barely participating at
+                           all.  Check Imax, the frequency deadband
+                           and the droop before concluding anything.
+
+  (183s total)
+
+================================================================================
+  SUPPLEMENTARY - RANKED LEVERS (S1, islanded, relays off, natrium)
+================================================================================
+  F_DEADBAND_PU = 0.0006  ->  +/- 0.0360 Hz
+
+  case                                           dev mHz    nadir  BESS pk MW
+  ----------------------------------------------------------------------------
+  as built            Kpg 0.1  Kig 0.5             517.9  59.4821       34.94
+  integral only       Kpg 0.1  Kig 5.0             346.2  59.6538       38.77
+  ANDES default       Kpg 1.0  Kig 0.1             439.6  59.5604       33.59
+  prop-forward        Kpg 2.0  Kig 0.5             390.1  59.6099       36.75
+  prop + 2x droop     Kpg 2.0  Kig 0.5  2xD        280.8  59.7192       53.05
+  BIGGER BATTERY only Kpg 0.1  Kig 0.5  200MW      505.0  59.4950       40.44
+
+  (121s)
+
+================================================================================
+  DOES THE RETUNE BREAK S7 / S2?   (all three reactors, full 250 MW campus)
+================================================================================
+  S7 SCRAM, UFLS S1 pickup 59.30 Hz
+  SMR         tuning           nadir   margin   UFLS   dev mHz
+  --------------------------------------------------------------
+  natrium     as built       59.1879   -0.112   TRIP     812.1
+  natrium     retuned        59.6026   +0.303  clear     397.4
+  nuscale     as built       59.2311   -0.069   TRIP     768.9
+  nuscale     retuned        59.5866   +0.287  clear     413.4
+  bwrx300     as built       59.2526   -0.047   TRIP     747.4
+  bwrx300     retuned        59.5918   +0.292  clear     408.2
+
+  S2 islanding, natrium
+  as built   301.5 mHz   nadir 59.7292
+  retuned    258.3 mHz   nadir 59.8342
+
+  retuned = Kpg 2.0 (as built 0.1, ANDES default 1.0), Kig 0.5, droop x2
+  ONLY the slow BESS plant (REPC_BESS_S) is retuned; BESS_F and TES untouched.
+
+  PROVENANCE OF THE AS-BUILT GAINS
+  --------------------------------------------------------------
+  `Kpg=0.1, Kig=0.5` appears exactly ONCE in the codebase, at
+  andes_v12.py:185, with NO comment justifying it.  ANDES defaults are
+  Kpg=1.0, Kig=0.1 - so the proportional path is 10x below default and the
+  integral 5x above.  Every other non-default parameter in that function
+  carries a justification; the ddn_sys scaling three lines above has five
+  lines of explanation.  These two have none.
+
+  NOT VERIFIED: small-signal stability at the retuned gains.  Convergence
+  over a 60-100 s TDS is not a stability proof.  Needs eigenvalue and
+  damping analysis before this becomes a recommendation.  -> C1.

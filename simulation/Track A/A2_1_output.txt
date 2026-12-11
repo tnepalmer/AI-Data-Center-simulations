@@ -1,0 +1,82 @@
+====================================================================================================
+A2.1  CAMPUS MV DISTRIBUTION VOLTAGE  --  trade study
+====================================================================================================
+
+  campus        250.0 MW nameplate (241.9 MW derived), 8 halls
+  hall block    27.05 MW  (IT 24.99 + network 2.06)
+  cooling plant 21.14 MW central, BOP 0.3 MW
+  peaking       x1.09 (A1.2 - AI peaks ABOVE nameplate)
+  feeder run    600 m longest, 350 m average   <- ASSUMPTION, swept below
+
+  fault duty    2050 MVA grid-parallel, 1550 MVA islanded
+                (natrium 383 MVA at xd"=0.23, GSU 8% on 400 MVA,
+                 utility 500 MVA, inverters 300 MVA - all ASSUMPTIONS -> A2.3)
+
+----------------------------------------------------------------------------------------------------
+  PER-HALL FEEDER  (27.05 MW unit substation, 1000 kcmil Cu, 600 m)
+----------------------------------------------------------------------------------------------------
+       kV   feeder A  circuits    A/ckt   loss kW   Vdrop %   swgr class
+     4.16       4176         9      464     217.4     0.965         5 kV
+    13.80       1259         3      420      59.3     0.263        15 kV
+    24.94        697         2      348      27.2     0.125        38 kV
+    34.50        504         2      252      14.2     0.065        38 kV
+
+----------------------------------------------------------------------------------------------------
+  CAMPUS MAIN BUS  -- does a standard switchgear rating exist?
+----------------------------------------------------------------------------------------------------
+       kV     bus A  bus limit  buses   Isc kA   kA tier  verdict
+     4.16     38591       4000     10    284.5      NONE  INFEASIBLE - exceeds max standard rating
+    13.80     11633       4000      3     85.8      NONE  INFEASIBLE - exceeds max standard rating
+    24.94      6437       3000      3     47.5      NONE  INFEASIBLE - exceeds max standard rating
+    34.50      4653       3000      2     34.3      40.0  OK
+
+----------------------------------------------------------------------------------------------------
+  CAMPUS MV FEEDER LOSSES  (8 hall feeders + cooling, 350 m average)
+----------------------------------------------------------------------------------------------------
+       kV   MV loss kW  % of campus     MWh/yr  $/yr at $50  circuits
+     4.16       1114.1        0.461       9760      487,995        79
+    13.80        308.3        0.127       2700      135,016        26
+    24.94        136.7        0.057       1198       59,884        18
+    34.50         76.5        0.032        670       33,514        17
+
+----------------------------------------------------------------------------------------------------
+  ARC FLASH ANALYSABILITY  -- IEEE 1584-2018 validated range is 208 V to 15 kV
+----------------------------------------------------------------------------------------------------
+     4.16  INSIDE  - validated empirical model, and NFPA 70E PPE table method available
+    13.80  INSIDE  - validated empirical model, and NFPA 70E PPE table method available
+    24.94  OUTSIDE - no validated model; Lee method only, and no PPE table method
+    34.50  OUTSIDE - no validated model; Lee method only, and no PPE table method
+
+----------------------------------------------------------------------------------------------------
+  FAULT-DUTY SENSITIVITY  -- available Isc (kA) vs the assumptions
+  Standard maxima: 15 kV metal-clad 63 kA | 38 kV metal-clad 40 kA
+----------------------------------------------------------------------------------------------------
+    GSU %Z  utility MVA   SC MVA  13.8 kV kA    vs 63  34.5 kV kA    vs 40
+         6            0     1633        68.3     OVER        27.3       OK
+         6          500     2133        89.2     OVER        35.7       OK
+         6         1500     3133       131.1     OVER        52.4     OVER
+         8            0     1550        64.8     OVER        25.9       OK
+         8          500     2050        85.8     OVER        34.3       OK
+         8         1500     3050       127.6     OVER        51.0     OVER
+        12            0     1411        59.0       OK        23.6       OK
+        12          500     1911        80.0     OVER        32.0       OK
+        12         1500     2911       121.8     OVER        48.7     OVER
+        20            0     1209        50.6       OK        20.2       OK
+        20          500     1709        71.5     OVER        28.6       OK
+        20         1500     2709       113.3     OVER        45.3     OVER
+
+  13.8 kV clears 63 kA only if SC MVA <= 1506 MVA.
+  34.5 kV clears 40 kA only if SC MVA <= 2390 MVA.
+
+----------------------------------------------------------------------------------------------------
+  SENSITIVITY - feeder length is the dominant assumption
+----------------------------------------------------------------------------------------------------
+    length m        4.16 kV       13.80 kV       24.94 kV       34.50 kV
+                    Vdrop %        Vdrop %        Vdrop %        Vdrop %
+         200          0.322          0.088          0.042          0.022
+         400          0.644          0.175          0.083          0.043
+         600          0.965          0.263          0.125          0.065
+         900          1.448          0.395          0.187          0.098
+        1500          2.414          0.658          0.312          0.163
+
+====================================================================================================

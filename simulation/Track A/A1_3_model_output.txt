@@ -1,0 +1,90 @@
+==============================================================================
+A1.3  COOLING LOAD DERIVATION  --  liquid-cooled AI data center
+==============================================================================
+
+[VALIDATION] Lenovo GB300 NVL72 published point: 177 L/min @ 45 C
+  implied cold-plate dT at f_liq=0.85: 10.3 K   (model assumes 10 K)  -> AGREES
+
+[UNIT CHECKS]
+  TCS  flow   25.22 L/s per MW_liq
+  FWS  flow   24.04 L/s per MW
+  HR   air      152626 cfm per MW
+  air-path fan specific power 0.215 W/cfm   (DOE bench: 1.25 std / 0.75 good / 0.50 better)
+
+[CASE A] Chillerless: adiabatic dry cooler, W45 warm water
+    TCS pumps               11.88 kW/MW_IT   ( 1.19 % of IT)
+    Residual air fans        4.91 kW/MW_IT   ( 0.49 % of IT)
+    FWS pumps               15.49 kW/MW_IT   ( 1.55 % of IT)
+    Dry-cooler fans         22.31 kW/MW_IT   ( 2.23 % of IT)
+    Trim chiller             0.00 kW/MW_IT   ( 0.00 % of IT)
+    Aux/BMS/controls         0.80 kW/MW_IT   ( 0.08 % of IT)
+    TOTAL                   55.38 kW/MW_IT   ( 5.54 % of IT)
+  -> ratio = 0.0554
+
+[CASE B] Design day: 30% of heat through trim chiller
+    TCS pumps               11.88 kW/MW_IT   ( 1.19 % of IT)
+    Residual air fans        4.91 kW/MW_IT   ( 0.49 % of IT)
+    FWS pumps               15.49 kW/MW_IT   ( 1.55 % of IT)
+    Dry-cooler fans         22.31 kW/MW_IT   ( 2.23 % of IT)
+    Trim chiller            39.64 kW/MW_IT   ( 3.96 % of IT)
+    Aux/BMS/controls         0.80 kW/MW_IT   ( 0.08 % of IT)
+    TOTAL                   95.02 kW/MW_IT   ( 9.50 % of IT)
+  -> ratio = 0.0950
+
+[CASE C] Full mechanical cooling (bounding, chiller carries all)
+    TCS pumps               11.88 kW/MW_IT   ( 1.19 % of IT)
+    Residual air fans        4.91 kW/MW_IT   ( 0.49 % of IT)
+    FWS pumps               15.49 kW/MW_IT   ( 1.55 % of IT)
+    Dry-cooler fans         22.31 kW/MW_IT   ( 2.23 % of IT)
+    Trim chiller           132.13 kW/MW_IT   (13.21 % of IT)
+    Aux/BMS/controls         0.80 kW/MW_IT   ( 0.08 % of IT)
+    TOTAL                  187.52 kW/MW_IT   (18.75 % of IT)
+  -> ratio = 0.1875
+
+[SENSITIVITY] liquid capture fraction, design-day case
+  f_liq = 0.75  ->  ratio 0.0970
+  f_liq = 0.80  ->  ratio 0.0960
+  f_liq = 0.85  ->  ratio 0.0950
+  f_liq = 0.90  ->  ratio 0.0940
+  f_liq = 0.95  ->  ratio 0.0930
+
+[SENSITIVITY] dominant uncertainty, design-day case
+  DP_TCS_PA          [  250000 ..   500000]  ->  ratio 0.0914 .. 0.1005   (span 0.0091)
+  DP_FWS_PA          [  300000 ..   600000]  ->  ratio 0.0909 .. 0.1032   (span 0.0123)
+  DP_AIR_HR_PA       [     100 ..      250]  ->  ratio 0.0876 .. 0.1099   (span 0.0223)
+  DP_AIR_PA          [     150 ..      400]  ->  ratio 0.0929 .. 0.0982   (span 0.0053)
+  CHILLER_FRACTION   [       0 ..        1]  ->  ratio 0.0554 .. 0.1347   (span 0.0793)
+
+[TIME CONSTANT]
+  racks at 130 kW               1538
+  secondary loop inventory        169.2 m3
+  secondary transport time        39 s   (+20 s control -> 59 s)
+  primary loop inventory          785 m3
+  primary round-trip transport    160 s   (fans see one-way 80 s, +60 s control -> 140 s)
+  air path                        30 s
+  POWER-WEIGHTED tau              124 s   (current constant 240 s)
+
+[MINIMUM FLOW FLOOR]
+  cooling load at IT = 200 MW      19.0 MW
+  floor at IT = 0, plant energised 0.78 MW  (current constant 12 MW)
+
+[DOWNSTREAM IMPACT at GPU = 200 MW]
+                            OLD (0.38)           NEW
+  cooling MW                      76.0          19.0
+  facility total MW              312.2         255.2
+  fast-slewing MW                206.2         206.2
+  fast fraction                  0.660         0.808
+  PUE (design pt)                1.356         1.109
+    [GPU-only denom]             1.561         1.276
+  UFLS S1 block (10% total)           31.2          25.5  MW
+  UFLS S2 block (15% total)           46.8          38.3  MW
+
+[STORED HEAT / NON-SHEDDABLE COOLING]
+  thermal energy parked in the loops   10.93 MWh-thermal
+  cooling that cannot shed with GPUs   39.3 kW per MW_IT  -> 7.9 MW at design
+  (cold plates have seconds of margin: TCS+FWS pumps are critical load)
+
+[RIDE-THROUGH DENOMINATOR]  critical tier = cooling + network + BOP
+  OLD: critical-support MW (no GPUs) = 106.0   -> 200 MWh holds 1.9 h
+  NEW: critical-support MW (no GPUs) = 37.9   -> 200 MWh holds 5.3 h
+==============================================================================

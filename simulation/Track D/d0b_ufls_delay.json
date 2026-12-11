@@ -1,0 +1,202 @@
+{
+ "P1_250_ckpt_6cyc": {
+  "converged": true,
+  "iterations": [
+   {
+    "iteration": 0,
+    "ok": true,
+    "n_events_in": 0,
+    "nadir_hz": 59.2869,
+    "final_hz": 59.878,
+    "dwell_below_59_3_ms": 225.0,
+    "dwell_below_58_5_ms": 0.0,
+    "relay_delay_ms": 100.0,
+    "picks_up": true,
+    "peak_pu": 1.0153,
+    "v_min_pu": 0.7338
+   },
+   {
+    "iteration": 1,
+    "ok": true,
+    "n_events_in": 1,
+    "nadir_hz": 59.2869,
+    "final_hz": 59.9082,
+    "dwell_below_59_3_ms": 112.57,
+    "dwell_below_58_5_ms": 0.0,
+    "relay_delay_ms": 100.0,
+    "picks_up": true,
+    "peak_pu": 1.0153,
+    "v_min_pu": 0.7338
+   }
+  ],
+  "events": [
+   {
+    "name": "UFLS_S1",
+    "t": 10.353433333333319,
+    "shed_mw": 25.0
+   }
+  ],
+  "total_load_mw": 249.97,
+  "gpu_mw": 211.4,
+  "retain_mw": 58.7,
+  "former_mw": 250.0,
+  "tf": 40.0,
+  "stage1_delay_cycles": 6,
+  "stage1_delay_ms": 100.0,
+  "wall_s": 61.7
+ },
+ "P2_250_ckpt_30cyc": {
+  "converged": true,
+  "iterations": [
+   {
+    "iteration": 0,
+    "ok": true,
+    "n_events_in": 0,
+    "nadir_hz": 59.2869,
+    "final_hz": 59.878,
+    "dwell_below_59_3_ms": 225.0,
+    "dwell_below_58_5_ms": 0.0,
+    "relay_delay_ms": 500.0,
+    "picks_up": false,
+    "peak_pu": 1.0153,
+    "v_min_pu": 0.7338
+   }
+  ],
+  "events": [],
+  "total_load_mw": 249.97,
+  "gpu_mw": 211.4,
+  "retain_mw": 58.7,
+  "former_mw": 250.0,
+  "tf": 40.0,
+  "stage1_delay_cycles": 30,
+  "stage1_delay_ms": 500.0,
+  "wall_s": 31.2
+ },
+ "P3_250_ckpt_15cyc": {
+  "converged": true,
+  "iterations": [
+   {
+    "iteration": 0,
+    "ok": true,
+    "n_events_in": 0,
+    "nadir_hz": 59.2869,
+    "final_hz": 59.878,
+    "dwell_below_59_3_ms": 225.0,
+    "dwell_below_58_5_ms": 0.0,
+    "relay_delay_ms": 250.0,
+    "picks_up": false,
+    "peak_pu": 1.0153,
+    "v_min_pu": 0.7338
+   }
+  ],
+  "events": [],
+  "total_load_mw": 249.97,
+  "gpu_mw": 211.4,
+  "retain_mw": 58.7,
+  "former_mw": 250.0,
+  "tf": 40.0,
+  "stage1_delay_cycles": 15,
+  "stage1_delay_ms": 250.0,
+  "wall_s": 30.4
+ },
+ "P4a_275_ckpt_6cyc": {
+  "converged": true,
+  "iterations": [
+   {
+    "iteration": 0,
+    "ok": true,
+    "n_events_in": 0,
+    "nadir_hz": 59.3499,
+    "final_hz": 59.8766,
+    "dwell_below_59_3_ms": 0.0,
+    "dwell_below_58_5_ms": 0.0,
+    "relay_delay_ms": 100.0,
+    "picks_up": false,
+    "peak_pu": 0.9231,
+    "v_min_pu": 0.7318
+   }
+  ],
+  "events": [],
+  "total_load_mw": 249.97,
+  "gpu_mw": 211.4,
+  "retain_mw": 58.7,
+  "former_mw": 275.0,
+  "tf": 40.0,
+  "stage1_delay_cycles": 6,
+  "stage1_delay_ms": 100.0,
+  "wall_s": 30.5
+ },
+ "P4b_275_ckpt_30cyc": {
+  "converged": true,
+  "iterations": [
+   {
+    "iteration": 0,
+    "ok": true,
+    "n_events_in": 0,
+    "nadir_hz": 59.3499,
+    "final_hz": 59.8766,
+    "dwell_below_59_3_ms": 0.0,
+    "dwell_below_58_5_ms": 0.0,
+    "relay_delay_ms": 500.0,
+    "picks_up": false,
+    "peak_pu": 0.9231,
+    "v_min_pu": 0.7318
+   }
+  ],
+  "events": [],
+  "total_load_mw": 249.97,
+  "gpu_mw": 211.4,
+  "retain_mw": 58.7,
+  "former_mw": 275.0,
+  "tf": 40.0,
+  "stage1_delay_cycles": 30,
+  "stage1_delay_ms": 500.0,
+  "wall_s": 30.2
+ },
+ "P5_250_3halls_30cyc": {
+  "converged": true,
+  "iterations": [
+   {
+    "iteration": 0,
+    "ok": true,
+    "n_events_in": 0,
+    "nadir_hz": 59.1556,
+    "final_hz": 59.8582,
+    "dwell_below_59_3_ms": 941.67,
+    "dwell_below_58_5_ms": 0.0,
+    "relay_delay_ms": 500.0,
+    "picks_up": true,
+    "peak_pu": 1.0153,
+    "v_min_pu": 0.7338
+   },
+   {
+    "iteration": 1,
+    "ok": true,
+    "n_events_in": 1,
+    "nadir_hz": 59.1556,
+    "final_hz": 59.8881,
+    "dwell_below_59_3_ms": 541.8,
+    "dwell_below_58_5_ms": 0.0,
+    "relay_delay_ms": 500.0,
+    "picks_up": true,
+    "peak_pu": 1.0153,
+    "v_min_pu": 0.7338
+   }
+  ],
+  "events": [
+   {
+    "name": "UFLS_S1",
+    "t": 10.61176666666666,
+    "shed_mw": 25.0
+   }
+  ],
+  "total_load_mw": 249.97,
+  "gpu_mw": 211.4,
+  "retain_mw": 74.97,
+  "former_mw": 250.0,
+  "tf": 40.0,
+  "stage1_delay_cycles": 30,
+  "stage1_delay_ms": 500.0,
+  "wall_s": 61.0
+ }
+}

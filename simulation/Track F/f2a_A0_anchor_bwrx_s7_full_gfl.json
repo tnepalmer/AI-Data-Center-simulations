@@ -1,0 +1,27 @@
+{
+ "case": "A0_anchor_bwrx_s7_full",
+ "arm": "gfl",
+ "smr": "bwrx300",
+ "scenario": "S7",
+ "load": "LOAD_S7",
+ "load_total_mw": 249.97,
+ "load_tiers": {
+  "gpu_mw": 211.4,
+  "cool_mw": 21.14,
+  "net_mw": 17.13,
+  "bop_mw": 0.3
+ },
+ "tf": 40.0,
+ "t_event": 10.0,
+ "step_requested_s": 0.004166666666666667,
+ "step_constant": "ANDES_TSTEP_GRIDFORMED",
+ "gfm_inverter_mw": null,
+ "slow_bess_mw": 150.0,
+ "fast_bess_mw": 75.0,
+ "relays": "scanned, not actuated",
+ "reconnect": "none \u2014 islanded architecture (Track F)",
+ "andes_version": "1.10.1",
+ "survived": false,
+ "failure": "TDS did not converge",
+ "runtime_s": 5.0
+}

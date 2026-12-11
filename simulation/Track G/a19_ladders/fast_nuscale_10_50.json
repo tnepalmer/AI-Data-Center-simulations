@@ -1,0 +1,40 @@
+{
+ "nuscale|10|S1|50|0": {
+  "smr": "nuscale",
+  "halls": 10,
+  "scen": "S1",
+  "gfm_mw": 50.0,
+  "fast_mw": 0.0,
+  "load_mw": 133.53,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "pass",
+  "passed": true,
+  "relay_events": [],
+  "of_margin_hz": -0.0914,
+  "shed_mw": 0,
+  "f_min_island": 59.333,
+  "margin_mhz": 33.0,
+  "f_max_rotor": 60.6914,
+  "vmin": 0.9627,
+  "secs": 98.8
+ },
+ "nuscale|10|S6|50|0": {
+  "smr": "nuscale",
+  "halls": 10,
+  "scen": "S6",
+  "gfm_mw": 50.0,
+  "fast_mw": 0.0,
+  "load_mw": 296.61,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "pass",
+  "passed": true,
+  "relay_events": [],
+  "of_margin_hz": 0.029,
+  "shed_mw": 0,
+  "f_min_island": 59.7206,
+  "margin_mhz": 420.6,
+  "f_max_rotor": 60.571,
+  "vmin": 0.9506,
+  "secs": 55.3
+ }
+}

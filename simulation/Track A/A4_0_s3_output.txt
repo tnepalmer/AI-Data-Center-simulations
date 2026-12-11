@@ -1,0 +1,60 @@
+==============================================================================
+A4.0  IS S3 STILL A SCENARIO?
+==============================================================================
+
+[1] IS S3's COOLING DERIVED, OR FROZEN?
+  S3 hardcodes cool_base = 55 MW at GPU = 140 MW
+  implied ratio                     0.393
+  OLD COOLING_RATIO_BASE            0.380   -> MATCHES - derived from the old constant, then frozen
+  NEW COOLING_RATIO_BASE            0.100   -> correct value is 14.0 MW
+
+  ** This is a THIRD copy of the load model. **
+  smr_bess_sim_v10 constants (patched A1.7) -> andes_v10 LOAD_S* dicts
+  (patched A1.8) -> and now S3's literal cooling array, still stale.
+  A1.8's `load_model_sync` check does NOT cover the scenario builders.
+
+[2] HOW BIG IS THE DISTURBANCE?
+                                  as written     corrected
+  cooling baseline MW                   55.0          14.0
+  oscillation amplitude MW              35.0           8.9
+  cooling swings between MW            20-90     15.0-22.9
+  facility total MW                    227.5         171.2
+  swing as % of facility               15.4%          5.2%
+
+  Disturbance shrinks 3.9x.  For comparison:
+    S1 training surge   80 -> 200 MW      = 120 MW step
+    S2 islanding        +/-30% of 100 MW  =  30 MW swing
+    S3 corrected                          =   8.9 MW swing
+  -> S3 becomes the WEAKEST scenario in the set by a wide margin.
+
+[3] IS THE FAILURE MODE EVEN PHYSICAL?
+  S3's docstring: 'CRAC/CRAH compressor cycling causes cooling bus
+  oscillations.'  That is an AIR-COOLED failure mode.
+  This facility (A1.3) is direct-to-chip liquid with adiabatic dry
+  coolers and a trim chiller.  There are no CRAC/CRAH units cycling.
+  Its real cooling failure modes are:
+    - CDU pump trip           -> one pod loses flow  (1.1 MW)
+    - hall cooling loss       -> one hall            (25.0 MW)
+    - primary loop / FWS loss -> whole campus        (199.9 MW)
+  None of these oscillate.  They are step losses of FLOW, and the
+  electrical consequence is small while the THERMAL one is immediate.
+
+[4] HOW LONG UNTIL FLOW LOSS FORCES A SHED?
+  cold-plate heat capacity  0.5 kg Cu x 400.0 + 0.1 kg x 3850.0 = 585 J/K
+  temperature rise at 1400 W with no flow   2.39 K/s
+  45 C -> 90 C throttle        19 s
+  45 C -> 105 C shutdown       25 s
+  -> A1.3/A1.5's 'seconds of thermal margin' is ~19 s. Quantified.
+
+[5] WHAT S3 SHOULD BE
+  A liquid-plant cooling failure is not an electrical oscillation.
+  It is a FORCED LOAD REJECTION on a thermal deadline:
+    t=0    hall loses cooling flow  (electrical change: -2.5 MW, trivial)
+    t~19 s  25 MW of GPU must trip or the hardware is damaged
+    -> a 25 MW load rejection, driving frequency UP
+  That is the SAME direction as the checkpoint case we just parked
+  outside the sweep - and S3 can carry it INSIDE the sweep at no
+  extra run cost, because S3 already exists in all 81 combos.
+
+  Bounding variant: primary-loop loss -> 200 MW on the same clock.
+==============================================================================

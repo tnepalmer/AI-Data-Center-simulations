@@ -1,0 +1,597 @@
+<title>Campus Plot Plan A9.1</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{
+    color-scheme: light;
+    --bg:#f2f1ec; --sheet:#ffffff; --sheet2:#f8f8f5;
+    --ink:#15181d; --ink2:#586271; --ink3:#8b939e; --rule:#c7cad0; --rule2:#e2e4e7;
+    --smr:#b4530d; --bess:#15803d; --gpu:#6d28d9; --relay:#b3201c;
+    --acc:#0e6f82; --tes:#96620a; --grid:#5d6773; --load:#1d4ed8;
+    --fill:0.13;
+    --f-disp:"Archivo Narrow","Arial Narrow",sans-serif;
+    --f-body:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,sans-serif;
+    --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      color-scheme: dark;
+      --bg:#0d1014; --sheet:#141922; --sheet2:#1a202a;
+      --ink:#e6edf3; --ink2:#9aa7b6; --ink3:#6b7889; --rule:#2c3543; --rule2:#212936;
+      --smr:#f0883e; --bess:#3fb950; --gpu:#a371f7; --relay:#f85149;
+      --acc:#39d0d8; --tes:#d29922; --grid:#8b949e; --load:#58a6ff;
+      --fill:0.17;
+    }
+  }
+  :root[data-theme="dark"]{
+    color-scheme: dark;
+    --bg:#0d1014; --sheet:#141922; --sheet2:#1a202a;
+    --ink:#e6edf3; --ink2:#9aa7b6; --ink3:#6b7889; --rule:#2c3543; --rule2:#212936;
+    --smr:#f0883e; --bess:#3fb950; --gpu:#a371f7; --relay:#f85149;
+    --acc:#39d0d8; --tes:#d29922; --grid:#8b949e; --load:#58a6ff;
+    --fill:0.17;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding-block:26px 64px;padding-left:16px;padding-right:16px}
+  h1{font:600 26px/1.15 var(--f-disp);letter-spacing:.01em;margin:0 0 4px;text-wrap:balance}
+  h2{font:600 13px/1.3 var(--f-disp);letter-spacing:.11em;text-transform:uppercase;
+     color:var(--ink2);margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+  h3{font:600 14px/1.3 var(--f-body);margin:0 0 6px}
+  p{margin:0 0 12px;max-width:74ch}
+  .lede{color:var(--ink2);font-size:14.5px;max-width:78ch}
+  .eyebrow{font:600 11px/1 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;
+    color:var(--ink3);margin:0 0 10px}
+  b,strong{font-weight:600}
+  code{font:500 12.5px var(--f-mono);background:var(--sheet2);padding:1px 5px;border-radius:3px;
+    border:1px solid var(--rule2)}
+
+  /* ---------- the sheet ---------- */
+  .sheet{background:var(--sheet);border:1px solid var(--rule);border-radius:3px;
+    padding:14px;margin:18px 0 0;overflow:hidden}
+  .sheet svg{display:block;width:100%;height:auto;max-width:100%}
+  .tblock{display:grid;grid-template-columns:1fr auto;gap:12px 24px;align-items:end;
+    border-top:2px solid var(--ink);margin-top:10px;padding-top:9px}
+  .tb-l{display:flex;flex-wrap:wrap;gap:4px 22px}
+  .tb-i{min-width:96px}
+  .tb-i span{display:block;font:500 9.5px/1.4 var(--f-mono);letter-spacing:.11em;
+    text-transform:uppercase;color:var(--ink3)}
+  .tb-i b{font:600 13px/1.35 var(--f-mono);color:var(--ink)}
+  .tb-r{font:600 15px/1.2 var(--f-disp);letter-spacing:.06em;text-align:right;color:var(--ink)}
+  .tb-r em{display:block;font:500 10px/1.5 var(--f-mono);letter-spacing:.1em;
+    font-style:normal;color:var(--ink3)}
+
+  /* ---------- legend ---------- */
+  .legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(172px,1fr));
+    gap:7px 20px;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--rule2)}
+  .lg{display:flex;align-items:center;gap:9px;font-size:12.5px;color:var(--ink2)}
+  .lg i{flex:0 0 auto;width:17px;height:11px;border-radius:1px;display:block}
+  .lg b{color:var(--ink);font-weight:500}
+
+  /* ---------- findings ---------- */
+  .finds{display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:14px}
+  .find{background:var(--sheet);border:1px solid var(--rule);border-radius:3px;padding:15px 17px}
+  .find.key{border-left:3px solid var(--relay)}
+  .find.two{border-left:3px solid var(--smr)}
+  .find.three{border-left:3px solid var(--bess)}
+  .big{font:600 27px/1.05 var(--f-mono);letter-spacing:-.02em;display:block;margin-bottom:3px;
+    font-variant-numeric:tabular-nums}
+  .find p{font-size:13px;color:var(--ink2);margin:7px 0 0;max-width:none}
+  .find .cap{font:500 10px/1.4 var(--f-mono);letter-spacing:.11em;text-transform:uppercase;
+    color:var(--ink3);display:block;margin-bottom:8px}
+
+  /* ---------- tables ---------- */
+  .scroll{overflow-x:auto;border:1px solid var(--rule);border-radius:3px;background:var(--sheet)}
+  table{border-collapse:collapse;width:100%;font-size:13px;min-width:560px}
+  th,td{text-align:left;padding:8px 13px;border-bottom:1px solid var(--rule2);vertical-align:top}
+  th{font:600 10px/1.3 var(--f-mono);letter-spacing:.11em;text-transform:uppercase;
+     color:var(--ink3);background:var(--sheet2);white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  td.n{font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:500}
+  .tag{display:inline-block;font:600 9.5px/1.5 var(--f-mono);letter-spacing:.08em;
+    padding:1px 6px;border-radius:2px;text-transform:uppercase}
+  .t-src{background:color-mix(in srgb,var(--bess) 17%,transparent);color:var(--bess)}
+  .t-prj{background:color-mix(in srgb,var(--load) 17%,transparent);color:var(--load)}
+  .t-der{background:color-mix(in srgb,var(--acc) 17%,transparent);color:var(--acc)}
+  .t-asm{background:color-mix(in srgb,var(--tes) 20%,transparent);color:var(--tes)}
+  figure{margin:0}
+  figcaption{font-size:12.5px;color:var(--ink2);margin-top:9px;max-width:80ch}
+  .note{font-size:13px;color:var(--ink2);border-left:2px solid var(--rule);
+    padding:2px 0 2px 13px;margin:0 0 12px;max-width:76ch}
+  @media (max-width:560px){ h1{font-size:22px} .tblock{grid-template-columns:1fr}
+    .tb-r{text-align:left} }
+</style>
+
+<div class="wrap">
+
+  <p class="eyebrow">ECE 488 &middot; Drawing A9.1 &middot; Rev A</p>
+  <h1>250 MW AI Data Center Campus &mdash; Plot Plan</h1>
+  <p class="lede">The first physical layout this project has had. Every dimension is derived from
+  the frozen Track&nbsp;A load model, the A2 electrical architecture and sourced equipment
+  dimensions &mdash; the derivation is a model, not a drafting exercise, and it independently
+  reproduces A1.4's floor-area basis to <b>0.5&nbsp;%</b>.</p>
+
+  <!-- ============================ THE SHEET ============================ -->
+  <div class="sheet">
+  <figure>
+  <svg viewBox="0 0 760 790" role="img" xmlns="http://www.w3.org/2000/svg"
+       aria-label="To-scale plot plan of a 600 by 600 metre site. A NuScale VOYGR-4 reactor island sits at the centre of a 300 metre radius emergency planning zone circle that is tangent to all four site boundaries; the data centre's eight halls, dry-cooler field, battery yard, flywheel building, switchyard and admin building occupy the land outside the reactor's protected area.">
+    <defs>
+      <marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+        <path d="M0,0 L7,3 L0,6 z" fill="currentColor"/>
+      </marker>
+      <pattern id="hatch" width="7" height="7" patternTransform="rotate(45)"
+               patternUnits="userSpaceOnUse">
+        <line x1="0" y1="0" x2="0" y2="7" stroke="currentColor" stroke-width="1.1" opacity=".33"/>
+      </pattern>
+    </defs>
+
+    <!-- ---------- parcel : model x,y in metres mapped to 60 + m ---------- -->
+    <g transform="translate(60,60)">
+
+      <!-- site boundary -->
+      <rect x="0" y="0" width="600" height="600" fill="none"
+            stroke="currentColor" stroke-width="2.2" opacity=".85"/>
+      <text x="4" y="-8" font-family="Archivo Narrow, sans-serif" font-size="11"
+            font-weight="600" letter-spacing="1.6" fill="currentColor" opacity=".75">
+        SITE BOUNDARY &mdash; 600.0 m &times; 600.0 m &middot; 36.0 ha &middot; 89.0 acres</text>
+
+      <!-- EPZ circle -->
+      <circle cx="300" cy="300" r="300" fill="none" stroke="var(--relay)" stroke-width="2"
+              stroke-dasharray="11 7" opacity=".9"/>
+      <text x="300" y="20" text-anchor="middle" font-family="IBM Plex Mono, monospace"
+            font-size="9.5" font-weight="600" letter-spacing="1.1" fill="var(--relay)">
+        PLUME EXPOSURE EPZ &mdash; r = 300 m, TERMINATES AT THE SITE BOUNDARY</text>
+      <!-- EPZ radius dimension -->
+      <line x1="300" y1="300" x2="512.1" y2="512.1" stroke="var(--relay)" stroke-width="1"
+            stroke-dasharray="3 3" opacity=".7"/>
+      <circle cx="300" cy="300" r="2.5" fill="var(--relay)"/>
+      <text x="416" y="400" font-family="IBM Plex Mono, monospace" font-size="9.5"
+            font-weight="600" fill="var(--relay)">R 300.0</text>
+
+      <!-- ===== DATA HALL BLOCK : 4 x 2, plot 46.0 x 39.7, roads 8.0 ===== -->
+      <g color="var(--gpu)">
+        <rect x="58" y="53" width="224" height="103.4" fill="none"
+              stroke="currentColor" stroke-width="0.9" stroke-dasharray="4 3" opacity=".55"/>
+        <!-- halls: 4 columns x 2 rows -->
+        <!-- col x origins: 58+8=66, +54=120, 174, 228 ; row y: 53+8=61, 61+39.7+8=108.7 -->
+        <g>
+          <!-- row 1 -->
+          <g><rect x="66" y="66" width="46" height="27.7" fill="currentColor"
+                   fill-opacity="0.16" stroke="currentColor" stroke-width="1.2"/></g>
+          <g><rect x="120" y="66" width="46" height="27.7" fill="currentColor"
+                   fill-opacity="0.16" stroke="currentColor" stroke-width="1.2"/></g>
+          <g><rect x="174" y="66" width="46" height="27.7" fill="currentColor"
+                   fill-opacity="0.16" stroke="currentColor" stroke-width="1.2"/></g>
+          <g><rect x="228" y="66" width="46" height="27.7" fill="currentColor"
+                   fill-opacity="0.16" stroke="currentColor" stroke-width="1.2"/></g>
+          <!-- row 2 -->
+          <g><rect x="66" y="113.7" width="46" height="27.7" fill="currentColor"
+                   fill-opacity="0.16" stroke="currentColor" stroke-width="1.2"/></g>
+          <g><rect x="120" y="113.7" width="46" height="27.7" fill="currentColor"
+                   fill-opacity="0.16" stroke="currentColor" stroke-width="1.2"/></g>
+          <g><rect x="174" y="113.7" width="46" height="27.7" fill="currentColor"
+                   fill-opacity="0.16" stroke="currentColor" stroke-width="1.2"/></g>
+          <g><rect x="228" y="113.7" width="46" height="27.7" fill="currentColor"
+                   fill-opacity="0.16" stroke="currentColor" stroke-width="1.2"/></g>
+        </g>
+        <text x="58" y="47" font-family="Archivo Narrow, sans-serif" font-size="10.5"
+              font-weight="700" letter-spacing="1.2" fill="currentColor">
+          8 DATA HALLS &middot; 176 RACKS / 24.99 MW EACH</text>
+        <text x="58" y="168" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor" opacity=".8">block 224.0 &times; 103.4 m</text>
+      </g>
+
+      <!-- unit substation pads : 12 per hall, 6 per long face, 7.5 m pitch -->
+      <g color="var(--load)" fill="currentColor" fill-opacity=".85">
+        <!-- generated rows: for each hall, 6 pads above and 6 below -->
+        <!-- row 1 halls, pads above at y=60-3=..., drawn 3 m tall, 6 m long -->
+        <g id="pads">
+          <!-- hall col 1 row 1 -->
+          <rect x="66.5" y="61" width="6" height="3"/><rect x="74" y="61" width="6" height="3"/>
+          <rect x="81.5" y="61" width="6" height="3"/><rect x="89" y="61" width="6" height="3"/>
+          <rect x="96.5" y="61" width="6" height="3"/><rect x="104" y="61" width="6" height="3"/>
+          <rect x="66.5" y="95.7" width="6" height="3"/><rect x="74" y="95.7" width="6" height="3"/>
+          <rect x="81.5" y="95.7" width="6" height="3"/><rect x="89" y="95.7" width="6" height="3"/>
+          <rect x="96.5" y="95.7" width="6" height="3"/><rect x="104" y="95.7" width="6" height="3"/>
+          <!-- hall col 2 row 1 -->
+          <rect x="120.5" y="61" width="6" height="3"/><rect x="128" y="61" width="6" height="3"/>
+          <rect x="135.5" y="61" width="6" height="3"/><rect x="143" y="61" width="6" height="3"/>
+          <rect x="150.5" y="61" width="6" height="3"/><rect x="158" y="61" width="6" height="3"/>
+          <rect x="120.5" y="95.7" width="6" height="3"/><rect x="128" y="95.7" width="6" height="3"/>
+          <rect x="135.5" y="95.7" width="6" height="3"/><rect x="143" y="95.7" width="6" height="3"/>
+          <rect x="150.5" y="95.7" width="6" height="3"/><rect x="158" y="95.7" width="6" height="3"/>
+          <!-- hall col 3 row 1 -->
+          <rect x="174.5" y="61" width="6" height="3"/><rect x="182" y="61" width="6" height="3"/>
+          <rect x="189.5" y="61" width="6" height="3"/><rect x="197" y="61" width="6" height="3"/>
+          <rect x="204.5" y="61" width="6" height="3"/><rect x="212" y="61" width="6" height="3"/>
+          <rect x="174.5" y="95.7" width="6" height="3"/><rect x="182" y="95.7" width="6" height="3"/>
+          <rect x="189.5" y="95.7" width="6" height="3"/><rect x="197" y="95.7" width="6" height="3"/>
+          <rect x="204.5" y="95.7" width="6" height="3"/><rect x="212" y="95.7" width="6" height="3"/>
+          <!-- hall col 4 row 1 -->
+          <rect x="228.5" y="61" width="6" height="3"/><rect x="236" y="61" width="6" height="3"/>
+          <rect x="243.5" y="61" width="6" height="3"/><rect x="251" y="61" width="6" height="3"/>
+          <rect x="258.5" y="61" width="6" height="3"/><rect x="266" y="61" width="6" height="3"/>
+          <rect x="228.5" y="95.7" width="6" height="3"/><rect x="236" y="95.7" width="6" height="3"/>
+          <rect x="243.5" y="95.7" width="6" height="3"/><rect x="251" y="95.7" width="6" height="3"/>
+          <rect x="258.5" y="95.7" width="6" height="3"/><rect x="266" y="95.7" width="6" height="3"/>
+          <!-- row 2 halls -->
+          <rect x="66.5" y="108.7" width="6" height="3"/><rect x="74" y="108.7" width="6" height="3"/>
+          <rect x="81.5" y="108.7" width="6" height="3"/><rect x="89" y="108.7" width="6" height="3"/>
+          <rect x="96.5" y="108.7" width="6" height="3"/><rect x="104" y="108.7" width="6" height="3"/>
+          <rect x="66.5" y="143.4" width="6" height="3"/><rect x="74" y="143.4" width="6" height="3"/>
+          <rect x="81.5" y="143.4" width="6" height="3"/><rect x="89" y="143.4" width="6" height="3"/>
+          <rect x="96.5" y="143.4" width="6" height="3"/><rect x="104" y="143.4" width="6" height="3"/>
+          <rect x="120.5" y="108.7" width="6" height="3"/><rect x="128" y="108.7" width="6" height="3"/>
+          <rect x="135.5" y="108.7" width="6" height="3"/><rect x="143" y="108.7" width="6" height="3"/>
+          <rect x="150.5" y="108.7" width="6" height="3"/><rect x="158" y="108.7" width="6" height="3"/>
+          <rect x="120.5" y="143.4" width="6" height="3"/><rect x="128" y="143.4" width="6" height="3"/>
+          <rect x="135.5" y="143.4" width="6" height="3"/><rect x="143" y="143.4" width="6" height="3"/>
+          <rect x="150.5" y="143.4" width="6" height="3"/><rect x="158" y="143.4" width="6" height="3"/>
+          <rect x="174.5" y="108.7" width="6" height="3"/><rect x="182" y="108.7" width="6" height="3"/>
+          <rect x="189.5" y="108.7" width="6" height="3"/><rect x="197" y="108.7" width="6" height="3"/>
+          <rect x="204.5" y="108.7" width="6" height="3"/><rect x="212" y="108.7" width="6" height="3"/>
+          <rect x="174.5" y="143.4" width="6" height="3"/><rect x="182" y="143.4" width="6" height="3"/>
+          <rect x="189.5" y="143.4" width="6" height="3"/><rect x="197" y="143.4" width="6" height="3"/>
+          <rect x="204.5" y="143.4" width="6" height="3"/><rect x="212" y="143.4" width="6" height="3"/>
+          <rect x="228.5" y="108.7" width="6" height="3"/><rect x="236" y="108.7" width="6" height="3"/>
+          <rect x="243.5" y="108.7" width="6" height="3"/><rect x="251" y="108.7" width="6" height="3"/>
+          <rect x="258.5" y="108.7" width="6" height="3"/><rect x="266" y="108.7" width="6" height="3"/>
+          <rect x="228.5" y="143.4" width="6" height="3"/><rect x="236" y="143.4" width="6" height="3"/>
+          <rect x="243.5" y="143.4" width="6" height="3"/><rect x="251" y="143.4" width="6" height="3"/>
+          <rect x="258.5" y="143.4" width="6" height="3"/><rect x="266" y="143.4" width="6" height="3"/>
+        </g>
+        <text x="290" y="106" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor">96 &times; 3000 kVA</text>
+        <text x="290" y="116" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor">outdoor pads</text>
+      </g>
+
+      <!-- ===== DRY-COOLER FIELD : 200.0 x 65.8, 156 units in 10 rows ===== -->
+      <g color="var(--acc)">
+        <rect x="40" y="196" width="200" height="65.8" fill="currentColor"
+              fill-opacity="0.11" stroke="currentColor" stroke-width="1.2"/>
+        <g stroke="currentColor" stroke-width="0.85" opacity=".75">
+          <line x1="40" y1="202.6" x2="240" y2="202.6"/><line x1="40" y1="209.2" x2="240" y2="209.2"/>
+          <line x1="40" y1="215.8" x2="240" y2="215.8"/><line x1="40" y1="222.4" x2="240" y2="222.4"/>
+          <line x1="40" y1="229" x2="240" y2="229"/><line x1="40" y1="235.6" x2="240" y2="235.6"/>
+          <line x1="40" y1="242.2" x2="240" y2="242.2"/><line x1="40" y1="248.8" x2="240" y2="248.8"/>
+          <line x1="40" y1="255.4" x2="240" y2="255.4"/>
+        </g>
+        <text x="40" y="189" font-family="Archivo Narrow, sans-serif" font-size="10.5"
+              font-weight="700" letter-spacing="1.2" fill="currentColor">
+          ADIABATIC DRY-COOLER FIELD</text>
+        <text x="40" y="272" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor" opacity=".8">200.0 &times; 65.8 m &middot; 156 units, 10 rows of 16 &middot; 232.9 MWt</text>
+      </g>
+      <!-- CDU gallery to field run -->
+      <g color="var(--acc)">
+        <line x1="228" y1="156.4" x2="228" y2="196" stroke="currentColor" stroke-width="1.1"
+              marker-end="url(#ar)" opacity=".85"/>
+        <text x="233" y="180" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor">39.6 m to CDU gallery</text>
+      </g>
+
+      <!-- ===== BESS YARD : 94.0 x 74.4, 156 Megapack 2 XL ===== -->
+      <g color="var(--bess)">
+        <rect x="40" y="300" width="94" height="74.4" fill="currentColor"
+              fill-opacity="0.11" stroke="currentColor" stroke-width="1.2"/>
+        <g stroke="currentColor" stroke-width="0.8" opacity=".7">
+          <line x1="40" y1="304.65" x2="134" y2="304.65"/><line x1="40" y1="309.3" x2="134" y2="309.3"/>
+          <line x1="40" y1="313.95" x2="134" y2="313.95"/><line x1="40" y1="318.6" x2="134" y2="318.6"/>
+          <line x1="40" y1="323.25" x2="134" y2="323.25"/><line x1="40" y1="327.9" x2="134" y2="327.9"/>
+          <line x1="40" y1="332.55" x2="134" y2="332.55"/><line x1="40" y1="337.2" x2="134" y2="337.2"/>
+          <line x1="40" y1="341.85" x2="134" y2="341.85"/><line x1="40" y1="346.5" x2="134" y2="346.5"/>
+          <line x1="40" y1="351.15" x2="134" y2="351.15"/><line x1="40" y1="355.8" x2="134" y2="355.8"/>
+          <line x1="40" y1="360.45" x2="134" y2="360.45"/><line x1="40" y1="365.1" x2="134" y2="365.1"/>
+          <line x1="40" y1="369.75" x2="134" y2="369.75"/>
+        </g>
+        <text x="40" y="294" font-family="Archivo Narrow, sans-serif" font-size="10.5"
+              font-weight="700" letter-spacing="1.2" fill="currentColor">
+          GRID-FORMING BESS &middot; 300 MW / 601 MWh</text>
+        <text x="40" y="385" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor" opacity=".8">94.0 &times; 74.4 m &middot; 156 Megapack 2 XL</text>
+        <!-- flywheel -->
+        <rect x="150" y="300" width="30" height="20" fill="currentColor"
+              fill-opacity="0.16" stroke="currentColor" stroke-width="1.2"/>
+        <text x="150" y="332" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor">FLYWHEEL</text>
+        <text x="150" y="342" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor">42.5 MW</text>
+      </g>
+
+      <!-- ===== SMR PROTECTED AREA + ISLAND ===== -->
+      <g color="var(--smr)">
+        <rect x="270" y="225" width="175" height="145" fill="none" stroke="currentColor"
+              stroke-width="1.6" stroke-dasharray="6 4"/>
+        <text x="270" y="219" font-family="Archivo Narrow, sans-serif" font-size="10.5"
+              font-weight="700" letter-spacing="1.2" fill="currentColor">
+          PROTECTED AREA &mdash; VOYGR-4</text>
+        <!-- reactor building -->
+        <rect x="282" y="240" width="60" height="40" fill="currentColor"
+              fill-opacity="0.16" stroke="currentColor" stroke-width="1.4"/>
+        <text x="286" y="254" font-family="IBM Plex Mono, monospace" font-size="7.5"
+              fill="currentColor" font-weight="600">REACTOR BLDG</text>
+        <text x="286" y="263" font-family="IBM Plex Mono, monospace" font-size="7"
+              fill="currentColor" opacity=".85">4 bays, 6.1 m</text>
+        <text x="286" y="271" font-family="IBM Plex Mono, monospace" font-size="7"
+              fill="currentColor" opacity=".85">pool 16.2 m</text>
+        <text x="286" y="279" font-family="IBM Plex Mono, monospace" font-size="7"
+              fill="currentColor" opacity=".85">4 x 77 MWe</text>
+        <!-- turbine building -->
+        <rect x="348" y="240" width="80" height="40" fill="currentColor"
+              fill-opacity="0.09" stroke="currentColor" stroke-width="1.4"/>
+        <text x="352" y="256" font-family="IBM Plex Mono, monospace" font-size="7.5"
+              fill="currentColor" font-weight="600">TURBINE HALL</text>
+        <text x="352" y="265" font-family="IBM Plex Mono, monospace" font-size="7"
+              fill="currentColor" opacity=".85">4 x skid TG</text>
+        <!-- circ water / cooling tower -->
+        <rect x="282" y="295" width="100" height="60" fill="url(#hatch)"
+              stroke="currentColor" stroke-width="1.4"/>
+        <text x="286" y="312" font-family="IBM Plex Mono, monospace" font-size="8"
+              fill="currentColor" font-weight="600">CIRC WATER &mdash; 692 MWt</text>
+        <text x="286" y="322" font-family="IBM Plex Mono, monospace" font-size="7.5"
+              fill="currentColor" opacity=".9">2.97&times; the data centre</text>
+        <text x="286" y="331" font-family="IBM Plex Mono, monospace" font-size="7.5"
+              fill="currentColor" opacity=".9">MDCT + basin, 100 &times; 60</text>
+      </g>
+
+      <!-- ===== SWITCHYARD ===== -->
+      <g color="var(--tes)">
+        <rect x="470" y="240" width="120" height="90" fill="currentColor"
+              fill-opacity="0.10" stroke="currentColor" stroke-width="1.3"/>
+        <text x="470" y="234" font-family="Archivo Narrow, sans-serif" font-size="10.5"
+              font-weight="700" letter-spacing="1.2" fill="currentColor">SWITCHYARD</text>
+        <text x="476" y="258" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor" font-weight="600">138 kV collector</text>
+        <text x="476" y="270" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor">34.5 kV campus MV</text>
+        <text x="476" y="282" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor">bus 4 &mdash; 5 feeders</text>
+        <text x="476" y="294" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor" opacity=".8">120.0 &times; 90.0 m</text>
+      </g>
+
+      <!-- ===== ADMIN / NOC / GATE ===== -->
+      <g color="var(--grid)">
+        <rect x="470" y="450" width="50" height="40" fill="currentColor"
+              fill-opacity="0.16" stroke="currentColor" stroke-width="1.2"/>
+        <text x="470" y="444" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor" font-weight="600">ADMIN / NOC &mdash; 2,000 m&sup2;</text>
+        <line x1="495" y1="490" x2="495" y2="600" stroke="currentColor" stroke-width="1.4"
+              opacity=".7"/>
+        <text x="500" y="560" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor" opacity=".8">GATE</text>
+      </g>
+
+      <!-- ===== ELECTRICAL ROUTES ===== -->
+      <g color="var(--tes)" opacity=".95">
+        <!-- 138 kV : turbine hall -> switchyard -->
+        <line x1="428" y1="258" x2="470" y2="268" stroke="currentColor" stroke-width="2"
+              marker-end="url(#ar)"/>
+        <text x="434" y="250" font-family="IBM Plex Mono, monospace" font-size="8"
+              font-weight="600" fill="currentColor">138 kV</text>
+      </g>
+      <g color="var(--load)" opacity=".9">
+        <!-- 34.5 kV : switchyard -> hall block -->
+        <polyline points="480,240 480,180 300,180 300,156.4" fill="none" stroke="currentColor"
+                  stroke-width="1.8" marker-end="url(#ar)"/>
+        <text x="330" y="176" font-family="IBM Plex Mono, monospace" font-size="8"
+              font-weight="600" fill="currentColor">34.5 kV to 96 unit substations</text>
+        <!-- 34.5 kV : switchyard -> BESS -->
+        <polyline points="480,330 480,388 160,388 160,362 134,362" fill="none"
+                  stroke="currentColor" stroke-width="1.5" stroke-dasharray="7 4"
+                  marker-end="url(#ar)" opacity=".8"/>
+        <text x="272" y="384" font-family="IBM Plex Mono, monospace" font-size="8"
+              fill="currentColor">34.5 kV to ESS bus</text>
+      </g>
+
+      <!-- ===== NORTH ARROW ===== -->
+      <g transform="translate(556,486)" color="currentColor">
+        <circle cx="0" cy="0" r="26" fill="none" stroke="currentColor" stroke-width="1"
+                opacity=".45"/>
+        <polygon points="0,-22 7,6 0,0 -7,6" fill="currentColor"/>
+        <text x="0" y="-27" text-anchor="middle" font-family="Archivo Narrow, sans-serif"
+              font-size="13" font-weight="700" fill="currentColor">N</text>
+      </g>
+
+      <!-- ===== GRAPHIC SCALE BAR ===== -->
+      <g transform="translate(40,560)" color="currentColor">
+        <rect x="0" y="0" width="50" height="7" fill="currentColor"/>
+        <rect x="50" y="0" width="50" height="7" fill="none" stroke="currentColor"
+              stroke-width="1"/>
+        <rect x="100" y="0" width="100" height="7" fill="currentColor"/>
+        <rect x="200" y="0" width="100" height="7" fill="none" stroke="currentColor"
+              stroke-width="1"/>
+        <g font-family="IBM Plex Mono, monospace" font-size="9" fill="currentColor">
+          <text x="0" y="-5" text-anchor="middle">0</text>
+          <text x="100" y="-5" text-anchor="middle">100</text>
+          <text x="200" y="-5" text-anchor="middle">200</text>
+          <text x="300" y="-5" text-anchor="middle">300 m</text>
+        </g>
+        <text x="0" y="22" font-family="IBM Plex Mono, monospace" font-size="8.5"
+              fill="currentColor" opacity=".75">GRAPHIC SCALE &mdash; metres</text>
+      </g>
+
+      <!-- overall dimension, south edge -->
+      <g color="currentColor" opacity=".7">
+        <line x1="0" y1="618" x2="600" y2="618" stroke="currentColor" stroke-width="0.9"/>
+        <line x1="0" y1="612" x2="0" y2="624" stroke="currentColor" stroke-width="0.9"/>
+        <line x1="600" y1="612" x2="600" y2="624" stroke="currentColor" stroke-width="0.9"/>
+        <text x="300" y="634" text-anchor="middle" font-family="IBM Plex Mono, monospace"
+              font-size="9.5" font-weight="600" fill="currentColor">600.0 m</text>
+      </g>
+    </g>
+  </svg>
+
+  <div class="tblock">
+    <div class="tb-l">
+      <div class="tb-i"><span>Scale</span><b>graphic</b></div>
+      <div class="tb-i"><span>Site</span><b>89.0 acres</b></div>
+      <div class="tb-i"><span>IT load</span><b>199.9 MW</b></div>
+      <div class="tb-i"><span>Racks</span><b>1,408</b></div>
+      <div class="tb-i"><span>Generation</span><b>4 &times; 77 MWe</b></div>
+      <div class="tb-i"><span>Date</span><b>2026-09-28</b></div>
+    </div>
+    <div class="tb-r">A9.1 &mdash; PLOT PLAN<em>ECE 488 &middot; Team 22 &middot; Rev A</em></div>
+  </div>
+
+  <div class="legend">
+    <div class="lg"><i style="background:var(--gpu)"></i><span><b>Data hall</b> &mdash; 176 racks</span></div>
+    <div class="lg"><i style="background:var(--load)"></i><span><b>Unit substation pad</b> &mdash; 3000 kVA</span></div>
+    <div class="lg"><i style="background:var(--acc)"></i><span><b>Dry cooler</b> &mdash; 1.5 MW derated</span></div>
+    <div class="lg"><i style="background:var(--bess)"></i><span><b>BESS / flywheel</b></span></div>
+    <div class="lg"><i style="background:var(--smr)"></i><span><b>SMR island</b></span></div>
+    <div class="lg"><i style="background:var(--tes)"></i><span><b>Switchyard &amp; 138 kV</b></span></div>
+    <div class="lg"><i style="border:2px dashed var(--relay);height:7px"></i><span><b>EPZ</b> &mdash; r 300 m</span></div>
+    <div class="lg"><i style="background:var(--grid)"></i><span><b>Admin / gate</b></span></div>
+  </div>
+  <figcaption>Plan view, north up. The reactor sits at the centre of the parcel because the
+  plume-exposure EPZ must fall inside the site boundary &mdash; that single constraint, not any
+  piece of equipment, fixes the land area. Built footprint occupies 22.8&nbsp;% of the parcel.</figcaption>
+  </figure>
+  </div>
+
+  <!-- ============================ FINDINGS ============================ -->
+  <h2>What the layout turned up</h2>
+  <div class="finds">
+    <div class="find key">
+      <span class="cap">Finding 1 &middot; land</span>
+      <span class="big">89.0 vs 27.4</span>
+      <h3>The EPZ sets the land, not the equipment</h3>
+      <p>Every building, yard and field on this campus fits in <b>27.4 acres</b> including
+      circulation. The parcel is <b>89.0 acres</b>, because NuScale's plume-exposure EPZ
+      terminates at the site boundary, so the boundary has to stand off <b>300 m</b> from the
+      reactor in every direction. The minimum rectangle enclosing that circle is 600 &times; 600 m.
+      <b>Land is a nuclear licensing output here, not a data-centre sizing output.</b></p>
+    </div>
+    <div class="find two">
+      <span class="cap">Finding 2 &middot; heat</span>
+      <span class="big">2.97&times;</span>
+      <h3>The reactor is the site's cooling problem</h3>
+      <p>The data centre rejects <b>232.9 MWt</b>. The VOYGR-4 condenser rejects
+      <b>692 MWt</b> &mdash; 1,000 MWt thermal less 308 MWe out. Dry-cooled on the same
+      1.5 MW units the campus uses, that is <b>462 units against the data centre's 156</b>.
+      This is where <b>FAIL 2</b> (313 acre-ft/yr of water) actually comes from, and it is
+      why a hot-dry site is a reactor decision before it is a PUE decision.</p>
+    </div>
+    <div class="find three">
+      <span class="cap">Finding 3 &middot; validation</span>
+      <span class="big">4.02 / 4.00</span>
+      <h3>The geometry reproduces A1.4</h3>
+      <p>Rack pitch, 1.2 m service aisles, a 2.4 m cross aisle and 11 rows of two pods give
+      <b>4.02 m&sup2;/rack</b> of white space. A1.4 assumed <b>4.00</b> for the BOP tier, from a
+      different direction entirely. Campus conditioned area lands at <b>12,201 m&sup2;</b>
+      against A1.4's <b>12,138</b> &mdash; <b>0.52 %</b>. Two independent routes to the same
+      building.</p>
+    </div>
+  </div>
+
+  <!-- ============================ SCHEDULE ============================ -->
+  <h2>Dimension schedule</h2>
+  <p class="note">Derived by <code>site_layout_model.py</code>, which is parameterised &mdash;
+  change rack pitch or the aisle width and every figure below moves with it. Provenance is on
+  every input: <span class="tag t-src">sourced</span> from a manufacturer or a standard,
+  <span class="tag t-prj">project</span> from the frozen record,
+  <span class="tag t-der">derived</span> here, <span class="tag t-asm">assumed</span> here
+  and open to attack.</p>
+  <div class="scroll">
+  <table>
+    <tr><th>Element</th><th>Dimension</th><th>Basis</th><th>Class</th></tr>
+    <tr><td>Rack envelope</td><td class="n">0.60 &times; 1.20 m</td>
+      <td>600 mm cabinet; the published 438 &times; 766 mm compute tray fits inside it</td>
+      <td><span class="tag t-asm">assumed</span></td></tr>
+    <tr><td>Pod row length</td><td class="n">5.70 m</td>
+      <td>8 racks at 0.60 m + one 0.90 m in-row 1.3 MW CDU</td>
+      <td><span class="tag t-der">derived</span></td></tr>
+    <tr><td>Row pitch</td><td class="n">3.60 m</td>
+      <td>1.20 m rack depth + 1.20 m service access each side; no hot-aisle containment needed
+      on direct-to-chip liquid</td><td><span class="tag t-asm">assumed</span></td></tr>
+    <tr><td>Hall white space</td><td class="n">15.4 &times; 46.0 m = 708 m&sup2;</td>
+      <td>11 rows of 2 pods, 2.4 m cross aisle, 2.0 m perimeter &rarr; <b>4.02 m&sup2;/rack</b></td>
+      <td><span class="tag t-der">derived</span></td></tr>
+    <tr><td>Hall envelope</td><td class="n">27.7 &times; 46.0 m</td>
+      <td>White space plus A1.4's 80 % support allowance as a spine along one face</td>
+      <td><span class="tag t-der">derived</span></td></tr>
+    <tr><td>Substation pad</td><td class="n">6.0 &times; 3.0 m</td>
+      <td>3000 kVA pad-mount unit substation with LV section, IEEE C57.12.26 class</td>
+      <td><span class="tag t-asm">assumed</span></td></tr>
+    <tr><td>Pad working clearance</td><td class="n">3.0 m</td>
+      <td>NEC Table 110.34(A), 25.1&ndash;75 kV, Condition 3 &mdash; the 34.5 kV primary governs,
+      not the 480 V secondary</td><td><span class="tag t-src">sourced</span></td></tr>
+    <tr><td>Pads per hall</td><td class="n">12 &mdash; 6 per long face</td>
+      <td>A2.2: 11 working + 1 standby, one per two pods; 7.5 m pitch fills the 46 m face</td>
+      <td><span class="tag t-prj">project</span></td></tr>
+    <tr><td>Hall plot</td><td class="n">46.0 &times; 39.7 m</td>
+      <td>Hall envelope plus a 6.0 m pad strip on each long face</td>
+      <td><span class="tag t-der">derived</span></td></tr>
+    <tr><td>Hall block</td><td class="n">224.0 &times; 103.4 m</td>
+      <td>4 &times; 2 plots on 8.0 m fire-apparatus roads</td>
+      <td><span class="tag t-der">derived</span></td></tr>
+    <tr><td>Dry cooler</td><td class="n">12.50 &times; 2.58 m</td>
+      <td>DCX 2 MW optimised dry cooler, 24 &times; 800 mm fans, fluid 60/40 &deg;C, 2,000 kW at
+      35 &deg;C ambient</td><td><span class="tag t-src">sourced</span></td></tr>
+    <tr><td>Dry cooler at site conditions</td><td class="n">1.50 MW</td>
+      <td>25 % derate for W45 supply against a hot-dry design ambient (A1.3 assumption A12)</td>
+      <td><span class="tag t-asm">assumed</span></td></tr>
+    <tr><td>Dry-cooler field</td><td class="n">200.0 &times; 65.8 m</td>
+      <td>156 units, 10 rows of 16, 4.0 m air path and service aisle between rows</td>
+      <td><span class="tag t-der">derived</span></td></tr>
+    <tr><td>Megapack 2 XL</td><td class="n">8.80 &times; 1.65 m</td>
+      <td>Tesla datasheet: 3,854 kWh / 1,927 kW in the 2-hour configuration, 38,100 kg</td>
+      <td><span class="tag t-src">sourced</span></td></tr>
+    <tr><td>BESS yard</td><td class="n">94.0 &times; 74.4 m</td>
+      <td>156 units for Track C's 300 MW grid-forming inverter &rarr; 601 MWh comes with it;
+      16 rows on 3.0 m separation</td><td><span class="tag t-der">derived</span></td></tr>
+    <tr><td>Reactor module bay</td><td class="n">6.1 m sq &times; 16.2 m deep</td>
+      <td>Published NuScale bay geometry (20 ft square &times; 53 ft deep); containment 23.2 m
+      tall &times; 5.8 m diameter</td><td><span class="tag t-src">sourced</span></td></tr>
+    <tr><td>SMR island</td><td class="n">175 &times; 145 m protected area</td>
+      <td>Reactor building 60 &times; 40, turbine hall 80 &times; 40, circ-water 100 &times; 60,
+      grossed up 2.2&times;. <b>Plant site area is not published; this envelope is an
+      assumption.</b></td><td><span class="tag t-asm">assumed</span></td></tr>
+    <tr><td>EPZ radius</td><td class="n">300 m</td>
+      <td>NuScale's site-boundary EPZ; the ~1,000 ft / 300 m reference point in the published
+      methodology. <b>A real project confirms this by dose analysis.</b></td>
+      <td><span class="tag t-src">sourced</span></td></tr>
+    <tr><td>Site parcel</td><td class="n">600.0 &times; 600.0 m</td>
+      <td>Minimum rectangle enclosing the EPZ circle &mdash; 36.0 ha, 89.0 acres,
+      2.25 MW&nbsp;IT/acre</td><td><span class="tag t-der">derived</span></td></tr>
+  </table>
+  </div>
+
+  <!-- ============================ CARRIED ============================ -->
+  <h2>Three things this raises</h2>
+  <div class="scroll">
+  <table>
+    <tr><th style="width:150px">Item</th><th>What it says</th></tr>
+    <tr><td><b>A1.3's 200 m run<br>is conservative</b></td>
+      <td>A1.3 assumption <b>A13</b> put the dry-cooler field <b>~200 m</b> from each CDU
+      gallery and sized the facility-water pumps on it. This layout puts the field
+      <b>39.6 m</b> from the nearest hall face and roughly <b>60&ndash;180 m</b> from the
+      farthest CDU gallery. FWS pump head is therefore <b>overstated, not understated</b> &mdash;
+      a small favourable error in PUE, and worth stating rather than quietly banking.</td></tr>
+    <tr><td><b>A1.3 assumed<br>35 MW blocks</b></td>
+      <td>The same assumption A13 zones the campus in <b>~35 MW blocks</b>. A1.2 and A2.2 then
+      settled on the <b>24.99 MW hall</b> as the electrical block. The thermal and electrical
+      layers were zoned on different block sizes, and nothing has reconciled them. It does not
+      move a load constant; it does move where pipe runs and CDU galleries go.</td></tr>
+    <tr><td><b>ESS catalogue<br>per-unit figures</b></td>
+      <td>Found while sizing the yard. <code>smr_bess_sim_v13.py</code> carries Tesla Megapack
+      2XL at <b>3.9 MW / 15.6 MWh per unit</b>. The Tesla datasheet is <b>1.927 MW /
+      3.854 MWh</b> &mdash; <b>2.0&times; on power and 4.0&times; on energy</b>. C3's own C-rate
+      finding cited the datasheet figures correctly, so the two layers disagree with each other.
+      Every fleet MW and MWh in the sweep catalogue rests on the per-unit value.
+      <b>Worth checking before the next sweep.</b></td></tr>
+  </table>
+  </div>
+
+  <h2>Scope</h2>
+  <p class="note">This is a <b>plot plan</b>, not a civil or architectural design. It carries no
+  grading, no stormwater, no foundations, no fire-water loop, no structural or geotechnical work,
+  and no reactor siting analysis beyond the EPZ standoff. Building shapes are envelopes sized by
+  area, not by architecture. The value is that every number on it is traceable and every
+  assumption is named, so a reviewer can attack the assumptions rather than guess at them.</p>
+
+</div>

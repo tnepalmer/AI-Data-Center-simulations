@@ -1,0 +1,2847 @@
+{
+ "none": {
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.3,
+   "ad_import": 0.0,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.5,
+   "ad_import": 0.0,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.8,
+   "ad_import": 0.0,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.2,
+   "ad_import": 0.0,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.1,
+   "ad_import": 0.0,
+   "ad_endurance": 3.0
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.3,
+   "ad_import": 0.0,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.5,
+   "ad_import": 0.0,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.8,
+   "ad_import": 0.0,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.2,
+   "ad_import": 0.0,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.1,
+   "ad_import": 0.0,
+   "ad_endurance": 3.0
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.3,
+   "ad_import": 0.0,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.5,
+   "ad_import": 0.0,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.8,
+   "ad_import": 0.0,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.2,
+   "ad_import": 0.0,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.0,
+   "ad_import": 0.0,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 0.1,
+   "ad_import": 0.0,
+   "ad_endurance": 3.0
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 30.8,
+   "verdict": "FAIL",
+   "ad_unserved": 5.8,
+   "ad_import": 0.0,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 32.6,
+   "verdict": "FAIL",
+   "ad_unserved": 6.2,
+   "ad_import": 0.0,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 34.9,
+   "verdict": "FAIL",
+   "ad_unserved": 6.6,
+   "ad_import": 0.0,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 27.2,
+   "verdict": "FAIL",
+   "ad_unserved": 5.2,
+   "ad_import": 0.0,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 28.3,
+   "verdict": "FAIL",
+   "ad_unserved": 5.4,
+   "ad_import": 0.0,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 29.8,
+   "verdict": "FAIL",
+   "ad_unserved": 5.6,
+   "ad_import": 0.0,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 26.7,
+   "verdict": "FAIL",
+   "ad_unserved": 5.1,
+   "ad_import": 0.0,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 27.7,
+   "verdict": "FAIL",
+   "ad_unserved": 5.2,
+   "ad_import": 0.0,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 29.0,
+   "verdict": "FAIL",
+   "ad_unserved": 5.5,
+   "ad_import": 0.0,
+   "ad_endurance": 23.5
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 30.8,
+   "verdict": "FAIL",
+   "ad_unserved": 5.8,
+   "ad_import": 0.0,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 32.6,
+   "verdict": "FAIL",
+   "ad_unserved": 6.2,
+   "ad_import": 0.0,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 34.9,
+   "verdict": "FAIL",
+   "ad_unserved": 6.6,
+   "ad_import": 0.0,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 27.2,
+   "verdict": "FAIL",
+   "ad_unserved": 5.2,
+   "ad_import": 0.0,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 28.3,
+   "verdict": "FAIL",
+   "ad_unserved": 5.4,
+   "ad_import": 0.0,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 29.8,
+   "verdict": "FAIL",
+   "ad_unserved": 5.6,
+   "ad_import": 0.0,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 26.7,
+   "verdict": "FAIL",
+   "ad_unserved": 5.1,
+   "ad_import": 0.0,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 27.7,
+   "verdict": "FAIL",
+   "ad_unserved": 5.2,
+   "ad_import": 0.0,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 29.0,
+   "verdict": "FAIL",
+   "ad_unserved": 5.5,
+   "ad_import": 0.0,
+   "ad_endurance": 23.5
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 30.8,
+   "verdict": "FAIL",
+   "ad_unserved": 5.8,
+   "ad_import": 0.0,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 32.6,
+   "verdict": "FAIL",
+   "ad_unserved": 6.2,
+   "ad_import": 0.0,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 34.9,
+   "verdict": "FAIL",
+   "ad_unserved": 6.6,
+   "ad_import": 0.0,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 27.2,
+   "verdict": "FAIL",
+   "ad_unserved": 5.2,
+   "ad_import": 0.0,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 28.3,
+   "verdict": "FAIL",
+   "ad_unserved": 5.4,
+   "ad_import": 0.0,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 29.8,
+   "verdict": "FAIL",
+   "ad_unserved": 5.6,
+   "ad_import": 0.0,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 26.7,
+   "verdict": "FAIL",
+   "ad_unserved": 5.1,
+   "ad_import": 0.0,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 27.7,
+   "verdict": "FAIL",
+   "ad_unserved": 5.2,
+   "ad_import": 0.0,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 29.0,
+   "verdict": "FAIL",
+   "ad_unserved": 5.5,
+   "ad_import": 0.0,
+   "ad_endurance": 23.5
+  }
+ },
+ "ERCOT": {
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 3.0
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 3.0
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 3.0
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 94.7,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 96.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 98.0,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 91.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 92.7,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 93.9,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 91.4,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 92.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 93.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 23.5
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 94.7,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 96.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 98.0,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 91.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 92.7,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 93.9,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 91.4,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 92.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 93.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 23.5
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 94.7,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 96.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 98.0,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 91.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 92.7,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 93.9,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 91.4,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 92.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 93.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.8,
+   "ad_import": 29.9,
+   "ad_endurance": 23.5
+  }
+ },
+ "PJM_interim": {
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.4,
+   "ad_import": 27.1,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 3.0
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.4,
+   "ad_import": 27.1,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 3.0
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.4,
+   "ad_import": 27.1,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.2,
+   "ad_import": 27.1,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 36.3,
+   "ad_import": 27.1,
+   "ad_endurance": 3.0
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 89.0,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 90.6,
+   "verdict": "PASS",
+   "ad_unserved": 36.9,
+   "ad_import": 27.2,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 92.5,
+   "verdict": "PASS",
+   "ad_unserved": 36.9,
+   "ad_import": 27.2,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 86.1,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 87.0,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 88.2,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 85.7,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 86.5,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 87.5,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 23.5
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 89.0,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 90.6,
+   "verdict": "PASS",
+   "ad_unserved": 36.9,
+   "ad_import": 27.2,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 92.5,
+   "verdict": "PASS",
+   "ad_unserved": 36.9,
+   "ad_import": 27.2,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 86.1,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 87.0,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 88.2,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 85.7,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 86.5,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 87.5,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 23.5
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 89.0,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 90.6,
+   "verdict": "PASS",
+   "ad_unserved": 36.9,
+   "ad_import": 27.2,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 92.5,
+   "verdict": "PASS",
+   "ad_unserved": 36.9,
+   "ad_import": 27.2,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 86.1,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 87.0,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 88.2,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 85.7,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 86.5,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 87.5,
+   "verdict": "PASS",
+   "ad_unserved": 36.8,
+   "ad_import": 27.2,
+   "ad_endurance": 23.5
+  }
+ },
+ "PJM_firm": {
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.0
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.0
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.0
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 94.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 96.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 98.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 91.9,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 92.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 94.1,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 91.5,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 92.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 93.4,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 23.5
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 94.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 96.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 98.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 91.9,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 92.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 94.1,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 91.5,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 92.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 93.4,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 23.5
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 94.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 96.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 98.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 91.9,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 92.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 94.1,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 91.5,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 92.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 93.4,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 30.0,
+   "ad_endurance": 23.5
+  }
+ },
+ "Other_ISO": {
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "NuScale 4x77 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 100.0,
+   "verdict": "PASS",
+   "ad_unserved": 40.0,
+   "ad_import": 30.0,
+   "ad_endurance": 30.0
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.0
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.0
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 4.1
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 5.2
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 6.5
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.0
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.6
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.5
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 1.7
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 2.3
+  },
+  "BWRX-300 300 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 0.0,
+   "verdict": "FAIL",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 3.0
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 94.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 96.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 98.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 36u   113MW/225MWh": {
+   "ws": 91.9,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 48u   150MW/300MWh": {
+   "ws": 92.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | TENER 64u   200MW/400MWh": {
+   "ws": 94.0,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 91.5,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 92.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 93.4,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 23.5
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 94.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 96.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 98.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 91.9,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 92.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 94.0,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 91.5,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 92.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 93.4,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 23.5
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 30u 117MW/468MWh": {
+   "ws": 94.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 24.9
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 38u 148MW/593MWh": {
+   "ws": 96.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 26.4
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh": {
+   "ws": 98.2,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 28.3
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 36u   113MW/225MWh": {
+   "ws": 91.9,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 22.0
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 48u   150MW/300MWh": {
+   "ws": 92.8,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 22.9
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | TENER 64u   200MW/400MWh": {
+   "ws": 94.0,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 24.2
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 56u  112MW/196MWh": {
+   "ws": 91.5,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 21.6
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 75u  150MW/263MWh": {
+   "ws": 92.3,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 22.4
+  },
+  "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Na-ion 100u 200MW/350MWh": {
+   "ws": 93.4,
+   "verdict": "PASS",
+   "ad_unserved": 39.9,
+   "ad_import": 29.9,
+   "ad_endurance": 23.5
+  }
+ }
+}

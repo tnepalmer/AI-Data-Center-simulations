@@ -1,0 +1,193 @@
+============================================================================================
+A2.6  PROTECTION SETTINGS RE-CHECK AND DISPATCH-LAYER NETWORK AUDIT
+============================================================================================
+  Load point: GPU 199.9 + network 16.5 + cooling 21.64 + BOP 0.30 = 238.34 MW
+  Cooling from COOLING_RATIO_BASE = 0.1 x (GPU + network), per A1.5.
+
+============================================================================================
+  1 - AUDIT: the dispatch layer is not the network Phase 2 decided on
+============================================================================================
+  Buses as built in the 60 s dispatch layer:
+    b1    13.800 kV   SMR Gen Bus
+    b2   138.000 kV   Main Substation
+    b3   138.000 kV   Grid Tie
+    b4    13.800 kV   Data Centre MV Bus
+    b5    13.800 kV   ESS Bus
+    b6     4.160 kV   Cooling Plant Bus
+    b7     0.480 kV   IT Network Bus
+    b8     0.800 kV   GPU DC Bus
+    b9     0.480 kV   Facility BOP Bus
+
+  Lines in the dispatch layer: 1
+    Grid Tie Line: bus 1 -> 2
+
+  ** FINDING A2.6-1 — the two layers model DIFFERENT NETWORKS. **
+  ANDES has four MV feeders (L_Cool, L_Net, L_GPU, L_BOP) from the
+  MV hub to each load bus.  The dispatch layer has NONE: T4..T7 hang
+  directly off b4.  So A2.3's impedance work had nowhere to land here,
+  and every dispatch-layer voltage on record was computed with ZERO
+  distribution impedance between the hub and the load.  All the drop
+  is transformer drop.  That is why the numbers looked comfortable.
+
+  ** FINDING A2.6-2 — the MV level contradicts decision A2.1. **
+  Dispatch layer MV = 13.8 kV.  A2.1 REJECTED 13.8 kV on
+  fault duty (86 kA against a 63 kA ceiling) and selected 34.5 kV.
+
+  ** FINDING A2.6-3 — T6 re-introduces the RECTIFIER_EFF double count. **
+  T6 is built at vn_lv = 0.80 kV with vkr_percent = 3.0 %,
+  and the source comment says the copper term was INFLATED 'to
+  represent rectifier efficiency'.  A1.1 then set RECTIFIER_EFF = 1.0
+  precisely because the in-rack chain is already inside the IT figure.
+  The correction was made in one place and not the other.
+     modelled load loss  : 3.0 % x 250 MVA x (199.9/250)^2 = 4.80 MW
+     physical for this class (~0.7 %): 1.12 MW
+     ** phantom loss carried by every dispatch run: 3.68 MW (1.54 % of facility load) **
+
+  ** FINDING A2.6-4 — T6's LV is 800 V, i.e. the 800 VDC plane
+  A2.4-a REJECTED yesterday.  The dispatch layer still encodes it. **
+
+============================================================================================
+  2 - REPRODUCE: the standing 'nothing faults' conclusion, as built
+============================================================================================
+  grid-parallel  (converged=True, mode=ac, v_min=0.9666)
+    CB          bus     V pu   v_trip   margin  trafo %   therm   verdict
+    CB_GRID      b3   1.0000     0.90  +0.1000      0.0      --   ok
+    CB_T1        b1   1.0000     0.90  +0.1000     59.4   110.0   ok
+    CB_T2        b4   0.9924     0.90  +0.0924     61.7   110.0   ok
+    CB_T3        b5   0.9924     0.88  +0.1124      0.1   115.0   ok
+    CB_T4        b6   0.9836     0.90  +0.0836     24.5   110.0   ok
+    CB_T5        b7   0.9865     0.88  +0.1065     42.1   115.0   ok
+    CB_T6        b8   0.9666     0.90  +0.0666     82.8   105.0   ok
+    CB_T7        b9   0.9919     0.85  +0.1419      2.2   120.0   ok
+    tightest margin: CB_T6 at b8 = 0.9666 pu, +0.0666 from its 0.90 pu pickup
+  islanded  (converged=True, mode=ac, v_min=0.9557)
+    CB          bus     V pu   v_trip   margin  trafo %   therm   verdict
+    CB_GRID      b3      nan     0.90     +nan      0.0      --   ok
+    CB_T1        b1   1.0000     0.90  +0.1000     62.4   110.0   ok
+    CB_T2        b4   0.9818     0.90  +0.0818     62.4   110.0   ok
+    CB_T3        b5   0.9818     0.88  +0.1018      0.1   115.0   ok
+    CB_T4        b6   0.9728     0.90  +0.0728     24.8   110.0   ok
+    CB_T5        b7   0.9758     0.88  +0.0958     42.5   115.0   ok
+    CB_T6        b8   0.9557     0.90  +0.0557     83.7   105.0   ok
+    CB_T7        b9   0.9813     0.85  +0.1313      2.2   120.0   ok
+    tightest margin: CB_T6 at b8 = 0.9557 pu, +0.0557 from its 0.90 pu pickup
+
+--------------------------------------------------------------------------------------------
+  2b - Is 0.9409 pu reproducible?  Try the S7 load point.
+--------------------------------------------------------------------------------------------
+  A1 campus (above)  grid-par total 238.34 MW -> v_min 0.9666  b8 0.9666
+  A1 campus (above)  islanded total 238.34 MW -> v_min 0.9557  b8 0.9557
+  S7 post-A4-b       grid-par total 249.97 MW -> v_min 0.9646  b8 0.9646
+  S7 post-A4-b       islanded total 249.97 MW -> v_min 0.9530  b8 0.9530
+  The 0.9409 pu on record does not fall out of either load point on
+  the as-built network.  Treat it as UNTRACEABLE rather than
+  reproduced -- which is its own argument for re-deriving it here.
+
+============================================================================================
+  3 - RE-CHECK: same load point, with A2.2's feeder impedances present
+============================================================================================
+  Z_base at 13.8 kV on 500 MVA = 0.38088 ohm
+  branch        r pu      x pu     r ohm     x ohm
+  b4->b6     0.19610   1.34970    0.0747    0.5141
+  b4->b7     0.22887   1.60049    0.0872    0.6096
+  b4->b8     0.01942   0.13307    0.0074    0.0507
+  b4->b9     9.19700  64.35590    3.5030   24.5119
+  grid-parallel + feeders  (converged=True, mode=ac, v_min=0.9388)
+    CB          bus     V pu   v_trip   margin  trafo %   therm   verdict
+    CB_GRID      b3   1.0000     0.90  +0.1000      0.0      --   ok
+    CB_T1        b1   1.0000     0.90  +0.1000     59.4   110.0   ok
+    CB_T2        b4   0.9900     0.90  +0.0900     62.9   110.0   ok
+    CB_T3        b5   0.9900     0.88  +0.1100      0.1   115.0   ok
+    CB_T4        b6   0.9388     0.90  +0.0388     25.7   110.0   ok
+    CB_T5        b7   0.9678     0.88  +0.0878     42.9   115.0   ok
+    CB_T6        b8   0.9514     0.90  +0.0514     84.1   105.0   ok
+    CB_T7        b9   0.9683     0.85  +0.1183      2.2   120.0   ok
+    tightest margin: CB_T4 at b6 = 0.9388 pu, +0.0388 from its 0.90 pu pickup
+  islanded + feeders  (converged=True, mode=ac, v_min=0.9241)
+    CB          bus     V pu   v_trip   margin  trafo %   therm   verdict
+    CB_GRID      b3      nan     0.90     +nan      0.0      --   ok
+    CB_T1        b1   1.0000     0.90  +0.1000     63.9   110.0   ok
+    CB_T2        b4   0.9761     0.90  +0.0761     63.8   110.0   ok
+    CB_T3        b5   0.9761     0.88  +0.0961      0.1   115.0   ok
+    CB_T4        b6   0.9241     0.90  +0.0241     26.1   110.0   ok
+    CB_T5        b7   0.9535     0.88  +0.0735     43.5   115.0   ok
+    CB_T6        b8   0.9368     0.90  +0.0368     85.4   105.0   ok
+    CB_T7        b9   0.9541     0.85  +0.1041      2.3   120.0   ok
+    tightest margin: CB_T4 at b6 = 0.9241 pu, +0.0241 from its 0.90 pu pickup
+
+============================================================================================
+  4 - FALSIFY: sweep load until something trips
+============================================================================================
+  A protection screen that never trips proves nothing.  Push the load
+  up until the first breaker picks up, on both networks.
+    GPU MW    b8 (no feeder)   b8 (feeder)   b6 (feeder)                  first trip
+     199.9            0.9557        0.9368        0.9241                        none
+     219.9            0.9503        0.9280        0.9146                        none
+     239.9            0.9447        0.9185        0.9045                        none
+     259.9            0.9388        0.9083        0.8937                CB_T4, CB_T6
+     279.9            0.9326        0.8972        0.8821                CB_T4, CB_T6
+     299.9            0.9262        0.8847        0.8691                CB_T4, CB_T6
+
+--------------------------------------------------------------------------------------------
+  4b - Where exactly is the edge?
+--------------------------------------------------------------------------------------------
+  with feeders   first undervoltage pickup at GPU = 248.4 MW = 124 % of nameplate
+  as built       first undervoltage pickup at GPU = 372.1 MW = 186 % of nameplate
+
+--------------------------------------------------------------------------------------------
+  4c - Correcting T6's inflated copper term (finding A2.6-3)
+--------------------------------------------------------------------------------------------
+                               vkr 3.0 %   vkr 0.7 %     delta
+  bus b4 voltage, pu              0.9761      0.9761   +0.0000
+  bus b6 voltage, pu              0.9241      0.9241   +0.0000
+  bus b8 voltage, pu              0.9368      0.9563   +0.0195
+  T6 loading, %                     85.4        83.7      -1.7
+  It moves b8 by +0.0195 pu -- NOT negligible.  b8's margin goes
+  +0.0368 -> +0.0563, a 53 % change.
+  So the phantom copper is CONSERVATIVE for protection (it depresses
+  the very bus it is attached to) and WRONG for loss.  Correcting it
+  makes CB_T4 the governing breaker unambiguously, and removes
+  3.68 MW (1.5 % of facility load) from PUE and the OPEX model.
+  ** Fixing it makes the protection case tighter-looking, not looser:
+  the binding constraint is cooling, and always was. **
+
+============================================================================================
+  5 - THE SETTINGS: every CB undervoltage element as written
+============================================================================================
+  ERCOT NOGRR 282 / NPRR 1308, Large Electronic Load (binding >= 75 MW):
+    0.90 - 1.10 pu : no trip, continuous operation required
+    0.80 - 0.90 pu : 2.0 s minimum, must ride through 2 s
+    0.50 - 0.80 pu : 0.5 s minimum, must ride through 0.5 s
+
+  CB          v_trip    delay   obligation at that voltage
+  CB_GRID       0.90     NONE   inside the CONTINUOUS band - must not trip at all
+  CB_T1         0.90     NONE   inside the CONTINUOUS band - must not trip at all
+  CB_T2         0.90     NONE   inside the CONTINUOUS band - must not trip at all
+  CB_T3         0.88     NONE   must ride through 2.0 s
+  CB_T4         0.90     NONE   inside the CONTINUOUS band - must not trip at all
+  CB_T5         0.88     NONE   must ride through 2.0 s
+  CB_T6         0.90     NONE   inside the CONTINUOUS band - must not trip at all
+  CB_T7         0.85     NONE   must ride through 2.0 s
+
+  ** FINDING A2.6-5 — every undervoltage element is instantaneous, and
+  three of them pick up at 0.90 pu, the exact edge of ERCOT's
+  continuous-operation band.  As written they are non-compliant. **
+
+  MITIGATING, and it has to be said: the dispatch layer steps at
+  DT_S = 60 s.  A voltage the model sees at 0.88 pu has by
+  construction been there for a full minute, so what the code
+  actually implements is 'undervoltage sustained >= 60 s' -- far MORE
+  permissive than a real instantaneous element, and well beyond
+  ERCOT's 2 s obligation.  The BEHAVIOUR is defensible.  The
+  DESCRIPTION is not: these must not be written up as instantaneous
+  undervoltage trips, and the settings file must carry the delay.
+
+  REQUIRED SETTINGS (definite time, IEEE C37.2 device 27):
+    element        pickup    delay   basis
+    27-1             0.90     2.20   ERCOT 2 s at 0.80-0.90 + margin
+    27-2             0.80     0.60   ERCOT 0.5 s at 0.50-0.80 + margin
+    27-3             0.50     0.10   below the ride-through floor
+  and the ANDES GPU-bus element UV_TRIP_V_PU = 0.70 needs the SAME
+  0.5 s definite-time delay, which it does not currently have.
+
+============================================================================================

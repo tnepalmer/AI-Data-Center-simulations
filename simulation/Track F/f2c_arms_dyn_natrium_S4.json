@@ -1,0 +1,90 @@
+{
+ "scenario": "S4: Black Start",
+ "loads": {
+  "gpu_mw": 31.39544357026572,
+  "cool_mw": 4.209688167513449,
+  "net_mw": 14.92491949012437,
+  "bop_mw": 0.059711888900899984
+ },
+ "A_pre_rotor_nometers": {
+  "n": 2130,
+  "f_min_rotor_hz": 59.136312,
+  "f_end_hz": 60.008445,
+  "v_min_pu": 0.966845,
+  "events": [
+   {
+    "name": "UFLS_S1",
+    "t": 10.7001,
+    "shed_mw": 5.06
+   }
+  ],
+  "ufls": [
+   "UFLS_S1"
+  ]
+ },
+ "B_post_rotor_nometers": {
+  "n": 2130,
+  "f_min_rotor_hz": 59.136312,
+  "f_end_hz": 60.008445,
+  "v_min_pu": 0.966845,
+  "events": [
+   {
+    "name": "UFLS_S1",
+    "t": 10.7001,
+    "shed_mw": 5.06
+   }
+  ],
+  "ufls": [
+   "UFLS_S1"
+  ]
+ },
+ "C_post_rotor_meters": {
+  "n": 2130,
+  "f_min_rotor_hz": 59.136312,
+  "f_end_hz": 60.008445,
+  "v_min_pu": 0.966845,
+  "events": [
+   {
+    "name": "UFLS_S1",
+    "t": 10.7001,
+    "shed_mw": 5.06
+   }
+  ],
+  "ufls": [
+   "UFLS_S1"
+  ]
+ },
+ "D_post_island": {
+  "n": 2130,
+  "f_min_rotor_hz": 59.129176,
+  "f_end_hz": 60.008418,
+  "v_min_pu": 0.966727,
+  "events": [
+   {
+    "name": "UFLS_S1",
+    "t": 10.8001,
+    "shed_mw": 5.06
+   }
+  ],
+  "ufls": [
+   "UFLS_S1"
+  ]
+ },
+ "delta_A_to_B_code_change": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_B_to_C_meter_effect": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_C_to_D_signal_change": {
+  "identical": false,
+  "max_abs_delta_mhz": 35.247889
+ },
+ "delta_A_to_D_total": {
+  "identical": false,
+  "max_abs_delta_mhz": 35.247889
+ },
+ "ufls_changed": false
+}

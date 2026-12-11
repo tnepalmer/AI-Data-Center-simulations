@@ -1,0 +1,44 @@
+{
+ "nuscale": {
+  "ws": 100.0,
+  "v": "PASS",
+  "u": 40.0,
+  "i": 30.0,
+  "e": 30.0,
+  "band": [
+   8.8,
+   100.0
+  ],
+  "floor": 231.0,
+  "sust": 231.0,
+  "kind": "module_availability"
+ },
+ "natrium": {
+  "ws": 32.6,
+  "v": "FAIL",
+  "u": 6.2,
+  "i": 0.0,
+  "e": 26.4,
+  "band": [
+   32.6,
+   32.6
+  ],
+  "floor": 24.15,
+  "sust": 0.0,
+  "kind": "decay_heat"
+ },
+ "bwrx300": {
+  "ws": 0.0,
+  "v": "FAIL",
+  "u": 0.5,
+  "i": 0.0,
+  "e": 5.2,
+  "band": [
+   5.6,
+   5.6
+  ],
+  "floor": 0.0,
+  "sust": 0.0,
+  "kind": "decay_heat"
+ }
+}

@@ -1,0 +1,102 @@
+==================================================================================================
+A2.2  UNIT SUBSTATION SIZING  and  ANDES IMPEDANCES
+==================================================================================================
+
+  hall block   27.05 MW  = 27.60 MVA  x1.09 peaking = 30.09 MVA
+  pod          1.136 MW, 22 pods per hall (A1.2 item 6 - the 25 MW hall IS the block)
+  MV primary   34.5 kV (decision A2.1-a)
+
+--------------------------------------------------------------------------------------------------
+  1. TRANSFORMER RATING IS CAPPED BY LV AMPACITY, NOT BY THE MV SIDE
+--------------------------------------------------------------------------------------------------
+     kVA         415 VAC         480 VAC   per hall  pods/xfmr
+                 LV amps         LV amps work + N+1           
+    1500       2087            1804          21 + 1       1.05
+    2000       2782            2406          16 + 1       1.38
+    2500       3478            3007          13 + 1       1.69
+    3000       4174            3608          11 + 1       2.00
+    3750       5217 OVER       4511           9 + 1       2.44
+    5000       6956 OVER       6014 OVER      7 + 1       3.14
+
+  LV section ceiling taken as 5000 A.
+  At 415 V a 3750 kVA unit already needs >5000 A of LV bus; at 480 V
+  it fits.  THIS is why 415 V forces more, smaller transformers —
+  and why the industry is moving to 800 VDC at this rack density.
+
+--------------------------------------------------------------------------------------------------
+  2. SELECTION — 3000 kVA, 11 working + 1 standby per hall
+--------------------------------------------------------------------------------------------------
+  loading at design    91.2 % of 11 units
+  pods per transformer 2.00  -> 2 pods (16 racks) per unit
+  campus total         96 units incl. standby (88 working)
+  LV at 415 VAC        4174 A per transformer secondary
+  LV at 480 VAC        3608 A per transformer secondary
+
+--------------------------------------------------------------------------------------------------
+  3. ANDES LINE IMPEDANCES  (per-unit on BASE_MVA = 500)
+     >>> THE A2.3 DELIVERABLE.  Produced here, APPLIED by A2.3. <<<
+--------------------------------------------------------------------------------------------------
+  line    bus          MW  units     MVA     r_pu     x_pu            current model
+  L_GPU   4->8      216.4     88   264.0   0.0180   0.1230   was r=0.001 x=0.006  x21
+  L_Cool  4->6       21.1      8    24.0   0.1961   1.3497   was r=0.002 x=0.010  x135
+  L_BOP   4->9        0.3      1     0.5   9.1970  64.3559   was r=0.004 x=0.015  x4290
+
+  ** L_BOP's per-unit impedance is in the TENS because a 0.3 MW load
+  on a 500 MVA base is tiny.  Physically correct, numerically awkward —
+  it can ill-condition the power flow.  A2.3 should consider folding
+  BOP into another bus rather than carrying a 12+ pu branch.
+
+  L_Net: A1.4 places the network switches INSIDE the halls, so the
+  9-bus model's separate network bus (7) is a MODELLING ARTEFACT —
+  its load is already behind the hall transformers in L_GPU above.
+  A2.3 should either merge bus 7 into bus 8 or split the hall
+  transformer bank between them.  Flagged, not silently resolved.
+
+  sensitivity of L_GPU x_pu to the assumed %Z and X/R:
+      %Z     X/R 6.0     X/R 7.0     X/R 8.0
+    6.0%      0.1132      0.1136      0.1139
+    6.5%      0.1226      0.1230      0.1233
+    7.5%      0.1413      0.1418      0.1421
+
+--------------------------------------------------------------------------------------------------
+  4. DISTRIBUTION LOSSES  — re-derived, vs A1's 3.6 MW estimate
+--------------------------------------------------------------------------------------------------
+  transformers  96 units at 91 % load   no-load 2.9 kW + load 20.0 kW rated   ->   1.87 MW
+  LV busway     40 m at 8.0 uohm/m, 3805 A                ->   1.33 MW
+  MV cable      from A2.1, 34.5 kV                               ->   0.08 MW
+                                                                     TOTAL   3.29 MW
+
+  A1 derived 3.60 MW (1.51 % of load) as a planning figure.
+  A2.2 re-derives 3.29 MW from the actual equipment list (1.36 % of campus).
+  CONSISTENT — difference -0.31 MW.  Rack-level PDU and tap losses are
+  NOT in this figure and sit inside the 142 kW rack number (A1.1).
+
+--------------------------------------------------------------------------------------------------
+  5. INDOOR vs OUTDOOR  — inherited item 1, a FAILED A1.6 check
+--------------------------------------------------------------------------------------------------
+  If INDOORS, 3.29 MW of loss becomes electrical-room cooling load.
+  That air path costs roughly 3x the kW/MW of the liquid path, so it
+  lands on the EXPENSIVE side of the cooling plant:
+    at 0.10 kW/kW  ->  0.33 MW of extra cooling   (liquid path (A1.3 COOLING_RATIO_BASE))
+    at 0.30 kW/kW  ->  0.99 MW of extra cooling   (residual-air path, ~3x)
+
+  PUE impact: design 1.113 -> ~1.118 if indoors
+  (delta = 0.99 MW of extra cooling / 216.4 MW IT.  A1.6 guessed ~1.13;
+   A2.2 refines that DOWN — the guess treated the whole loss as added
+   facility load, but the loss is already counted; only the cooling
+   POWER to reject it is new.)
+  It is ALSO critical load — losing it cooks the switchgear carrying
+  the island — so indoors it must enter the A1.5 critical-load curve,
+  which currently does not contain it.
+
+  Outdoor also removes the 48-inch arc-resistant exhaust clearance
+  that A2.1 put on electrical-room ceiling height at 38 kV.
+
+  COUNTER-ARGUMENT, and it is real: the site is hot-dry Southwest
+  (A1.3 assumption A12).  IEEE C57.12.00 rates transformers at 30 degC
+  average / 40 degC maximum ambient; a 45 degC design ambient derates
+  an outdoor unit and the standby unit may become working capacity.
+  A2.2 sizes 11+1 per hall, so one unit of derate margin exists — but
+  the derating curve must be confirmed against vendor data.
+
+==================================================================================================

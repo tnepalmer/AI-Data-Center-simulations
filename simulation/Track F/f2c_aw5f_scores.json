@@ -1,0 +1,32 @@
+{
+ "nuscale": {
+  "ws": 100.0,
+  "v": "PASS",
+  "cc": 8.8,
+  "ind": 100.0,
+  "width": 91.2,
+  "prov": "assumed",
+  "departs": true,
+  "cons": 8.8
+ },
+ "natrium": {
+  "ws": 43.2,
+  "v": "FAIL",
+  "cc": 43.2,
+  "ind": 43.2,
+  "width": 0.0,
+  "prov": "assumed",
+  "departs": true,
+  "cons": 43.2
+ },
+ "bwrx300": {
+  "ws": 0.0,
+  "v": "FAIL",
+  "cc": 5.6,
+  "ind": 5.6,
+  "width": 0.0,
+  "prov": "assumed",
+  "departs": true,
+  "cons": 5.6
+ }
+}

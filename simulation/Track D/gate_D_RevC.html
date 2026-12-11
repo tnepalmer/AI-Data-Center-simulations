@@ -1,0 +1,990 @@
+<title>Track D — Economics Gate</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+
+<style>
+:root{
+  --paper:#F2EFE9;
+  --surface:#FFFFFF;
+  --surface-2:#F8F4ED;
+  --ink:#26200F;
+  --ink-2:#605540;
+  --ink-3:#918571;
+  --rule:#D8CEBD;
+  --rule-soft:#E9E2D6;
+  --accent:#8A5312;
+  --accent-soft:#F2E5D2;
+  --done:#2F7D4F;
+  --done-soft:#DFEEE5;
+  --active:#9A6A12;
+  --active-soft:#F5EAD4;
+  --blocked:#A33A34;
+  --blocked-soft:#F6E2E0;
+  --proj:#1D5FA6;
+  --proj-soft:#DDE9F6;
+  --shadow:0 1px 2px rgba(38,32,15,.06), 0 6px 20px rgba(38,32,15,.05);
+  --fd:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --fb:"IBM Plex Sans","Segoe UI",Helvetica,Arial,sans-serif;
+  --fm:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#15120C;
+    --surface:#1E1A12;
+    --surface-2:#272117;
+    --ink:#EDE7DB;
+    --ink-2:#B5AA95;
+    --ink-3:#877C69;
+    --rule:#3A3224;
+    --rule-soft:#2D2619;
+    --accent:#D9913F;
+    --accent-soft:#332312;
+    --done:#5FB483;
+    --done-soft:#152C1F;
+    --active:#D0A34A;
+    --active-soft:#302713;
+    --blocked:#D8756D;
+    --blocked-soft:#331A18;
+    --proj:#4A90D9;
+    --proj-soft:#152232;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 6px 20px rgba(0,0,0,.28);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#15120C;
+  --surface:#1E1A12;
+  --surface-2:#272117;
+  --ink:#EDE7DB;
+  --ink-2:#B5AA95;
+  --ink-3:#877C69;
+  --rule:#3A3224;
+  --rule-soft:#2D2619;
+  --accent:#D9913F;
+  --accent-soft:#332312;
+  --done:#5FB483;
+  --done-soft:#152C1F;
+  --active:#D0A34A;
+  --active-soft:#302713;
+  --blocked:#D8756D;
+  --blocked-soft:#331A18;
+  --proj:#4A90D9;
+  --proj-soft:#152232;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 6px 20px rgba(0,0,0,.28);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--fb);
+  font-size:15px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1080px;margin:0 auto;padding-block:32px 80px;padding-left:24px;padding-right:24px}
+
+/* ---------- title block ---------- */
+.titleblock{
+  background:var(--surface);
+  border:1px solid var(--rule);
+  box-shadow:var(--shadow);
+  display:grid;
+  grid-template-columns:1fr auto;
+}
+.tb-main{padding:26px 28px 22px;border-right:1px solid var(--rule-soft)}
+.eyebrow{
+  font-family:var(--fm);font-size:11px;font-weight:500;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent);margin:0 0 10px;
+}
+h1{
+  font-family:var(--fd);font-weight:700;font-size:clamp(28px,4.4vw,40px);
+  line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance;
+}
+.tb-sub{margin:0;color:var(--ink-2);max-width:62ch;font-size:14.5px}
+.tb-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}
+.mcell{padding:16px 20px;border-bottom:1px solid var(--rule-soft);border-left:1px solid var(--rule-soft)}
+.mcell:nth-child(-n+2){border-top:0}
+.mcell k{
+  display:block;font-family:var(--fm);font-size:10px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px;
+}
+.mcell v{
+  display:block;font-family:var(--fd);font-weight:600;font-size:22px;
+  letter-spacing:-.01em;font-variant-numeric:tabular-nums;
+}
+.mcell small{font-family:var(--fm);font-size:11px;color:var(--ink-3);display:block;margin-top:2px}
+.urgent v{color:var(--blocked)}
+
+/* ---------- progress ---------- */
+.prog{margin-top:14px;background:var(--surface);border:1px solid var(--rule);box-shadow:var(--shadow);padding:18px 22px 20px}
+.prog-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+.prog-head h2{font-family:var(--fd);font-size:14px;font-weight:600;letter-spacing:.02em;margin:0}
+.prog-num{font-family:var(--fm);font-size:12.5px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.prog-note{display:block;font-weight:400;font-size:11px;letter-spacing:.02em;color:var(--ink-3);margin-top:2px;text-transform:none;font-family:var(--fm)}
+.bar{height:10px;background:var(--surface-2);border:1px solid var(--rule-soft);position:relative;overflow:hidden;margin-top:22px}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--accent);width:0;transition:width .35s ease}
+.bar em{position:absolute;top:-5px;bottom:-5px;width:1px;background:var(--ink-3)}
+.bar em::after{
+  content:attr(data-l);position:absolute;top:-16px;left:50%;transform:translateX(-50%);
+  font-family:var(--fm);font-size:9.5px;letter-spacing:.08em;color:var(--ink-3);white-space:nowrap;
+}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+
+/* ---------- sections ---------- */
+section{margin-top:34px}
+.sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:4px}
+.sec-id{font-family:var(--fm);font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--surface);background:var(--ink);padding:3px 8px}
+.sec-head h2{font-family:var(--fd);font-size:20px;font-weight:600;letter-spacing:-.01em;margin:0}
+.sec-hrs{font-family:var(--fm);font-size:12px;color:var(--ink-3);margin-left:auto}
+.sec-note{margin:6px 0 14px;color:var(--ink-2);font-size:14px;max-width:80ch}
+
+/* ---------- task rows ---------- */
+.rows{border:1px solid var(--rule);background:var(--surface);box-shadow:var(--shadow)}
+.row{display:grid;grid-template-columns:26px 62px 1fr 92px;gap:0 14px;padding:14px 18px;border-bottom:1px solid var(--rule-soft);align-items:start}
+.row:last-child{border-bottom:0}
+.row.is-done{background:var(--surface-2)}
+.row.is-done .r-title{color:var(--ink-3);text-decoration:line-through;text-decoration-thickness:1px}
+.cbwrap{padding-top:2px}
+input[type=checkbox]{
+  appearance:none;-webkit-appearance:none;width:17px;height:17px;margin:0;
+  border:1.5px solid var(--ink-3);background:var(--surface);cursor:pointer;display:block;position:relative;
+}
+input[type=checkbox]:checked{background:var(--done);border-color:var(--done)}
+input[type=checkbox]:checked::after{
+  content:"";position:absolute;left:5px;top:1px;width:5px;height:10px;
+  border:solid #fff;border-width:0 2px 2px 0;transform:rotate(42deg);
+}
+input[type=checkbox]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.r-id{font-family:var(--fm);font-size:12px;font-weight:600;color:var(--accent);padding-top:3px;letter-spacing:.02em}
+.r-title{font-weight:600;font-size:14.5px;margin:0 0 3px;line-height:1.35}
+.r-exit{margin:0;font-size:13px;color:var(--ink-2);max-width:74ch}
+.r-exit b{font-weight:600;color:var(--ink)}
+.r-exit+.r-exit{margin-top:6px}
+.r-hrs{font-family:var(--fm);font-size:12px;color:var(--ink-3);text-align:right;padding-top:3px;font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.5}
+.r-hrs b{display:block;color:var(--proj);font-size:13px}
+code{font-family:var(--fm);font-size:.88em;background:var(--surface-2);border:1px solid var(--rule-soft);padding:.5px 4px}
+.row.is-done code{background:transparent}
+
+.chip{display:inline-block;font-family:var(--fm);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:2px 6px;margin-left:8px;vertical-align:1.5px}
+.c-done{background:var(--done-soft);color:var(--done)}
+.c-next{background:var(--active-soft);color:var(--active)}
+.c-risk{background:var(--blocked-soft);color:var(--blocked)}
+.c-proj{background:var(--proj-soft);color:var(--proj)}
+
+/* ---------- schedule plane ---------- */
+.plane{background:var(--surface);border:1px solid var(--rule);box-shadow:var(--shadow);padding:16px 18px 10px;margin-top:14px;overflow-x:auto}
+.plane svg{width:100%;min-width:700px;height:auto;display:block;font-family:var(--fb)}
+.grid{stroke:var(--rule-soft);stroke-width:1}
+.gridwk{stroke:var(--rule);stroke-width:1}
+.thr{stroke:var(--blocked);stroke-width:1.5}
+.thr.dash{stroke-dasharray:5 4}
+.thr-lbl{font-family:var(--fm);font-size:10px;fill:var(--blocked);letter-spacing:.06em;font-weight:600}
+.wk-lbl{font-family:var(--fm);font-size:11.5px;fill:var(--ink-2);font-weight:600}
+.wk-date{font-family:var(--fm);font-size:9.5px;fill:var(--ink-3)}
+.row-lbl{font-family:var(--fm);font-size:11.5px;fill:var(--ink);font-weight:600}
+.bar-f{fill:var(--accent)}
+.bar-f2{fill:var(--accent);opacity:.55}
+.bar-d{fill:var(--ink-3);opacity:.3}
+.bar-h{font-family:var(--fm);font-size:10.5px;fill:var(--ink-3);font-variant-numeric:tabular-nums}
+.dep{stroke:var(--ink-3);stroke-width:1;stroke-dasharray:3 3;opacity:.6;fill:none}
+.axis-title{font-size:11.5px;fill:var(--ink-3);font-family:var(--fm)}
+.key{display:flex;flex-wrap:wrap;gap:10px 22px;margin:10px 2px 4px;font-size:12.5px;color:var(--ink-2);align-items:center}
+.key b{color:var(--ink);font-weight:600}
+.key i{width:20px;height:11px;display:inline-block;vertical-align:-1px;margin-right:5px}
+
+/* ---------- gate divider ---------- */
+.gate{margin:44px 0 8px;border-top:2px solid var(--blocked);padding-top:14px;display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.gate strong{font-family:var(--fd);font-size:17px;letter-spacing:-.01em}
+.gate span{font-family:var(--fm);font-size:12px;color:var(--blocked);letter-spacing:.08em;text-transform:uppercase}
+.gate p{margin:0;color:var(--ink-2);font-size:14px;flex-basis:100%;max-width:80ch}
+
+/* ---------- panels ---------- */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(288px,1fr));gap:14px;margin-top:14px}
+.panel{background:var(--surface);border:1px solid var(--rule);box-shadow:var(--shadow);padding:18px 20px 20px}
+.panel.flag{border-left:3px solid var(--blocked)}
+.panel.hyp{border-left:3px solid var(--accent)}
+.panel h3{font-family:var(--fd);font-size:14px;font-weight:600;margin:0 0 4px;letter-spacing:.01em}
+.panel .cap{font-family:var(--fm);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin:0 0 12px}
+.panel p{margin:0 0 9px;font-size:13.5px;color:var(--ink-2)}
+.panel p:last-child{margin-bottom:0}
+.panel p b{color:var(--ink)}
+.panel ol,.panel ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink-2)}
+.panel li{margin-bottom:7px}
+.panel li b{color:var(--ink);font-weight:600}
+.panel li:last-child{margin-bottom:0}
+
+.tablewrap{overflow-x:auto;margin-top:14px;border:1px solid var(--rule);background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:13.5px}
+th,td{text-align:left;padding:11px 16px;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+th{font-family:var(--fm);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:500;background:var(--surface-2)}
+tr:last-child td{border-bottom:0}
+td.num{font-family:var(--fm);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.delta{color:var(--blocked);font-weight:600}
+.good{color:var(--done);font-weight:600}
+.rowtot td{border-top:2px solid var(--ink);font-weight:700;background:var(--surface-2)}
+.dec td:first-child{white-space:nowrap}
+.held td{background:var(--done-soft)}
+.hot td{background:var(--blocked-soft)}
+
+.cls{display:inline-block;font-family:var(--fm);font-size:9.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;padding:2px 6px;white-space:normal;max-width:100%}
+.k-src{background:var(--done-soft);color:var(--done)}
+.k-msr{background:var(--done-soft);color:var(--done)}
+.k-der{background:var(--accent-soft);color:var(--accent)}
+.k-asm{background:var(--active-soft);color:var(--active)}
+.k-non{background:var(--blocked-soft);color:var(--blocked)}
+.k-prj{background:var(--proj-soft);color:var(--proj)}
+
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 0 0;font-size:12.5px;color:var(--ink-2)}
+.legend span{display:flex;align-items:center;gap:7px}
+
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--rule);color:var(--ink-3);font-size:12.5px;font-family:var(--fm)}
+.reset{
+  background:none;border:1px solid var(--rule);color:var(--ink-3);font-family:var(--fm);font-size:11px;
+  letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;cursor:pointer;margin-left:10px;
+}
+.reset:hover{color:var(--ink);border-color:var(--ink-3)}
+.reset:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+@media (max-width:680px){
+  .titleblock{grid-template-columns:1fr}
+  .tb-main{border-right:0;border-bottom:1px solid var(--rule-soft)}
+  .mcell:nth-child(odd){border-left:0}
+  .row{grid-template-columns:22px 1fr;gap:0 12px}
+  .row>div:not([class]){grid-column:2;min-width:0}
+  .r-id{grid-column:2;padding-top:0;margin-bottom:2px}
+  .r-hrs{grid-column:2;text-align:left;padding-top:4px}
+  .r-hrs b{display:inline}
+}
+</style>
+
+
+<style>
+/* ---------- Track D additions: time allocation ---------- */
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:14px}
+.tcard{background:var(--surface);border:1px solid var(--rule);box-shadow:var(--shadow);padding:18px 20px 20px;min-width:0}
+.tcard h3{font-family:var(--fd);font-size:14px;font-weight:600;margin:0 0 4px}
+.tcard .cap{font-family:var(--fm);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin:0 0 12px}
+.pace{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline;margin:2px 0 10px}
+.pace div{min-width:0}
+.pace k{display:block;font-family:var(--fm);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.pace v{display:block;font-family:var(--fd);font-weight:600;font-size:26px;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.pace .ahead{color:var(--done)} .pace .behind{color:var(--blocked)} .pace .even{color:var(--ink)}
+.wkchart{overflow-x:auto}
+.wkchart svg{width:100%;min-width:340px;height:auto;display:block}
+@media (min-width:681px){.titleblock{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+.wk-plan{fill:none;stroke:var(--accent);stroke-width:1.5}
+.wk-log{fill:var(--accent)}
+.wk-now{fill:var(--accent-soft)}
+.wk-cap{stroke:var(--ink-3);stroke-width:1;stroke-dasharray:4 4}
+.wk-t{font-family:var(--fm);font-size:10.5px;fill:var(--ink-3);font-variant-numeric:tabular-nums}
+.wk-tb{font-family:var(--fm);font-size:11px;fill:var(--ink-2);font-weight:600}
+form.log{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;align-items:end}
+form.log label{display:flex;flex-direction:column;gap:4px;font-family:var(--fm);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);min-width:0}
+form.log input,form.log select{font:inherit;font-family:var(--fb);font-size:14px;text-transform:none;letter-spacing:0;color:var(--ink);background:var(--surface-2);border:1px solid var(--rule);padding:7px 9px;min-width:0;width:100%}
+form.log input:focus-visible,form.log select:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+form.log .wide{grid-column:1/-1}
+.btn{font-family:var(--fm);font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--paper);border:1px solid var(--ink);padding:9px 14px;cursor:pointer}
+.btn:hover{background:var(--accent);border-color:var(--accent)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.lognote{font-size:12.5px;color:var(--ink-3);margin:8px 0 0}
+.lognote.warn,.cap.warn{color:var(--blocked)}
+.loglist{margin-top:14px;border:1px solid var(--rule-soft)}
+.logrow{display:grid;grid-template-columns:96px 56px 64px 1fr 28px;gap:10px;padding:8px 12px;border-bottom:1px solid var(--rule-soft);font-size:13px;align-items:baseline}
+.logrow:last-child{border-bottom:0}
+.logrow .d,.logrow .h,.logrow .s{font-family:var(--fm);font-size:12px;font-variant-numeric:tabular-nums}
+.logrow .h{text-align:right;font-weight:600}
+.logrow .s{color:var(--accent);font-weight:600}
+.logrow .n{color:var(--ink-2);min-width:0;overflow-wrap:anywhere}
+.logrow button{background:none;border:0;color:var(--ink-3);cursor:pointer;font-size:15px;line-height:1;padding:0}
+.logrow button:hover{color:var(--blocked)}
+.logempty{padding:14px 12px;font-size:13px;color:var(--ink-3)}
+.meter{height:6px;background:var(--surface-2);border:1px solid var(--rule-soft);position:relative;margin-top:5px}
+.meter i{position:absolute;inset:0 auto 0 0;background:var(--accent)}
+.meter i.over{background:var(--blocked)}
+td .meter{min-width:80px}
+@media (max-width:680px){
+  .logrow{grid-template-columns:86px 46px 1fr 24px}
+  .logrow .s{grid-column:3}
+  .logrow .n{grid-column:1/-1}
+}
+</style>
+
+<div class="wrap">
+
+  <div class="titleblock">
+    <div class="tb-main">
+      <p class="eyebrow">Team 22 · Senior Design · Fall 2026 · Rev C · 1 Oct 2026</p>
+      <h1>Track D — The Economics</h1>
+      <p class="tb-sub"><b>Whether anyone would actually build it.</b> Everything else on the project proves the campus can be
+      engineered; Track D prices it. Capital cost for <b>two architectures</b> &mdash; grid-tied from day one (A) and island-first (C) &mdash;
+      levelised cost against grid supply plus a PPA, the value of lost GPU time, and <b>the price of each minute of safe-shutdown
+      ride-through</b>. A written commitment in the second report, and on the never-cut list.</p>
+    </div>
+    <div class="tb-meta">
+      <div class="mcell"><k>Track opened</k><v>1 Oct</v><small>W6 &middot; <b>two weeks ahead of plan</b> (D1 was W8) because Track F closed early</small></div>
+      <div class="mcell urgent"><k>4 Nov milestone</k><v id="days">—</v><small>days &middot; &ldquo;cost analysis and final corrections&rdquo; &mdash; second report</small></div>
+      <div class="mcell"><k>Sub-steps</k><v id="scount">— of —</v><small><b>counts the checkbox rows below</b> &middot; a row is ticked when its exit criterion is met</small></div>
+      <div class="mcell"><k>Budget</k><v id="btotal">— h</v><small><span class="cls k-prj">projected</span> summed from the rows &middot; the Rev C plan carried <b>~25 h</b> for Track D</small></div>
+    </div>
+  </div>
+
+  <div class="prog">
+    <div class="prog-head">
+      <h2>Budgeted hours completed</h2>
+      <span class="prog-num" id="pnum">—</span>
+      <small class="prog-note">sub-steps closed, weighted by their budget &middot; time actually spent is logged in &sect;T below</small>
+    </div>
+    <div class="bar"><i id="pbar"></i><em style="left:26%" data-l="D0"></em><em style="left:61%" data-l="D1"></em><em style="left:87%" data-l="D2"></em><em style="left:93%" data-l="D3"></em><em style="left:100%" data-l="D-int"></em></div>
+  </div>
+
+  <!-- ================= WHERE THE TRACK STANDS ================= -->
+  <section style="margin-top:22px">
+    <div class="gate" style="margin-top:0;border-top-color:var(--accent)">
+      <strong>Where Track D stands &mdash; 1 October 2026: OPEN</strong>
+      <span style="color:var(--accent)">read this first</span>
+      <p><b>The inputs D1 needs are in hand.</b> Track A froze the load (249.97 MW, 1,408 racks, 101,376 GPUs); Track C measured
+      the grid-forming inverter ladder and found the cells come with the power; Track F costed the backup options, set the
+      99% availability target, derived the regional tie credit and compared the two architectures. <b>On 1 October Nathan made
+      the six decisions below</b>, which fix the storage line, the shed mechanism, how lost energy is valued, the scoring rule,
+      the grid connection and the trip-timing basis. <b>Two inputs are still owed:</b> the S6 transition frequency (it sets the
+      T6 loss-of-life term) and evidence that a 20 ms shed is buildable (Q9, now a requirement).</p>
+    </div>
+  </section>
+
+  <!-- ================= TIME ALLOCATION ================= -->
+  <section id="time">
+    <div class="sec-head">
+      <span class="sec-id">&sect;T</span>
+      <h2>Time allocation</h2>
+      <span class="sec-hrs" id="t-head">—</span>
+    </div>
+    <p class="sec-note"><b>The plan</b> spreads each sub-step's budget across the weeks it is scheduled in (the <code>W</code>
+    column in the sub-step rows), so the weekly targets are <b>derived from the rows</b>, not typed in. <b>The log</b> is what
+    you actually spent: add a line after each working session. Pace compares the two up to today. Stated capacity is
+    <b>10&ndash;15 h/week</b>; week 1 began Mon 24 Aug.</p>
+
+    <div class="tgrid">
+      <div class="tcard">
+        <h3>This week</h3>
+        <p class="cap" id="t-wk">—</p>
+        <div class="pace">
+          <div><k>planned</k><v id="t-wplan">—</v></div>
+          <div><k>logged</k><v id="t-wlog">—</v></div>
+          <div><k>pace to date</k><v id="t-pace" class="even">—</v></div>
+        </div>
+        <p class="lognote" id="t-pacenote">Pace = hours logged so far minus hours planned to date, with this week counted by the days gone.</p>
+      </div>
+      <div class="tcard">
+        <h3>Week by week</h3>
+        <p class="cap">outline = planned &middot; fill = logged &middot; dashed = 10 h/week floor of capacity</p>
+        <div class="wkchart" id="t-chart" aria-label="Planned and logged hours by week"></div>
+      </div>
+    </div>
+
+    <div class="tcard" style="margin-top:14px">
+      <h3>Log a working session</h3>
+      <p class="cap" id="t-store">connecting to the log&hellip;</p>
+      <form class="log" id="t-form" autocomplete="off">
+        <label for="t-date">Date<input type="date" id="t-date" required></label>
+        <label for="t-hours">Hours<input type="number" id="t-hours" min="0.25" max="16" step="0.25" required placeholder="1.5"></label>
+        <label for="t-step">Sub-step<select id="t-step" required></select></label>
+        <label for="t-note" class="wide">What you did<input type="text" id="t-note" maxlength="200" placeholder="e.g. sourced BESS $/kWh and PCS $/kW for D1-a"></label>
+        <div><button class="btn" type="submit" id="t-add">Add to log</button></div>
+      </form>
+      <p class="lognote" id="t-msg"></p>
+      <div class="loglist" id="t-list"><div class="logempty">No sessions logged yet. Add the first one above &mdash; the weekly chart, the pace figure and the per-sub-step meters all fill from this log.</div></div>
+    </div>
+
+    <div class="tablewrap">
+      <table id="t-table">
+        <thead><tr><th style="width:84px">Sub-step</th><th>Scheduled</th><th class="num" style="width:80px">Budget</th><th class="num" style="width:80px">Logged</th><th style="width:150px">Used</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= SUB-STEPS ================= -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-id">D0&ndash;D3</span>
+      <h2>Sub-steps and exit criteria</h2>
+      <span class="sec-hrs" id="s-hrs">—</span>
+    </div>
+    <p class="sec-note">A row is checked when its <b>exit criterion</b> is met, not when work has happened on it. The right-hand
+    column is the budget and the weeks it is planned in (<code>W7:3</code> = 3 h in week 7). <b>Every hour here is a budget;
+    actual time goes in the log above.</b></p>
+    <div class="rows">
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d0a" data-c="1" data-h="1" data-plan="W6:1" aria-label="D0-a complete"></div>
+        <div class="r-id">D0-a</div>
+        <div>
+          <p class="r-title">Fix the inputs Nathan decides<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>Exit:</b> the inverter rating, the shed mechanism, the value of lost energy, the CB-penalty rule,
+          the grid connection and the trip-timing basis are each decided and logged with alternatives and revisit conditions.
+          <b>Done &mdash; decisions D-1 to D-6 below.</b></p>
+        </div>
+        <div class="r-hrs"><b>1 h</b>W6</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d0b" data-c="1" data-h="4" data-plan="W6:3,W7:1" aria-label="D0-b complete"></div>
+        <div class="r-id">D0-b</div>
+        <div>
+          <p class="r-title">Set the UFLS timing to the industry envelope, and see if 250 MW comes back<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>The question:</b> under the delays the standards permit (decision D-6: definite-time steps, 6 cycles
+          typical, 30 cycles maximum), does the 250 MW inverter hold the 58.7 MW checkpoint without shedding? Its failure today is
+          a shallow sag &mdash; 13.1 mHz under 59.3 Hz for 225 ms &mdash; that a 6-cycle (100 ms) timer trips and a 30-cycle (500 ms)
+          timer would not.</p>
+          <p class="r-exit"><b>Exit:</b> the C3 relay case re-run at 250 and 275 MW with stage-1 delay at 6 and 30 cycles; the chosen
+          setting written into <b>both</b> layers (the 60 s dispatch layer and the ANDES relays &mdash; this is A4-e); a stated answer
+          on whether D-1 moves. <b>If the setting changes, every run that trips stage 1 changes</b> (S4 in all 81 combos, Natrium
+          S7a, BWRX-300 S1), so it lands with a re-sweep (~66 min machine time).</p>
+          <p class="r-exit"><b>Result (1 Oct, prediction held):</b> 250 MW holds the checkpoint with no shed only if the stage-1 delay
+          is &ge; 13.5 cycles; at 6 cycles it sheds 25 MW. 275 MW never goes below 59.3 Hz at any setting. <b>Nathan: design to the
+          worst case</b> &mdash; 6 cycles governs, <b>D-1 stays 275 MW</b>. The re-sweep (A4-e) found the real gap was different from
+          the one described above: the dispatch layer needs no timer (it steps every 60 s), but the ANDES relay events &mdash; already
+          at 6 cycles &mdash; were thrown away before scoring. Both arms re-swept with them charged: 114 runs per arm take the
+          &minus;30 (S4 &times;81, Natrium S7a &times;27, BWRX S1 &times;6), raw scores unchanged, ranking order unchanged.
+          Arm A best: NuScale <b>74.66</b>, Natrium <b>70.57</b>, BWRX 56.61 &mdash; NuScale&rsquo;s lead 1.09 &rarr; <b>4.09</b>.
+          Regression 25/25. <code>Track D/D0_b_ufls_delay.md</code>, <code>Track D/a4e/A4e_result.md</code>.</p>
+        </div>
+        <div class="r-hrs"><b>4 h</b>W6&ndash;W7</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d0c" data-c="1" data-h="4" data-plan="W7:4" aria-label="D0-c complete"></div>
+        <div class="r-id">D0-c</div>
+        <div>
+          <p class="r-title">Q9 &mdash; prove the 20 ms shed is buildable<span class="chip c-risk">worth ~140 MW of inverter</span><span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>The question, in full:</b> can anything on this campus drop 25 MW blocks within 20 ms of the reactor
+          trip signal? A medium-voltage breaker needs 3&ndash;5 cycles (50&ndash;83 ms) just to interrupt, before signal time,
+          so the answer is almost certainly <b>electronic shed at the rack</b> &mdash; power-shelf disable or GPU power capping
+          &mdash; with breakers as backup.</p>
+          <p class="r-exit"><b>Exit:</b> a named mechanism with a sourced response time (vendor data), its signal path from the
+          reactor trip, and its cost &mdash; or a stated finding that none exists, in which case each 20 ms of latency is bought
+          back at ~140 MW of inverter and D1 prices that instead.</p>
+          <p class="r-exit"><b>Result (1 Oct):</b> achievable on paper, unproven, margin 0&ndash;14 ms. Path: pre-armed transfer trip &rarr; GOOSE (&le; 3 ms class) &rarr; <b>solid-state breaker on the row feed</b> (&lt; 25 &micro;s); total &asymp; 6&ndash;20 ms. MV breakers (60 ms), load-shed controllers (15&ndash;20 ms just to command) and GPU power capping (1 s window) all fail. <b>Scope correction:</b> the shed is 152.7 MW (everything above the 58.7 MW checkpoint), not 25 MW blocks. Proposed D-2 amendment (Nathan&rsquo;s call): solid-state at the row feed, not at the rack. Closes as a finding; vendor RFIs + a bench test close the requirement. <code>Track D/D0_c_shed_mechanism.md</code></p>
+        </div>
+        <div class="r-hrs"><b>4 h</b>W7</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d0d" data-c="1" data-h="3" data-plan="W7:3" aria-label="D0-d complete"></div>
+        <div class="r-id">D0-d</div>
+        <div>
+          <p class="r-title">The no-export grid connection, worked through<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>The question:</b> what does an import-only tie (decision D-5) require and what does it buy? The
+          enforcement device (a reverse-power or minimum-import relay, IEEE C37.2 device 32, at the point of interconnection), the
+          interconnection path in ERCOT and PJM for a generator that never injects, and what the reactor does with its headroom
+          (NuScale 308 MWe against a 250 MW campus).</p>
+          <p class="r-exit"><b>Exit:</b> a one-page note with each claim sourced or tagged, the relay setting stated, and the
+          headroom answered as one of: load-follow, absorb in storage, or <b>grow the campus toward the reactor</b> &mdash; which
+          becomes a D1 input.</p>
+          <p class="r-exit"><b>Result (1 Oct):</b> relay scheme set (+10 MW import setpoint; 32R 1.5 MW / 2 s voltage-supervised; high-set 15 MW / 0.25 s; trips the tie, not the reactor). <b>D-5 rationale corrected:</b> FERC&rsquo;s finding is PJM-only and non-export does not avoid it &mdash; firm 250 MW backup costs $0&ndash;17 M/yr (ERCOT) or $49&ndash;74 M/yr (PJM); the generator is still studied as one. ERCOT UFLS delay found: &le; 30 cycles, no minimum. Headroom priced ($77&ndash;88 M/yr NuScale); recommendation load-follow for this project &mdash; Nathan&rsquo;s call. <code>Track D/D0_d_no_export.md</code></p>
+        </div>
+        <div class="r-hrs"><b>3 h</b>W7</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d1a" data-c="1" data-h="6" data-plan="W7:2,W8:4" aria-label="D1-a complete"></div>
+        <div class="r-id">D1-a</div>
+        <div>
+          <p class="r-title">Unit-cost database, every line tagged<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>Exit:</b> a cost table covering the reactor ($/kW per design), storage (inverter $/kW and cells
+          $/kWh, separately), the 42.5 MW flywheel, the 138 kV substation, 34.5 kV switchgear, unit substations, the cooling plant,
+          gas backup, interconnection and land &mdash; <b>each with a low&ndash;high range, a date and a provenance tag</b>
+          (sourced / derived / assumed). No single-point costs.</p>
+          <p class="r-exit"><b>Result (1 Oct):</b> 124 rows (79 sourced, 41 derived, 4 assumed), every one a dated low&ndash;high range with a URL. OPG Darlington verified (C$20.9 B / 4 units; unit 1 C$7.7 B). Gaps named: no NuScale cost after 2023, no 34.5 kV unit-sub or shed-system price. <code>Track D/D1a_unit_cost_database.csv</code></p>
+        </div>
+        <div class="r-hrs"><b>6 h</b>W7&ndash;W8</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d1b" data-c="1" data-h="6" data-plan="W8:5,W9:1" aria-label="D1-b complete"></div>
+        <div class="r-id">D1-b</div>
+        <div>
+          <p class="r-title">CAPEX model &mdash; two architecture columns<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>Exit:</b> a Python model (with a spreadsheet export) that prices architecture <b>A</b> and
+          architecture <b>C</b> from shared inputs, with <b>reactor count, backup generation MW, interconnection MW and curtailment
+          hours as inputs, not constants</b> (the F1 requirement on D1). Outputs: total CAPEX as a range, $/MW of IT, $/rack and
+          $/GPU, and the delta between A and C.</p>
+          <p class="r-exit"><b>Result (1 Oct):</b> <code>trackd_model.py</code> + <code>trackd_model.xlsx</code>. Architecture A, IT excluded, P10&ndash;P90: <b>NuScale $8.0&ndash;9.1 B</b> ($79&ndash;90 k per GPU), BWRX-300 $7.1&ndash;9.3 B, Natrium $7.9&ndash;9.6 B. Reactor 56 % and building 41 %; everything Tracks C and F designed is about 3 %. IT (GPUs) is another $3.9&ndash;9.2 B. Independently reviewed: six model fixes applied before publishing.</p>
+        </div>
+        <div class="r-hrs"><b>6 h</b>W8&ndash;W9</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d1c" data-c="1" data-h="2" data-plan="W9:2" aria-label="D1-c complete"></div>
+        <div class="r-id">D1-c</div>
+        <div>
+          <p class="r-title">Architecture C&rsquo;s interim, priced<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>Exit:</b> what an island-first campus buys up front that a grid-tied one does not, what it adds when
+          the tie arrives, and the interim&rsquo;s availability cost &mdash; NuScale in PJM: a 10-month interim costs 88 dark hours,
+          5.0% of a 20-year allowance (F1).</p>
+          <p class="r-exit"><b>Result (1 Oct):</b> same nominal CAPEX as A; C pays the tie later and no firm service in the interim, but carries the islanded dark hours. F1 point (NuScale, PJM, 10 months, $2.25/GPU-h): 79 dark h, <b>C is $36 M cheaper</b>. Single-unit reactors: C costs +$22 M. ERCOT: C costs +$6&ndash;107 M. C pairs with NuScale in PJM, not ERCOT.</p>
+        </div>
+        <div class="r-hrs"><b>2 h</b>W9</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d1d" data-c="1" data-h="2" data-plan="W9:2" aria-label="D1-d complete"></div>
+        <div class="r-id">D1-d</div>
+        <div>
+          <p class="r-title">Which inputs dominate the uncertainty<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>Exit:</b> a tornado of total CAPEX against each input&rsquo;s low&ndash;high range, naming the two or
+          three that dominate. Expected candidates: reactor $/kW (no NuScale plant has been built), storage $/kWh, and the value of
+          lost GPU time.</p>
+          <p class="r-exit"><b>Result (1 Oct):</b> CAPEX is moved by the <b>data-center build $/MW</b> ($1.0 B swing) and the <b>reactor $/kWe</b> ($0.92 B); everything else &le; $0.11 B. All-in $/MWh: load factor, reactor $/kWe, reactor fixed O&amp;M. Battery $/kWh and lost GPU time do <i>not</i> dominate in architecture A.</p>
+        </div>
+        <div class="r-hrs"><b>2 h</b>W9</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d2a" data-c="1" data-h="4" data-plan="W9:3,W10:1" aria-label="D2-a complete"></div>
+        <div class="r-id">D2-a</div>
+        <div>
+          <p class="r-title">Levelised cost of the reactor&rsquo;s power<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>Exit:</b> LCOE per design from capital recovery, fixed and variable O&amp;M, fuel and refuelling, at the
+          99% availability target &mdash; with the discount rate and life stated (F1 used 8%, 60-year reactor, 30-year gas
+          turbine). Range, not a point.</p>
+          <p class="r-exit"><b>Result (1 Oct):</b> nameplate LCOE NuScale $176&ndash;201, BWRX-300 $146&ndash;214, Natrium $170&ndash;218 /MWh (Lazard: $175&ndash;255). <b>Delivered</b> (no export, over MWh actually used): $224&ndash;269 / $190&ndash;286 / $246&ndash;326. At 10 %: up to $324&ndash;388.</p>
+        </div>
+        <div class="r-hrs"><b>4 h</b>W9&ndash;W10</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d2b" data-c="1" data-h="3" data-plan="W10:3" aria-label="D2-b complete"></div>
+        <div class="r-id">D2-b</div>
+        <div>
+          <p class="r-title">The honest comparator: grid supply plus a PPA<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>Exit:</b> delivered $/MWh for the same 250 MW load from the grid plus a power purchase agreement in
+          ERCOT, PJM and one other ISO, including the large-load interconnection cost and its 3&ndash;7 year queue, so the reactor
+          is compared against what a tech company would otherwise do.</p>
+          <p class="r-exit"><b>Result (1 Oct):</b> grid at market ERCOT $47&ndash;94, PJM $80&ndash;130, MISO South $54&ndash;97 /MWh; grid + firm nuclear PPA $88&ndash;144 / $94&ndash;161 / $77&ndash;147; 2&ndash;7 years to power. <b>The on-site reactor&rsquo;s all-in power ($243&ndash;291 NuScale, ERCOT) loses 2.1&ndash;6.2&times; to grid and 1.4&ndash;3.4&times; to a nuclear PPA</b> &mdash; the commercial claim has to be something other than cost (Nathan&rsquo;s call).</p>
+        </div>
+        <div class="r-hrs"><b>3 h</b>W10</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d2c" data-c="1" data-h="3" data-plan="W10:3" aria-label="D2-c complete"></div>
+        <div class="r-id">D2-c</div>
+        <div>
+          <p class="r-title">Operating-cost terms the model owes<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>Exit:</b> T6 transformer loss of life (needs the S6 transition frequency), battery cycling degradation,
+          and gas-backup fuel and permitting &mdash; <b>a 377 h/yr duty exceeds the ~100 h/yr emergency-engine allowance</b> and needs a
+          non-emergency permit (F1).</p>
+          <p class="r-exit"><b>Result (1 Oct):</b> transformer ageing +0.8 %/yr if S6 is daily, +18.5 % if hourly (S6 frequency still open); battery augmentation $0.8&ndash;2.8 M/yr; gas fuel $1.9&ndash;6.2 M/yr at 465 h, and gas pays 3&ndash;7&times; over dark hours for an islanded single unit.</p>
+        </div>
+        <div class="r-hrs"><b>3 h</b>W10</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d2d" data-c="1" data-h="2" data-plan="W10:2" aria-label="D2-d complete"></div>
+        <div class="r-id">D2-d</div>
+        <div>
+          <p class="r-title">The cost of lost GPU time<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>Exit:</b> curtailment hours &times; 405 GPU-hours per MWh &times; $/GPU-hour (decision D-3), plus the
+          work lost back to the last checkpoint and the cluster restart time &mdash; per architecture and per reactor.</p>
+          <p class="r-exit"><b>Result (1 Oct):</b> grid-tied (A): $0.1&ndash;0.5 M/yr NuScale, $0.6&ndash;2.0 M/yr single units. Islanded: $34&ndash;111 M/yr NuScale, $142&ndash;458 M/yr single units. Rollback per event $0.06&ndash;2.1 M, but events are rare.</p>
+        </div>
+        <div class="r-hrs"><b>2 h</b>W10</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-d3a" data-c="1" data-h="3" data-plan="W10:1,W11:2" aria-label="D3 complete"></div>
+        <div class="r-id">D3</div>
+        <div>
+          <p class="r-title">The $/minute-of-ride-through curve<span class="chip c-done">CLOSED 1 Oct</span></p>
+          <p class="r-exit"><b>Exit:</b> what each additional minute of safe-shutdown margin costs, built from Track C&rsquo;s inverter
+          ladder (212 / 250 / 275 / 300 MW), the shed latency and the hold curve &mdash; <b>the figure a customer would negotiate
+          over</b>, and the bridge from simulation to commercial proposition.</p>
+          <p class="r-exit"><b>Result (1 Oct):</b> a minute is cheap, a held MW is not &mdash; the installed battery holds the checkpoint 110&ndash;413 min (4 needed); each further minute $0.3&ndash;0.4 M. Ladder steps $4&ndash;10 M per 25 MW; <b>each ms of shed latency $1.2&ndash;2.7 M</b>. The checkpoint step pays back only on an islanded single-unit campus at high GPU value. Sell a ladder of MW tiers, not $/minute. <code>Track D/D3_ride_through_cost.md</code></p>
+        </div>
+        <div class="r-hrs"><b>3 h</b>W10&ndash;W11</div>
+      </div>
+
+      <div class="row">
+        <div class="cbwrap"><input type="checkbox" id="t-dint" data-c="1" data-h="3" data-plan="W11:3" aria-label="D-int complete"></div>
+        <div class="r-id">D-int</div>
+        <div>
+          <p class="r-title">Integration<span class="chip c-next">NEXT</span></p>
+          <p class="r-exit"><b>Exit:</b> the Track D results in the project map, this gate and a report section; every figure carries
+          its architecture and provenance; the regression suite still green if D0-b changed the model; and the 4 Nov commitment
+          met.</p>
+        </div>
+        <div class="r-hrs"><b>3 h</b>W11</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= DECISIONS ================= -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-id">D-1&ndash;6</span>
+      <h2>Decisions Track D starts from</h2>
+      <span class="sec-hrs">all six decided 1 Oct 2026 by Nathan</span>
+    </div>
+    <div class="tablewrap">
+      <table class="dec">
+        <thead><tr><th style="width:70px">ID</th><th>Decision, and why</th><th style="width:230px">Revisit if</th></tr></thead>
+        <tbody>
+          <tr><td><b>D-1</b><br><span class="cls k-der">was C2.1-a</span></td>
+            <td><b>Grid-forming inverter: 275 MW.</b> The smallest rating at which the 58.7 MW checkpoint holds by measurement
+            (+50 mHz against &plusmn;22 mHz ripple). 212 MW holds no GPU load; 250 MW plus an accepted shed stage drops 42.6% of the
+            checkpoint work, which defeats the product (C-P1: shut down safely). Cost over 250 MW: +25 MW of inverter and about
+            +50 MWh of cells at commodity C-rates.</td>
+            <td>D0-b shows 250 MW holds with no shed and real margin under the permitted delays; or the 20 ms shed proves unbuildable</td></tr>
+          <tr><td><b>D-2</b><br><span class="cls k-der">was C2.1-b</span></td>
+            <td><b>The post-scram shed is a direct transfer trip off the reactor trip signal, &le; 20 ms.</b> The scram is a known
+            event at t = 0; a frequency relay plus breaker is structurally too slow. Each 20 ms of latency costs ~140 MW of
+            inverter (C2.4). <b>This makes Q9 a requirement to prove (D0-c).</b></td>
+            <td>No rack-level mechanism can act in 20 ms</td></tr>
+          <tr><td><b>D-3</b></td>
+            <td><b>A lost MWh is priced as lost GPU time.</b> No energy is sold to the grid; all of it serves a tech company&rsquo;s
+            AI work. 101,376 GPUs on 250 MW &rarr; ~405 GPU-hours per facility MWh; at $2.25&ndash;10.50 per GPU-hour (2026,
+            36-month B200 commitment to GB200 on-demand) that is <b>~$900&ndash;4,250/MWh</b>, base case at the long-contract end.
+            Corrects F1&rsquo;s &ldquo;O($3,000)&rdquo;, which used chip power only. <b>NuScale&rsquo;s 17 h/yr stays accepted</b>
+            across the whole range (break-even $6,062/MWh); single-unit reactors would buy gas backup (break-even $321).</td>
+            <td>The campus model changes to selling power or leasing space; or GPU-hour prices move outside the range</td></tr>
+          <tr><td><b>D-4</b><br><span class="cls k-der">was A4-f</span></td>
+            <td><b>The 30-point CB penalty applies to every protection operation</b> &mdash; Nathan: a breaker trip is never planned.
+            Today it lands only on the 54 collapsed BWRX-300 runs, already scored 0, so <b>no published score moves</b>. It goes live
+            when the two UFLS models are reconciled (D0-b / A4-e): Natrium&rsquo;s 27 S7a runs then lose 30 each, &minus;3.0 on every
+            Natrium configuration, and NuScale&rsquo;s lead goes 1.09 &rarr; ~4.09. <b>By the same rule the post-scram transfer trip
+            is a protection operation</b>; when it is modelled it costs every surviving S7a run 30 equally, which moves no ranking.</td>
+            <td>A shed stage becomes a contracted service the customer buys (then it is a delivered product, not a failure)</td></tr>
+          <tr><td><b>D-5</b></td>
+            <td><b>The grid connection is no-export (import-only).</b> The tie exists to import during a reactor outage &mdash; the
+            F-11 credit is an import credit, so nothing in the sweep changes. Enforced by a reverse-power / minimum-import relay at
+            the point of interconnection. A non-export arrangement sidesteps the behind-the-meter netting FERC found unjust and
+            unreasonable in Dec 2025. <b>Consequence: the reactor&rsquo;s headroom earns nothing</b> (NuScale 308 vs 250 MW), so it
+            must load-follow, be absorbed, or be matched by a larger campus (D0-d).</td>
+            <td>A market rule requires or rewards export; or the interconnection study treats a non-exporting generator like an exporting one</td></tr>
+          <tr><td><b>D-6</b></td>
+            <td><b>UFLS timing follows the industry standard.</b> IEEE C37.117 &mdash; the IEEE guide for under-frequency load shedding
+            &mdash; does not prescribe a delay: it says delays are set by study and describes three to five definite-time steps
+            0.2&ndash;0.5 Hz apart. The binding limits come from NERC PRC-006 regional programs: <b>6 cycles is the usual intentional
+            delay and 30 cycles the maximum</b> (SPP; Xcel NM/TX uses 30 only on motor-heavy feeders). Generator ride-through (NERC
+            PRC-024) bounds how long the island may sit low. <b>So the campus uses definite-time steps inside that envelope, with the
+            setting chosen by D0-b</b> &mdash; not an inverse-time curve, which the standards do not call for.</td>
+            <td>ERCOT&rsquo;s own Nodal Operating Guide &sect;2.6.1 sets a tighter delay (not yet retrieved &mdash; verify before quoting)</td></tr>
+          <tr><td><b>F-10</b><br><span class="cls k-src">inherited</span></td>
+            <td><b>D1 produces two columns:</b> architecture A (base case) and C (island-first), sharing inputs where they can.</td>
+            <td>C wins in D1 on evidence &mdash; then adopt it</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= INPUTS ================= -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-id">IN</span>
+      <h2>Inputs taken from the other tracks</h2>
+      <span class="sec-hrs">frozen or measured &mdash; quote these, not older figures</span>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th style="width:260px">Input</th><th>Value</th><th style="width:150px">From</th><th style="width:110px">Class</th></tr></thead>
+        <tbody>
+          <tr><td>Campus load / racks / GPUs</td><td class="num" style="text-align:left">249.97 MW &middot; 1,408 racks &middot; 101,376 GPUs</td><td>Track A, A1.2</td><td><span class="cls k-der">derived</span></td></tr>
+          <tr><td>Design PUE / WUE</td><td class="num" style="text-align:left">1.113 &middot; 0.240 L/kWh</td><td>Track A, A1</td><td><span class="cls k-der">derived</span></td></tr>
+          <tr><td>Water, and the dry-only option</td><td class="num" style="text-align:left">313 acre-ft/yr; dry-only +7.3 MW, +54,030 MWh/yr</td><td>Track A, FAIL 2</td><td><span class="cls k-der">derived</span></td></tr>
+          <tr><td>Grid-forming inverter ladder</td><td class="num" style="text-align:left">212 floor &middot; 250 &middot; <b>275 chosen</b> &middot; 300 MW</td><td>Track C, C2.4</td><td><span class="cls k-msr">measured</span></td></tr>
+          <tr><td>Cells that come with the power</td><td class="num" style="text-align:left">0.125&ndash;0.5 C commodity &rarr; ~600 MWh for 300 MW</td><td>Track C, C3</td><td><span class="cls k-src">sourced</span></td></tr>
+          <tr><td>Energy the transient actually uses</td><td class="num" style="text-align:left">0.543 MWh fleet; 13.16 / 8.26 MWh to a safe state</td><td>Track C, C3</td><td><span class="cls k-msr">measured</span></td></tr>
+          <tr><td>Fast layer</td><td class="num" style="text-align:left">flywheel-only, 42.5 MW</td><td>trade study</td><td><span class="cls k-msr">measured</span></td></tr>
+          <tr><td>Availability target</td><td class="num" style="text-align:left">99.0% generation = 88 dark h/yr</td><td>Track F, F-7</td><td><span class="cls k-asm">policy</span></td></tr>
+          <tr><td>Gap to target, islanded</td><td class="num" style="text-align:left">NuScale 17 h/yr &middot; BWRX-300 / Natrium 377 h/yr</td><td>Track F, F1</td><td><span class="cls k-der">derived</span></td></tr>
+          <tr><td>Gas backup</td><td class="num" style="text-align:left">$836&ndash;1,427/kW ($1,100 central) &middot; $7.00/kW-yr &middot; 8.93 MMBtu/MWh &middot; $4.90/MMBtu</td><td>Track F, F1 (EIA)</td><td><span class="cls k-src">sourced</span></td></tr>
+          <tr><td>Second reactor</td><td class="num" style="text-align:left">~$1 bn (TerraPower public figure); dominated by backup at every value</td><td>Track F, F1</td><td><span class="cls k-src">sourced</span></td></tr>
+          <tr><td>Grid tie credit in S7b</td><td class="num" style="text-align:left">ERCOT c = 0.9956 (PJM-interim 0.9077)</td><td>Track F, F-11</td><td><span class="cls k-asm">policy</span></td></tr>
+          <tr><td>Time to power</td><td class="num" style="text-align:left">nuclear path 83 / 83 / 100 mo (NuScale / BWRX-300 / Natrium)</td><td>Track F, F3</td><td><span class="cls k-src">sourced</span></td></tr>
+          <tr><td>Islanding penalty (score)</td><td class="num" style="text-align:left">&minus;4.77 mean; Natrium &minus;9.01</td><td>Track F, F6</td><td><span class="cls k-msr">measured</span></td></tr>
+          <tr><td>Value of lost GPU time</td><td class="num" style="text-align:left">~405 GPU-h per MWh &middot; $900&ndash;4,250/MWh</td><td>Track D, D-3</td><td><span class="cls k-der">derived</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= OPEN ================= -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-id">OPEN</span>
+      <h2>Still open, and what Track D does with each</h2>
+    </div>
+    <div class="panels">
+      <div class="panel flag">
+        <h3>Owed to D before it can finish</h3>
+        <p class="cap">inputs</p>
+        <ul>
+          <li><b>How often does the S6 training-to-inference transition happen?</b> It sets the T6 loss-of-life operating cost (D2-c).</li>
+          <li><b>Can anything shed 25 MW in 20 ms?</b> D0-c.</li>
+          <li><b>What are ERCOT&rsquo;s exact UFLS delay rules for a large load?</b> D-6 verify.</li>
+          <li><b>What does a non-exporting generator need from ERCOT and PJM?</b> D0-d.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Carried, and stated in every D figure</h3>
+        <p class="cap">known optimism</p>
+        <ul>
+          <li><b>Repair-limited outages (days to weeks) are in no layer of the model</b>, so every availability figure is optimistic by an unquantified margin.</li>
+          <li><b>No NuScale plant has been built</b> &mdash; its construction duration and $/kW cannot be sourced from experience.</li>
+          <li><b>Natrium needs HALEU fuel</b> &mdash; 24 of its 100 months, and a supply risk no model carries.</li>
+          <li><b>PJM&rsquo;s co-location terms</b> are still in FERC&rsquo;s paper hearing.</li>
+        </ul>
+      </div>
+      <div class="panel hyp">
+        <h3>Portfolio deliverable</h3>
+        <p class="cap">what to show an employer</p>
+        <p><b>A two-architecture CAPEX and LCOE model with every input tagged by provenance</b>, a tornado naming what dominates the
+        uncertainty, and a $/minute-of-ride-through curve tied to measured inverter physics. That is the piece that turns a
+        simulation project into a commercial argument, and it is the question a data-center developer actually asks.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <b>Rev C</b> &middot; 1 Oct 2026 &mdash; D0-c through D3 done in one working session: research (5 sourced notes), the economics model and workbook, an independent review whose six fixes were applied before publishing. Six decisions are now Nathan&rsquo;s (decision log, &ldquo;Open for Nathan&rdquo;). D-int is next: the report section and the 4 Nov commitment. Your own checkbox state is kept; tick what you agree is closed.<br>
+    <b>Rev B</b> &middot; 1 Oct 2026 &mdash; D0-b closed: 250 MW holds only with a &ge; 13.5-cycle delay; designed to the 6-cycle
+    worst case, so D-1 stays 275 MW. A4-e done: the D-4 penalty is live (NuScale&rsquo;s lead 4.09). D0-c is next. Your own checkbox
+    state is kept; tick D0-b yourself if you agree it is closed.<br>
+    Track D gate &middot; <b>Rev A</b> &middot; 1 Oct 2026 &mdash; created the day Nathan fixed Track D&rsquo;s inputs: 275 MW inverter,
+    20 ms transfer trip, lost energy priced as GPU time, every protection operation penalised, a no-export grid connection, and
+    UFLS timing to the industry envelope. Fourteen sub-steps, budget derived from the rows. <b>Budget hours are projections; actual
+    hours are whatever is in the log in &sect;T</b> &mdash; the first track on this project with a time log. The sub-step count, the
+    budget total, the weekly plan and the progress bar are all derived from the rows in the page, not typed in. Updated after every
+    decision point, alongside the Track D workbench tab in the project map.
+    <button class="reset" id="reset" type="button">Reset checkboxes</button>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var KEY = 'trackD_gate_v1';
+  // Closed against their exit criteria:
+  //   t-d0a  D0-a -- the six input decisions, 1 Oct
+  var SEED = ['t-d0a','t-d0b','t-d0c','t-d0d','t-d1a','t-d1b','t-d1c','t-d1d','t-d2a','t-d2b','t-d2c','t-d2d','t-d3a'];
+
+  var W1 = new Date(2026, 7, 24);          // Mon 24 Aug 2026 = start of week 1
+  var MILESTONE = new Date(2026, 10, 4);   // Wed 4 Nov 2026
+  var CAP_FLOOR = 10;                      // stated capacity 10-15 h/week
+
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('input[type=checkbox][data-c]'));
+  var rows = boxes.map(function(b){
+    var plan = {};
+    (b.dataset.plan || '').split(',').forEach(function(p){
+      var kv = p.split(':'); if(kv.length === 2) plan[parseInt(kv[0].slice(1), 10)] = parseFloat(kv[1]);
+    });
+    return {box: b, id: b.closest('.row').querySelector('.r-id').textContent.trim(), h: parseFloat(b.dataset.h), plan: plan};
+  });
+  var TOTAL = rows.reduce(function(a, r){ return a + r.h; }, 0);
+  var WEEKS = {};
+  rows.forEach(function(r){ Object.keys(r.plan).forEach(function(w){ WEEKS[w] = (WEEKS[w] || 0) + r.plan[w]; }); });
+  var wkNums = Object.keys(WEEKS).map(Number).sort(function(a, b){ return a - b; });
+
+  function fmt(x){ return (Math.round(x * 100) / 100).toString(); }
+  function weekOf(d){ return Math.floor((d - W1) / (7 * 86400000)) + 1; }
+  function wkStart(n){ return new Date(W1.getTime() + (n - 1) * 7 * 86400000); }
+  function shortDate(d){ return d.toLocaleDateString('en-US', {day:'numeric', month:'short'}); }
+  function parseISO(s){ var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
+  function iso(d){ return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  var today = new Date(); today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  var THIS_WK = weekOf(today);
+
+  document.getElementById('btotal').textContent = fmt(TOTAL) + ' h';
+  document.getElementById('s-hrs').textContent = fmt(TOTAL) + ' h budget · ' + rows.length + ' sub-steps · W' + wkNums[0] + '–W' + wkNums[wkNums.length - 1];
+  var dd = Math.round((MILESTONE - today) / 86400000);
+  document.getElementById('days').textContent = dd > 0 ? dd : (dd === 0 ? 'today' : 'past');
+
+  /* ---------- checkboxes (per-viewer, like the A/C/F gates) ---------- */
+  function load(){
+    var st = null;
+    try{ var raw = localStorage.getItem(KEY); if(raw) st = JSON.parse(raw); }catch(e){}
+    if(st){ boxes.forEach(function(b){ b.checked = !!st[b.id]; }); }
+    else { SEED.forEach(function(id){ var el = document.getElementById(id); if(el) el.checked = true; }); }
+  }
+  function save(){
+    try{ var st = {}; boxes.forEach(function(b){ if(b.checked) st[b.id] = 1; }); localStorage.setItem(KEY, JSON.stringify(st)); }catch(e){}
+  }
+  function renderProgress(){
+    var done = 0, n = 0;
+    rows.forEach(function(r){
+      r.box.closest('.row').classList.toggle('is-done', r.box.checked);
+      if(r.box.checked){ done += r.h; n++; }
+    });
+    var pct = TOTAL ? done / TOTAL * 100 : 0;
+    document.getElementById('pbar').style.width = pct.toFixed(1) + '%';
+    document.getElementById('pnum').textContent = fmt(done) + ' of ' + fmt(TOTAL) + ' h · ' + Math.round(pct) + '%';
+    document.getElementById('scount').textContent = n + ' of ' + rows.length;
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', function(){ save(); renderProgress(); }); });
+  document.getElementById('reset').addEventListener('click', function(){
+    try{ localStorage.removeItem(KEY); }catch(e){}
+    boxes.forEach(function(b){ b.checked = false; });
+    SEED.forEach(function(id){ var el = document.getElementById(id); if(el) el.checked = true; });
+    save(); renderProgress();
+  });
+
+  /* ---------- time log ---------- */
+  var entries = [];          // {key, date, hours, step, note}
+  var db = null, coll = null, mode = 'connecting';
+  var LKEY = 'trackD_timelog_local_v1';
+
+  var sel = document.getElementById('t-step');
+  rows.forEach(function(r){ var o = document.createElement('option'); o.value = r.id; o.textContent = r.id; sel.appendChild(o); });
+  var o2 = document.createElement('option'); o2.value = 'other'; o2.textContent = 'other Track D'; sel.appendChild(o2);
+  document.getElementById('t-date').value = iso(today);
+
+  function esc(s){ var d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML; }
+
+  function renderTime(){
+    var logged = {}, byStep = {};
+    entries.forEach(function(e){
+      var w = weekOf(parseISO(e.date));
+      logged[w] = (logged[w] || 0) + e.hours;
+      byStep[e.step] = (byStep[e.step] || 0) + e.hours;
+    });
+    var total = entries.reduce(function(a, e){ return a + e.hours; }, 0);
+    document.getElementById('t-head').textContent = fmt(total) + ' h logged of ' + fmt(TOTAL) + ' h budget';
+
+    // this week + pace
+    var ws = wkStart(THIS_WK), we = new Date(ws.getTime() + 6 * 86400000);
+    document.getElementById('t-wk').textContent = 'Week ' + THIS_WK + ' · ' + shortDate(ws) + ' – ' + shortDate(we);
+    document.getElementById('t-wplan').textContent = fmt(WEEKS[THIS_WK] || 0) + ' h';
+    document.getElementById('t-wlog').textContent = fmt(logged[THIS_WK] || 0) + ' h';
+    var dayIdx = Math.min(7, Math.max(1, Math.floor((today - ws) / 86400000) + 1));   // days of this week elapsed, today included
+    var planTo = 0; wkNums.forEach(function(w){ if(w < THIS_WK) planTo += WEEKS[w]; else if(w === THIS_WK) planTo += WEEKS[w] * dayIdx / 7; });
+    var logTo = 0; Object.keys(logged).forEach(function(w){ if(+w <= THIS_WK) logTo += logged[w]; });
+    var diff = logTo - planTo;
+    var pe = document.getElementById('t-pace');
+    var ad = Math.round(Math.abs(diff) * 10) / 10; pe.textContent = (ad === 0 ? '' : diff > 0 ? '+' : '−') + ad + ' h';
+    pe.className = diff > 0.01 ? 'ahead' : diff < -0.01 ? 'behind' : 'even';
+    document.getElementById('t-pacenote').textContent = fmt(logTo) + ' h logged against ' + (Math.round(planTo * 10) / 10) + ' h planned to date (week ' + THIS_WK + ' counted ' + dayIdx + ' of 7 days)' + (diff < -0.01 ? ' — behind plan.' : diff > 0.01 ? ' — ahead of plan.' : ' — on plan.');
+
+    // chart
+    var weeks = wkNums.slice();
+    Object.keys(logged).forEach(function(w){ w = +w; if(weeks.indexOf(w) < 0) weeks.push(w); });
+    weeks.sort(function(a, b){ return a - b; });
+    var maxV = CAP_FLOOR + 2;
+    weeks.forEach(function(w){ maxV = Math.max(maxV, WEEKS[w] || 0, logged[w] || 0); });
+    maxV = Math.ceil(maxV / 2) * 2;
+    var W = 460, H = 200, L = 30, R = 8, T = 12, B = 34;
+    var bw = (W - L - R) / weeks.length;
+    var y = function(v){ return T + (H - T - B) * (1 - v / maxV); };
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Hours by week">';
+    for(var g = 0; g <= maxV; g += Math.max(2, Math.round(maxV / 4 / 2) * 2)){
+      s += '<line class="grid" x1="' + L + '" x2="' + (W - R) + '" y1="' + y(g) + '" y2="' + y(g) + '"/>';
+      s += '<text class="wk-t" x="' + (L - 6) + '" y="' + (y(g) + 3.5) + '" text-anchor="end">' + g + '</text>';
+    }
+    weeks.forEach(function(w, i){
+      var x = L + i * bw, cx = x + bw / 2, pw = bw * 0.56;
+      if(w === THIS_WK) s += '<rect class="wk-now" x="' + (x + 1) + '" y="' + T + '" width="' + (bw - 2) + '" height="' + (H - T - B) + '"/>';
+      var lv = logged[w] || 0, pv = WEEKS[w] || 0;
+      if(lv > 0) s += '<rect class="wk-log" x="' + (cx - pw / 2) + '" y="' + y(lv) + '" width="' + pw + '" height="' + (y(0) - y(lv)) + '"/>';
+      if(pv > 0) s += '<rect class="wk-plan" x="' + (cx - pw / 2) + '" y="' + y(pv) + '" width="' + pw + '" height="' + (y(0) - y(pv)) + '"/>';
+      if(pv > 0) s += '<text class="wk-t" x="' + cx + '" y="' + (y(Math.max(pv, lv)) - 4) + '" text-anchor="middle">' + fmt(pv) + '</text>';
+      s += '<text class="wk-tb" x="' + cx + '" y="' + (H - B + 15) + '" text-anchor="middle">W' + w + '</text>';
+      s += '<text class="wk-t" x="' + cx + '" y="' + (H - B + 28) + '" text-anchor="middle">' + shortDate(wkStart(w)) + '</text>';
+    });
+    s += '<line class="wk-cap" x1="' + L + '" x2="' + (W - R) + '" y1="' + y(CAP_FLOOR) + '" y2="' + y(CAP_FLOOR) + '"/>';
+    s += '</svg>';
+    document.getElementById('t-chart').innerHTML = s;
+
+    // per-step table
+    var tb = document.querySelector('#t-table tbody'); var html = '';
+    rows.forEach(function(r){
+      var lg = byStep[r.id] || 0, pct = r.h ? Math.min(100, lg / r.h * 100) : 0;
+      var sched = Object.keys(r.plan).map(function(w){ return 'W' + w + ' ' + fmt(r.plan[w]) + ' h'; }).join(' · ');
+      html += '<tr><td><b>' + esc(r.id) + '</b></td><td>' + sched + (r.box.checked ? ' <span class="chip c-done">closed</span>' : '') + '</td><td class="num">' + fmt(r.h) + ' h</td><td class="num">' + fmt(lg) + ' h</td><td><div class="meter"><i class="' + (lg > r.h ? 'over' : '') + '" style="width:' + pct.toFixed(0) + '%"></i></div></td></tr>';
+    });
+    if(byStep.other) html += '<tr><td><b>other</b></td><td>not tied to a sub-step</td><td class="num">—</td><td class="num">' + fmt(byStep.other) + ' h</td><td></td></tr>';
+    html += '<tr class="rowtot"><td>Total</td><td></td><td class="num">' + fmt(TOTAL) + ' h</td><td class="num">' + fmt(total) + ' h</td><td></td></tr>';
+    tb.innerHTML = html;
+
+    // list
+    var list = document.getElementById('t-list');
+    if(!entries.length){
+      list.innerHTML = '<div class="logempty">No sessions logged yet. Add the first one above &mdash; the weekly chart, the pace figure and the per-sub-step meters all fill from this log.</div>';
+    } else {
+      var sorted = entries.slice().sort(function(a, b){ return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+      list.innerHTML = sorted.map(function(e){
+        return '<div class="logrow"><span class="d">' + esc(e.date) + '</span><span class="h">' + fmt(e.hours) + ' h</span><span class="s">' + esc(e.step) + '</span><span class="n">' + esc(e.note) + '</span><button type="button" data-k="' + esc(e.key) + '" aria-label="Delete this entry" title="Delete">&times;</button></div>';
+      }).join('');
+    }
+  }
+
+  function setStore(text, warn){ var el = document.getElementById('t-store'); el.textContent = text; el.className = 'cap' + (warn ? ' warn' : ''); }
+  function msg(text, warn){ var el = document.getElementById('t-msg'); el.textContent = text || ''; el.className = 'lognote' + (warn ? ' warn' : ''); }
+
+  function useLocal(reason){
+    mode = 'local';
+    try{ entries = JSON.parse(localStorage.getItem(LKEY) || '[]'); }catch(e){ entries = []; }
+    setStore('saved in this browser only — ' + reason, true);
+    renderTime();
+  }
+  function saveLocal(){ try{ localStorage.setItem(LKEY, JSON.stringify(entries)); }catch(e){ msg('This browser would not save the entry.', true); } }
+
+  document.getElementById('t-form').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var date = document.getElementById('t-date').value;
+    var hours = parseFloat(document.getElementById('t-hours').value);
+    var step = sel.value;
+    var note = document.getElementById('t-note').value.trim().slice(0, 200);
+    if(!date || !(hours > 0) || hours > 16){ msg('Enter a date and between 0.25 and 16 hours.', true); return; }
+    var btn = document.getElementById('t-add'); btn.disabled = true;
+    var body = {date: date, hours: hours, step: step, note: note, createdAt: new Date().toISOString()};
+    if(mode === 'db'){
+      coll.add(body).then(function(){
+        msg('Logged ' + fmt(hours) + ' h on ' + step + '.');
+        document.getElementById('t-hours').value = ''; document.getElementById('t-note').value = '';
+      }).catch(function(e){
+        msg(e && e.code === 'quota_exceeded' ? 'The log is full — delete old entries to add new ones.' : 'Could not save this entry. You may only have view access to this page.', true);
+      }).then(function(){ btn.disabled = false; });
+    } else {
+      body.key = 'l' + Date.now();
+      entries.push(body); saveLocal(); renderTime();
+      msg('Logged ' + fmt(hours) + ' h on ' + step + ' (this browser only).');
+      document.getElementById('t-hours').value = ''; document.getElementById('t-note').value = '';
+      btn.disabled = false;
+    }
+  });
+
+  document.getElementById('t-list').addEventListener('click', function(ev){
+    var b = ev.target.closest('button[data-k]'); if(!b) return;
+    var k = b.getAttribute('data-k');
+    if(b.dataset.armed !== '1'){ b.dataset.armed = '1'; b.textContent = 'delete?'; b.style.fontSize = '11px'; setTimeout(function(){ if(b.isConnected){ b.dataset.armed = ''; b.innerHTML = '&times;'; b.style.fontSize = ''; } }, 3000); return; }
+    if(mode === 'db'){
+      coll.doc(k).delete().catch(function(){ msg('Could not delete that entry.', true); });
+    } else {
+      entries = entries.filter(function(e){ return e.key !== k; }); saveLocal(); renderTime();
+    }
+  });
+
+  load();
+  renderProgress();
+  renderTime();
+
+  if(window.claude && typeof window.claude.use === 'function'){
+    window.claude.use('db').then(function(d){
+      if(!d){ useLocal('open this page signed in on claude.ai to keep the log with the artifact.'); return; }
+      db = d; coll = db.collection('timelog'); mode = 'db';
+      setStore('kept with this artifact · syncs across your devices');
+      coll.orderBy('date', 'desc').limit(500).onSnapshot(function(snap){
+        entries = snap.docs.map(function(doc){
+          var x = doc.data() || {};
+          return {key: doc.id, date: String(x.date || ''), hours: Number(x.hours) || 0, step: String(x.step || 'other'), note: String(x.note || '')};
+        }).filter(function(e){ return /^\d{4}-\d{2}-\d{2}$/.test(e.date); });
+        renderTime();
+      }, function(){ useLocal('the shared log stopped responding.'); });
+    }).catch(function(){ useLocal('the shared log is unavailable here.'); });
+  } else {
+    useLocal('this copy is not running inside claude.ai.');
+  }
+})();
+</script>

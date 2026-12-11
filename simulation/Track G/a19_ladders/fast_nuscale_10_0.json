@@ -1,0 +1,147 @@
+{
+ "nuscale|10|S1|0|0": {
+  "smr": "nuscale",
+  "halls": 10,
+  "scen": "S1",
+  "gfm_mw": 0.0,
+  "fast_mw": 0.0,
+  "load_mw": 133.53,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "fail",
+  "passed": false,
+  "relay_events": [
+   "UFLS_S1"
+  ],
+  "of_margin_hz": -0.6256,
+  "shed_mw": 13.35,
+  "f_min_island": 58.8323,
+  "margin_mhz": -467.7,
+  "f_max_rotor": 61.2256,
+  "vmin": 0.9519,
+  "secs": 172.9
+ },
+ "nuscale|10|S1|0|25": {
+  "smr": "nuscale",
+  "halls": 10,
+  "scen": "S1",
+  "gfm_mw": 0.0,
+  "fast_mw": 25.0,
+  "load_mw": 133.53,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "fail",
+  "passed": false,
+  "relay_events": [
+   "UFLS_S1"
+  ],
+  "of_margin_hz": -0.6228,
+  "shed_mw": 13.35,
+  "f_min_island": 58.8855,
+  "margin_mhz": -414.5,
+  "f_max_rotor": 61.2228,
+  "vmin": 0.9544,
+  "secs": 451.0
+ },
+ "nuscale|10|S1|0|50": {
+  "smr": "nuscale",
+  "halls": 10,
+  "scen": "S1",
+  "gfm_mw": 0.0,
+  "fast_mw": 50.0,
+  "load_mw": 133.53,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "fail",
+  "passed": false,
+  "relay_events": [
+   "UFLS_S1"
+  ],
+  "of_margin_hz": -0.6061,
+  "shed_mw": 13.35,
+  "f_min_island": 58.8762,
+  "margin_mhz": -423.8,
+  "f_max_rotor": 61.2061,
+  "vmin": 0.956,
+  "secs": 442.6
+ },
+ "nuscale|10|S1|0|75": {
+  "smr": "nuscale",
+  "halls": 10,
+  "scen": "S1",
+  "gfm_mw": 0.0,
+  "fast_mw": 75.0,
+  "load_mw": 133.53,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "fail",
+  "passed": false,
+  "relay_events": [
+   "UFLS_S1"
+  ],
+  "of_margin_hz": -0.6455,
+  "shed_mw": 13.35,
+  "f_min_island": 58.8462,
+  "margin_mhz": -453.8,
+  "f_max_rotor": 61.2455,
+  "vmin": 0.9574,
+  "secs": 403.8
+ },
+ "nuscale|10|S1|0|100": {
+  "smr": "nuscale",
+  "halls": 10,
+  "scen": "S1",
+  "gfm_mw": 0.0,
+  "fast_mw": 100.0,
+  "load_mw": 133.53,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "fail",
+  "passed": false,
+  "relay_events": [
+   "UFLS_S1"
+  ],
+  "of_margin_hz": -0.6928,
+  "shed_mw": 13.35,
+  "f_min_island": 58.8316,
+  "margin_mhz": -468.4,
+  "f_max_rotor": 61.2928,
+  "vmin": 0.9585,
+  "secs": 457.9
+ },
+ "nuscale|10|S1|0|150": {
+  "smr": "nuscale",
+  "halls": 10,
+  "scen": "S1",
+  "gfm_mw": 0.0,
+  "fast_mw": 150.0,
+  "load_mw": 133.53,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "fail",
+  "passed": false,
+  "relay_events": [
+   "UFLS_S1"
+  ],
+  "of_margin_hz": -0.7276,
+  "shed_mw": 13.35,
+  "f_min_island": 58.8004,
+  "margin_mhz": -499.6,
+  "f_max_rotor": 61.3276,
+  "vmin": 0.9595,
+  "secs": 460.2
+ },
+ "nuscale|10|S6|0|0": {
+  "smr": "nuscale",
+  "halls": 10,
+  "scen": "S6",
+  "gfm_mw": 0.0,
+  "fast_mw": 0.0,
+  "load_mw": 296.61,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "pass",
+  "passed": true,
+  "relay_events": [],
+  "of_margin_hz": -0.1016,
+  "shed_mw": 0,
+  "f_min_island": 59.3303,
+  "margin_mhz": 30.3,
+  "f_max_rotor": 60.7016,
+  "vmin": 0.8602,
+  "secs": 33.1
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "bwrx300|6": 200,
+ "bwrx300|7": 250,
+ "bwrx300|8": 275,
+ "bwrx300|9": 300,
+ "bwrx300|10": 350,
+ "bwrx300|11": 300,
+ "natrium|6": 200,
+ "natrium|7": 250,
+ "natrium|8": 275,
+ "natrium|9": 300,
+ "natrium|10": 350,
+ "natrium|11": 375,
+ "nuscale|6": 25,
+ "nuscale|7": 50,
+ "nuscale|8": 50,
+ "nuscale|9": 75,
+ "nuscale|10": 100,
+ "nuscale|11": 125
+}

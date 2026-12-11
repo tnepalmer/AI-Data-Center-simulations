@@ -1,0 +1,16 @@
+{
+ "n": 567,
+ "moved_plus30_S7a": 54,
+ "other_changes": 0,
+ "other": [],
+ "moved_by_reactor": {
+  "NuScale": 27,
+  "Natrium": 27,
+  "BWRX": 0
+ },
+ "verdicts_S7a_new": {
+  "PASS": 0,
+  "DEGRADED": 54,
+  "FAIL": 27
+ }
+}

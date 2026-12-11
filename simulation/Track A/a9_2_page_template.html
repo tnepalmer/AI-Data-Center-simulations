@@ -1,0 +1,483 @@
+<title>Campus Plot Plans A9.2</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  /* Drawing-sheet layout: controls, one to-scale sheet with a title block, then findings and schedules. */
+  :root{
+    color-scheme: light;
+    --bg:#f2f1ec; --sheet:#ffffff; --sheet2:#f8f8f5;
+    --ink:#15181d; --ink2:#586271; --ink3:#8b939e; --rule:#c7cad0; --rule2:#e2e4e7;
+    --smr:#b4530d; --bess:#15803d; --gpu:#6d28d9; --relay:#b3201c;
+    --acc:#0e6f82; --tes:#96620a; --grid:#5d6773; --load:#1d4ed8; --gas:#be185d;
+    --on:#15181d; --on-ink:#ffffff;
+    --f-disp:"Archivo Narrow","Arial Narrow",sans-serif;
+    --f-body:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,sans-serif;
+    --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      color-scheme: dark;
+      --bg:#0d1014; --sheet:#141922; --sheet2:#1a202a;
+      --ink:#e6edf3; --ink2:#9aa7b6; --ink3:#6b7889; --rule:#2c3543; --rule2:#212936;
+      --smr:#f0883e; --bess:#3fb950; --gpu:#a371f7; --relay:#f85149;
+      --acc:#39d0d8; --tes:#d29922; --grid:#8b949e; --load:#58a6ff; --gas:#f778ba;
+      --on:#e6edf3; --on-ink:#0d1014;
+    }
+  }
+  :root[data-theme="dark"]{
+    color-scheme: dark;
+    --bg:#0d1014; --sheet:#141922; --sheet2:#1a202a;
+    --ink:#e6edf3; --ink2:#9aa7b6; --ink3:#6b7889; --rule:#2c3543; --rule2:#212936;
+    --smr:#f0883e; --bess:#3fb950; --gpu:#a371f7; --relay:#f85149;
+    --acc:#39d0d8; --tes:#d29922; --grid:#8b949e; --load:#58a6ff; --gas:#f778ba;
+    --on:#e6edf3; --on-ink:#0d1014;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding-block:26px 64px;
+    padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+  h1{font:600 26px/1.15 var(--f-disp);letter-spacing:.01em;margin:0 0 4px;text-wrap:balance}
+  h2{font:600 13px/1.3 var(--f-disp);letter-spacing:.11em;text-transform:uppercase;color:var(--ink2);
+     margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+  h3{font:600 14px/1.3 var(--f-body);margin:0 0 6px;text-wrap:balance}
+  p{margin:0 0 12px;max-width:74ch}
+  .lede{color:var(--ink2);font-size:14.5px;max-width:80ch}
+  .eyebrow{font:600 11px/1 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);margin:0 0 10px}
+  b,strong{font-weight:600}
+  code{font:500 12.5px var(--f-mono);background:var(--sheet2);padding:1px 5px;border-radius:3px;border:1px solid var(--rule2)}
+
+  /* ---------- selectors ---------- */
+  .pick{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:flex-end;margin:20px 0 0}
+  .grp{display:flex;flex-direction:column;gap:5px;min-width:0}
+  .grp>span{font:600 10px/1 var(--f-mono);letter-spacing:.13em;text-transform:uppercase;color:var(--ink3)}
+  .seg{display:flex;flex-wrap:wrap;border:1px solid var(--rule);border-radius:3px;overflow:hidden;background:var(--sheet)}
+  .seg button{font:500 13px/1 var(--f-body);color:var(--ink2);background:none;border:0;border-right:1px solid var(--rule2);
+    padding:9px 13px;cursor:pointer;font-variant-numeric:tabular-nums}
+  .seg button:last-child{border-right:0}
+  .seg button:hover{color:var(--ink);background:var(--sheet2)}
+  .seg button[aria-pressed="true"]{background:var(--on);color:var(--on-ink)}
+  .seg button:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+  .seg button small{font:500 10.5px var(--f-mono);opacity:.7;margin-left:4px}
+
+  /* ---------- the sheet ---------- */
+  .sheet{background:var(--sheet);border:1px solid var(--rule);border-radius:3px;padding:14px;margin:14px 0 0}
+  .svgwrap{overflow-x:auto}
+  .svgwrap svg{display:block;width:100%;min-width:520px;height:auto}
+  .tblock{display:grid;grid-template-columns:1fr auto;gap:12px 24px;align-items:end;border-top:2px solid var(--ink);margin-top:10px;padding-top:9px}
+  .tb-l{display:flex;flex-wrap:wrap;gap:4px 22px}
+  .tb-i{min-width:92px}
+  .tb-i span{display:block;font:500 9.5px/1.4 var(--f-mono);letter-spacing:.11em;text-transform:uppercase;color:var(--ink3)}
+  .tb-i b{font:600 13px/1.35 var(--f-mono);color:var(--ink);font-variant-numeric:tabular-nums}
+  .tb-r{font:600 15px/1.2 var(--f-disp);letter-spacing:.06em;text-align:right;color:var(--ink)}
+  .tb-r em{display:block;font:500 10px/1.5 var(--f-mono);letter-spacing:.1em;font-style:normal;color:var(--ink3)}
+  .keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:6px 22px;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--rule2)}
+  .k{display:grid;grid-template-columns:22px 1fr;gap:9px;align-items:start;font-size:12.5px;color:var(--ink2);min-width:0}
+  .k i{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font:600 10.5px/1 var(--f-mono);font-style:normal;color:var(--sheet)}
+  .k b{color:var(--ink);font-weight:500}
+  figcaption{font-size:12.5px;color:var(--ink2);margin-top:10px;max-width:84ch}
+  .verdict{display:inline-block;font:600 10px/1.5 var(--f-mono);letter-spacing:.08em;padding:1px 6px;border-radius:2px;text-transform:uppercase;vertical-align:1px}
+  .v-epz{background:color-mix(in srgb,var(--relay) 15%,transparent);color:var(--relay)}
+  .v-lay{background:color-mix(in srgb,var(--smr) 17%,transparent);color:var(--smr)}
+
+  /* ---------- findings ---------- */
+  .finds{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
+  .find{background:var(--sheet);border:1px solid var(--rule);border-radius:3px;padding:15px 17px;min-width:0}
+  .find.key{border-left:3px solid var(--relay)} .find.two{border-left:3px solid var(--smr)}
+  .find.three{border-left:3px solid var(--bess)} .find.four{border-left:3px solid var(--gas)} .find.five{border-left:3px solid var(--acc)}
+  .big{font:600 25px/1.05 var(--f-mono);letter-spacing:-.02em;display:block;margin-bottom:6px;font-variant-numeric:tabular-nums}
+  .find p{font-size:13px;color:var(--ink2);margin:7px 0 0;max-width:none}
+  .find .cap{font:500 10px/1.4 var(--f-mono);letter-spacing:.11em;text-transform:uppercase;color:var(--ink3);display:block;margin-bottom:8px}
+
+  /* ---------- tables ---------- */
+  .scroll{overflow-x:auto;border:1px solid var(--rule);border-radius:3px;background:var(--sheet)}
+  table{border-collapse:collapse;width:100%;font-size:13px;min-width:560px}
+  th,td{text-align:left;padding:7px 12px;border-bottom:1px solid var(--rule2);vertical-align:top}
+  th{font:600 10px/1.3 var(--f-mono);letter-spacing:.11em;text-transform:uppercase;color:var(--ink3);background:var(--sheet2);white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  td.n{font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:500}
+  #cmp{min-width:1060px}
+  #cmp tbody tr{cursor:pointer}
+  #cmp tbody tr:hover td{background:var(--sheet2)}
+  #cmp tbody tr.sel td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
+  #cmp tbody tr.grpstart td{border-top:2px solid var(--rule)}
+  .tag{display:inline-block;font:600 9.5px/1.5 var(--f-mono);letter-spacing:.08em;padding:1px 6px;border-radius:2px;text-transform:uppercase}
+  .t-src{background:color-mix(in srgb,var(--bess) 17%,transparent);color:var(--bess)}
+  .t-prj{background:color-mix(in srgb,var(--load) 17%,transparent);color:var(--load)}
+  .t-der{background:color-mix(in srgb,var(--acc) 17%,transparent);color:var(--acc)}
+  .t-asm{background:color-mix(in srgb,var(--tes) 20%,transparent);color:var(--tes)}
+  .t-bad{background:color-mix(in srgb,var(--relay) 17%,transparent);color:var(--relay)}
+  .note{font-size:13px;color:var(--ink2);border-left:2px solid var(--rule);padding:2px 0 2px 13px;margin:0 0 12px;max-width:80ch}
+  .two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+  .two-col>div{min-width:0}
+  @media (max-width:560px){ h1{font-size:22px} .tblock{grid-template-columns:1fr} .tb-r{text-align:left} }
+  @media (prefers-reduced-motion:no-preference){ .seg button{transition:background .12s,color .12s} }
+</style>
+
+<div class="wrap">
+  <p class="eyebrow">ECE 488 &middot; Drawing A9.2 &middot; Rev B &middot; supersedes A9.1 Rev A</p>
+  <h1>Campus Plot Plans &mdash; every simulated case</h1>
+  <p class="lede">One to-scale plot plan for each reactor, campus size and architecture the project has simulated:
+  36 sheets from one layout model. The halls are A9.1's, the storage yard is the Track&nbsp;G grid-forming design for
+  that exact case, and the islanded architecture adds the on-site generation Track&nbsp;F and D require. The model
+  reproduces A9.1 Rev A when given A9.1's inputs (__A91_PASS__ checks).</p>
+
+  <div class="pick" role="group" aria-label="Choose the case">
+    <div class="grp"><span>Reactor</span><div class="seg" id="pR"></div></div>
+    <div class="grp"><span>Campus size</span><div class="seg" id="pH"></div></div>
+    <div class="grp"><span>Architecture</span><div class="seg" id="pA"></div></div>
+  </div>
+
+  <div class="sheet">
+    <figure style="margin:0">
+      <div class="svgwrap"><svg id="plan" role="img" xmlns="http://www.w3.org/2000/svg"></svg></div>
+      <div class="tblock">
+        <div class="tb-l" id="tb"></div>
+        <div class="tb-r" id="tbr"></div>
+      </div>
+      <div class="keys" id="keys"></div>
+      <figcaption id="cap"></figcaption>
+    </figure>
+  </div>
+
+  <h2>This case</h2>
+  <div class="scroll"><table id="sched"></table></div>
+
+  <h2>What the 36 layouts turned up</h2>
+  <div class="finds">
+<!--__FINDS__-->
+  </div>
+
+  <h2>Every case</h2>
+  <p class="note">Select a row to draw it. <span class="verdict v-epz">EPZ</span> means the site is the square that holds the
+  EPZ circle; <span class="verdict v-lay">layout</span> means the equipment needs more than that under this placement rule.
+  The storage is the best-scoring grid-forming design in the Track&nbsp;G sweep for that case, shown with its sweep score
+  and the scenarios it still fails.</p>
+  <div class="scroll"><table id="cmp"></table></div>
+
+  <h2>How sensitive the land is to the EPZ radius</h2>
+  <div class="two-col">
+    <div><p class="note">The EPZ distance is set by each design's dose analysis at a real site. NuScale's 300&nbsp;m is the
+    reference point in its approved methodology; BWRX-300 and Natrium are assumed equal to it. Parcel area for the
+    selected campus size and architecture at three radii:</p></div>
+    <div class="scroll"><table id="sens"></table></div>
+  </div>
+
+  <h2>Inputs and where they come from</h2>
+  <p class="note"><code>Track A/site_layout_cases.py</code> derives every case; the output is
+  <code>site_layout_cases.json</code>. Provenance on every input: <span class="tag t-src">sourced</span> manufacturer,
+  standard or published figure; <span class="tag t-prj">project</span> frozen project record;
+  <span class="tag t-der">derived</span> computed from those; <span class="tag t-asm">assumed</span> an engineering assumption
+  stated so it can be attacked.</p>
+  <div class="scroll"><table>
+    <tr><th>Input</th><th>Value</th><th>Basis</th><th>Class</th></tr>
+<!--__PROV__-->
+  </table></div>
+
+  <h2>Placement rule</h2>
+  <p class="note">The reactor sits at the centre of a square parcel so the EPZ circle is centred on it. The data halls and
+  the dry-cooler field share the north band, side by side where they fit and stacked where they do not, so the field is
+  never more than 20&nbsp;m from a hall. The switchyard and admin building take the west side, the storage yard and fast
+  layer the east side, and any on-site generation the south. Every element keeps a 30&nbsp;m perimeter setback and
+  20&nbsp;m from its neighbours; the parcel grows in 2.5&nbsp;m steps until everything fits. A bespoke layout could
+  shave the layout-bound cases somewhat; it cannot shrink the EPZ-bound ones.</p>
+
+  <h2>A9.1 Rev A reproduced</h2>
+  <p class="note">Run on A9.1's own inputs (NuScale, 8 halls, a 300&nbsp;MW inverter with the flywheel, architecture A),
+  the new model returns A9.1's figures.</p>
+  <div class="scroll"><table>
+    <tr><th>Quantity</th><th>This model</th><th>A9.1 Rev A</th><th></th></tr>
+<!--__A91__-->
+  </table></div>
+
+  <h2>Carried forward</h2>
+  <div class="scroll"><table>
+    <tr><th style="width:170px">Item</th><th>Status</th></tr>
+    <tr><td><b>ESS catalogue per-unit figures</b></td><td><code>smr_bess_sim_v13.py</code> still carries Tesla Megapack 2XL at
+      <b>3.9&nbsp;MW / 15.6&nbsp;MWh per unit</b>; the datasheet is 1.927&nbsp;MW / 3.854&nbsp;MWh. The fleet MW and MWh in
+      the catalogue are what the simulation uses, so no result moves; the unit counts in catalogue labels are wrong by 2&times;
+      to 4&times;. These drawings count units from the datasheet.</td></tr>
+    <tr><td><b>A1.3's 200&nbsp;m pipe run</b></td><td>The dry-cooler field sits 20&nbsp;m from the nearest hall in every
+      case here, against A1.3's assumed ~200&nbsp;m. Facility-water pump head stays overstated, a small favourable error
+      in PUE.</td></tr>
+    <tr><td><b>Island footprints</b></td><td>No published plant-site area was found for NuScale VOYGR-4 or BWRX-300; both
+      islands are derived from building envelopes and are lower bounds. Natrium's is TerraPower's Kemmerer figure.</td></tr>
+  </table></div>
+
+  <h2>Scope</h2>
+  <p class="note">These are <b>plot plans</b>, not civil or architectural designs: no grading, stormwater, foundations,
+  fire-water loop, structural or geotechnical work, and no reactor siting analysis beyond the EPZ standoff. Building
+  shapes are envelopes sized by area. The gas plant is shown where the D2 cost model prices one; its pipeline route,
+  metering and air permit are not drawn.</p>
+</div>
+
+<script>
+const D = /*__DATA__*/null;
+const RX = ["NuScale","BWRX-300","Natrium"], HS = [6,7,8,9,10,11], AR = ["A","B"];
+const ARL = {A:"Grid-parallel", B:"Islanded"};
+let S = {r:"NuScale", h:8, a:"A"};
+try { const q = JSON.parse(localStorage.getItem("a92_sel") || "null"); if (q && D.cases[q.r+"|"+q.h+"|"+q.a]) S = q; } catch(e) {}
+(function(){
+  const m = (location.hash||"").slice(1).toLowerCase().match(/^(nuscale|bwrx-300|natrium)-(\d+)-([ab])$/);
+  if (m) { const r = RX.find(x=>x.toLowerCase()===m[1]); const k = r+"|"+m[2]+"|"+m[3].toUpperCase(); if (D.cases[k]) S = {r, h:+m[2], a:m[3].toUpperCase()}; }
+})();
+const $ = id => document.getElementById(id);
+const f1 = v => v.toLocaleString("en-US",{minimumFractionDigits:1,maximumFractionDigits:1});
+const f0 = v => v.toLocaleString("en-US",{maximumFractionDigits:0});
+const NS = "http://www.w3.org/2000/svg";
+const KEY = {
+  island:{n:"1",col:"var(--smr)"}, block:{n:"2",col:"var(--gpu)"}, pads:{n:"3",col:"var(--load)"},
+  field:{n:"4",col:"var(--acc)"}, bess:{n:"5",col:"var(--bess)"}, fly:{n:"6",col:"var(--bess)"},
+  scap:{n:"7",col:"var(--bess)"}, switchyard:{n:"8",col:"var(--tes)"}, admin:{n:"9",col:"var(--grid)"},
+  gen:{n:"10",col:"var(--gas)"}
+};
+const C = () => D.cases[S.r+"|"+S.h+"|"+S.a];
+
+function el(tag, attrs, parent, text){
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+
+function buildPickers(){
+  const mk = (id, vals, lab, key) => {
+    const box = $(id); box.innerHTML = "";
+    vals.forEach(v => {
+      const b = document.createElement("button"); b.type = "button"; b.dataset.v = v;
+      b.innerHTML = lab(v);
+      b.addEventListener("click", () => { S[key] = (key==="h") ? +v : v; render(); });
+      box.appendChild(b);
+    });
+  };
+  mk("pR", RX, v => v, "r");
+  mk("pH", HS, v => v + " halls", "h");
+  mk("pA", AR, v => ARL[v] + "<small>" + v + "</small>", "a");
+}
+
+function draw(c){
+  const svg = $("plan"); svg.innerHTML = "";
+  const s = c.S, u = s/600;                 // text and stroke scale, so sheets read alike at any parcel size
+  const ML = 34*u, MT = 46*u, MB = 92*u, MR = 34*u;
+  svg.setAttribute("viewBox", [-ML, -MT, s+ML+MR, s+MT+MB].map(v=>v.toFixed(1)).join(" "));
+  const R = D.reactors[c.reactor];
+  svg.setAttribute("aria-label", `To-scale plot plan: ${R.label} with ${c.halls} data halls, ${ARL[c.arch].toLowerCase()} architecture, on a ${f1(c.S)} m square parcel of ${f1(c.site_acres)} acres.`);
+  const defs = el("defs", {}, svg);
+  const pat = el("pattern", {id:"hatch", width:7*u, height:7*u, patternTransform:"rotate(45)", patternUnits:"userSpaceOnUse"}, defs);
+  el("line", {x1:0,y1:0,x2:0,y2:7*u, stroke:"var(--smr)", "stroke-width":1.1*u, opacity:".35"}, pat);
+  const mk = el("marker", {id:"ar", markerWidth:8, markerHeight:8, refX:7, refY:3, orient:"auto"}, defs);
+  el("path", {d:"M0,0 L7,3 L0,6 z", fill:"var(--load)"}, mk);
+  const T = (x,y,txt,o={}) => el("text", Object.assign({x, y, "font-family":"IBM Plex Mono, monospace", "font-size":8.5*u, fill:"var(--ink2)"}, o), svg, txt);
+  const TD = (x,y,txt,col,o={}) => el("text", Object.assign({x, y, "font-family":"Archivo Narrow, sans-serif", "font-size":10.5*u, "font-weight":700, "letter-spacing":1.1*u, fill:col}, o), svg, txt);
+  const byId = {}; c.rects.forEach(r => byId[r.id] = r);
+  const ctr = s/2;
+
+  // parcel + EPZ
+  el("rect", {x:0,y:0,width:s,height:s, fill:"none", stroke:"var(--ink)", "stroke-width":2.2*u, opacity:".85"}, svg);
+  TD(0, -10*u, `SITE BOUNDARY — ${f1(s)} m × ${f1(s)} m · ${f1(c.site_ha)} ha · ${f1(c.site_acres)} acres · bound by ${c.binding === "EPZ" ? "the EPZ" : "the layout"}`, "var(--ink)", {"font-size":10*u});
+  el("circle", {cx:ctr, cy:ctr, r:c.epz, fill:"none", stroke:"var(--relay)", "stroke-width":1.8*u, "stroke-dasharray":`${11*u} ${7*u}`, opacity:".9"}, svg);
+  const rad = c.epz/Math.SQRT2;
+  el("line", {x1:ctr, y1:ctr, x2:ctr+rad, y2:ctr+rad, stroke:"var(--relay)", "stroke-width":u, "stroke-dasharray":`${3*u} ${3*u}`, opacity:".7"}, svg);
+  T(ctr+rad*0.62+6*u, ctr+rad*0.62, `EPZ R ${f0(c.epz)} m`, {fill:"var(--relay)", "font-weight":600});
+
+  // plant island
+  const isl = byId.island;
+  el("rect", {x:isl.x, y:isl.y, width:isl.w, height:isl.h, fill:"url(#hatch)", stroke:"var(--smr)", "stroke-width":1.6*u, "stroke-dasharray":`${6*u} ${4*u}`}, svg);
+  if (R.bldgs){
+    let bx = isl.x + 12*u, by = isl.y + 14*u;
+    R.bldgs.forEach(([nm,w,h]) => { el("rect", {x:bx, y:by, width:w, height:h, fill:"var(--smr)", "fill-opacity":".2", stroke:"var(--smr)", "stroke-width":1.2*u}, svg); bx += w + 6*u; });
+    const maxH = Math.max(...R.bldgs.map(b=>b[2])), ty = by + maxH + 8*u;
+    const tw = Math.min(isl.w - 24*u, 100*(c.reject/692)), th = Math.min(c.reject*8.67/Math.max(tw,1), isl.y + isl.h - ty - 30*u);
+    el("rect", {x:isl.x+12*u, y:ty, width:tw, height:th, fill:"none", stroke:"var(--smr)", "stroke-width":1.2*u, "stroke-dasharray":`${2*u} ${2*u}`}, svg);
+    T(isl.x+16*u, ty+12*u, "COOLING TOWER", {fill:"var(--smr)", "font-weight":600, "font-size":7.5*u});
+  } else {
+    const ni = Math.sqrt(16*4046.86);
+    el("rect", {x:isl.x+12*u, y:isl.y+14*u, width:ni, height:ni, fill:"var(--smr)", "fill-opacity":".14", stroke:"var(--smr)", "stroke-width":1.2*u}, svg);
+    T(isl.x+20*u, isl.y+30*u, "NUCLEAR ISLAND ~16 ac", {fill:"var(--smr)", "font-weight":600});
+    T(isl.x+ni+24*u, isl.y+30*u, "ENERGY ISLAND", {fill:"var(--smr)", "font-weight":600});
+    T(isl.x+ni+24*u, isl.y+42*u, "salt tanks, turbine,", {fill:"var(--smr)"});
+    T(isl.x+ni+24*u, isl.y+53*u, "condenser", {fill:"var(--smr)"});
+  }
+  TD(isl.x + 12*u, isl.y + isl.h - 10*u, `PLANT ISLAND · ${f1(c.island_acres)} AC`, "var(--smr)", {"font-size":9.5*u});
+  el("path", {d:`M${ctr-7*u},${ctr} h${14*u} M${ctr},${ctr-7*u} v${14*u}`, stroke:"var(--relay)", "stroke-width":1.6*u}, svg);
+  el("circle", {cx:ctr, cy:ctr, r:2.6*u, fill:"var(--relay)"}, svg);
+
+  // data halls + pads
+  const blk = byId.block, PEW = 46, PNS = (blk.h - 24)/2, HW = PNS - 12;
+  let drawn = 0;
+  for (let row = 0; row < 2; row++) for (let col = 0; col < c.cols; col++) {
+    if (drawn >= c.halls) break;
+    if (row === 1 && col >= c.halls - c.cols) continue;
+    const px = blk.x + 8 + col*(PEW+8), py = blk.y + 8 + row*(PNS+8);
+    el("rect", {x:px, y:py+6, width:PEW, height:HW, fill:"var(--gpu)", "fill-opacity":".18", stroke:"var(--gpu)", "stroke-width":1.1*u}, svg);
+    for (let i = 0; i < 6; i++) {
+      el("rect", {x:px+0.5+i*7.5, y:py, width:6, height:3, fill:"var(--load)", "fill-opacity":".85"}, svg);
+      el("rect", {x:px+0.5+i*7.5, y:py+PNS-3, width:6, height:3, fill:"var(--load)", "fill-opacity":".85"}, svg);
+    }
+    drawn++;
+  }
+  el("rect", {x:blk.x, y:blk.y, width:blk.w, height:blk.h, fill:"none", stroke:"var(--gpu)", "stroke-width":0.9*u, "stroke-dasharray":`${4*u} ${3*u}`, opacity:".6"}, svg);
+  TD(blk.x, blk.y + blk.h + 13*u, `${c.halls} DATA HALLS · ${f0(c.racks)} RACKS · ${f1(c.it_mw)} MW IT`, "var(--gpu)");
+
+  // dry-cooler field
+  const fld = byId.field;
+  el("rect", {x:fld.x, y:fld.y, width:fld.w, height:fld.h, fill:"var(--acc)", "fill-opacity":".1", stroke:"var(--acc)", "stroke-width":1.2*u}, svg);
+  for (let i = 1; i < c.dry_rows; i++) el("line", {x1:fld.x, x2:fld.x+fld.w, y1:fld.y+i*fld.h/c.dry_rows, y2:fld.y+i*fld.h/c.dry_rows, stroke:"var(--acc)", "stroke-width":0.8*u, opacity:".7"}, svg);
+  TD(fld.x, fld.y + fld.h + 13*u, `DRY-COOLER FIELD · ${c.n_dry} UNITS · ${f1(c.q_dc)} MWt`, "var(--acc)");
+
+  // storage
+  const bs = byId.bess;
+  el("rect", {x:bs.x, y:bs.y, width:bs.w, height:bs.h, fill:"var(--bess)", "fill-opacity":".12", stroke:"var(--bess)", "stroke-width":1.2*u}, svg);
+  for (let i = 1; i < c.mp_rows; i++) el("line", {x1:bs.x, x2:bs.x+bs.w, y1:bs.y+i*bs.h/c.mp_rows, y2:bs.y+i*bs.h/c.mp_rows, stroke:"var(--bess)", "stroke-width":0.7*u, opacity:".7"}, svg);
+  ["fly","scap"].forEach(id => { const r = byId[id]; if (r) el("rect", {x:r.x, y:r.y, width:r.w, height:r.h, fill:"var(--bess)", "fill-opacity":".22", stroke:"var(--bess)", "stroke-width":1.2*u}, svg); });
+
+  // switchyard, admin, generation
+  const sw = byId.switchyard;
+  el("rect", {x:sw.x, y:sw.y, width:sw.w, height:sw.h, fill:"var(--tes)", "fill-opacity":".1", stroke:"var(--tes)", "stroke-width":1.3*u}, svg);
+  TD(sw.x + 6*u, sw.y + 15*u, "SWITCHYARD", "var(--tes)", {"font-size":9.5*u});
+  T(sw.x + 6*u, sw.y + 27*u, "138 / 34.5 kV", {fill:"var(--tes)"});
+  const ad = byId.admin;
+  el("rect", {x:ad.x, y:ad.y, width:ad.w, height:ad.h, fill:"var(--grid)", "fill-opacity":".18", stroke:"var(--grid)", "stroke-width":1.2*u}, svg);
+  el("line", {x1:ad.x+ad.w/2, y1:ad.y+ad.h, x2:ad.x+ad.w/2, y2:s, stroke:"var(--grid)", "stroke-width":1.4*u, opacity:".7"}, svg);
+  const gn = byId.gen;
+  if (gn) {
+    el("rect", {x:gn.x, y:gn.y, width:gn.w, height:gn.h, fill:"var(--gas)", "fill-opacity":".12", stroke:"var(--gas)", "stroke-width":1.3*u}, svg);
+    const n = c.gen.units, horiz = gn.w >= gn.h;
+    for (let i = 1; i < n; i++) {
+      if (horiz) el("line", {x1:gn.x+i*gn.w/n, x2:gn.x+i*gn.w/n, y1:gn.y, y2:gn.y+gn.h, stroke:"var(--gas)", "stroke-width":0.7*u, opacity:".6"}, svg);
+      else el("line", {y1:gn.y+i*gn.h/n, y2:gn.y+i*gn.h/n, x1:gn.x, x2:gn.x+gn.w, stroke:"var(--gas)", "stroke-width":0.7*u, opacity:".6"}, svg);
+    }
+    if (c.gen.kind === "gas") {
+      el("line", {x1:gn.x+gn.w*0.8, y1:gn.y+gn.h, x2:gn.x+gn.w*0.8, y2:s, stroke:"var(--gas)", "stroke-width":1.6*u, "stroke-dasharray":`${5*u} ${3*u}`}, svg);
+      T(gn.x+gn.w*0.8+5*u, s-8*u, "gas lateral", {fill:"var(--gas)"});
+    }
+  }
+
+  // electrical routes
+  const below = c.rects.filter(r => r.y > isl.y + isl.h && r.x < isl.x + isl.w && r.x + r.w > isl.x).map(r => r.y);
+  const yLow = (isl.y + isl.h + Math.min(...below.concat([s]))) / 2;
+  const northBottom = Math.max(blk.y+blk.h, fld.y+fld.h);
+  const yMid = Math.max(northBottom + 20*u, (northBottom + Math.min(isl.y, sw.y)) / 2);
+  el("line", {x1:isl.x, y1:ctr, x2:sw.x+sw.w, y2:ctr, stroke:"var(--tes)", "stroke-width":2*u}, svg);
+  T(sw.x+sw.w+6*u, ctr-5*u, "138 kV", {fill:"var(--tes)", "font-weight":600});
+  const swc = sw.x + sw.w/2;
+  el("polyline", {points:`${swc},${sw.y} ${swc},${yMid} ${blk.x+blk.w/2},${yMid} ${blk.x+blk.w/2},${blk.y+blk.h+18*u}`, fill:"none", stroke:"var(--load)", "stroke-width":1.6*u, "marker-end":"url(#ar)"}, svg);
+  el("polyline", {points:`${swc},${sw.y+sw.h} ${swc},${yLow} ${bs.x+bs.w/2},${yLow} ${bs.x+bs.w/2},${(byId.scap||byId.fly||bs).y+(byId.scap||byId.fly||bs).h}`, fill:"none", stroke:"var(--load)", "stroke-width":1.3*u, "stroke-dasharray":`${7*u} ${4*u}`, "marker-end":"url(#ar)", opacity:".85"}, svg);
+  if (gn) el("line", {x1:gn.x+gn.w/2, y1:gn.y, x2:gn.x+gn.w/2, y2:yLow, stroke:"var(--gas)", "stroke-width":1.3*u}, svg);
+  if (c.arch === "A") {
+    el("line", {x1:0, y1:ctr, x2:sw.x, y2:ctr, stroke:"var(--tes)", "stroke-width":2.2*u}, svg);
+    el("line", {x1:-ML+6*u, y1:ctr, x2:0, y2:ctr, stroke:"var(--tes)", "stroke-width":2.2*u, "stroke-dasharray":`${4*u} ${3*u}`}, svg);
+    T(-12*u, ctr+60*u, "138 kV UTILITY TIE", {fill:"var(--tes)", "font-weight":600, transform:`rotate(-90 ${-12*u} ${ctr+60*u})`});
+  } else {
+    T(-12*u, ctr+50*u, "NO UTILITY TIE", {fill:"var(--ink3)", "font-weight":600, transform:`rotate(-90 ${-12*u} ${ctr+50*u})`});
+  }
+
+  // keynote markers
+  const tag = (id, x, y) => { const K = KEY[id]; el("circle", {cx:x, cy:y, r:7.5*u, fill:K.col, stroke:"var(--sheet)", "stroke-width":1.2*u}, svg);
+    el("text", {x, y:y+3.3*u, "text-anchor":"middle", "font-family":"IBM Plex Mono, monospace", "font-size":9*u, "font-weight":600, fill:"var(--sheet)"}, svg, K.n); };
+  tag("island", isl.x, isl.y); tag("block", blk.x, blk.y); tag("pads", blk.x+8+(c.cols>1?54:0)+3, blk.y+8+1.5);
+  tag("field", fld.x, fld.y); tag("bess", bs.x, bs.y);
+  if (byId.fly) tag("fly", byId.fly.x, byId.fly.y); if (byId.scap) tag("scap", byId.scap.x, byId.scap.y);
+  tag("switchyard", sw.x, sw.y); tag("admin", ad.x, ad.y); if (gn) tag("gen", gn.x, gn.y);
+
+  // overall dimension, scale bar, north arrow (outside the parcel)
+  const yd = s + 18*u;
+  el("path", {d:`M0,${yd} H${s} M0,${yd-6*u} V${yd+6*u} M${s},${yd-6*u} V${yd+6*u}`, stroke:"var(--ink2)", "stroke-width":0.9*u}, svg);
+  T(s/2, yd+14*u, `${f1(s)} m`, {"text-anchor":"middle", "font-weight":600, fill:"var(--ink)", "font-size":9.5*u});
+  const sb = 100*Math.max(1, Math.round(s/600)), ys = s + 52*u;
+  [[0, sb/2, true], [sb/2, sb/2, false], [sb, sb, true], [2*sb, sb, false]].forEach(([x, w, f]) =>
+    el("rect", {x, y:ys, width:w, height:6*u, fill:f ? "var(--ink)" : "none", stroke:"var(--ink)", "stroke-width":0.9*u}, svg));
+  [[0,"0"],[sb,String(sb)],[2*sb,String(2*sb)],[3*sb,String(3*sb)+" m"]].forEach(([x,t]) => T(x, ys-4*u, t, {"text-anchor":"middle", fill:"var(--ink)"}));
+  T(0, ys+18*u, "GRAPHIC SCALE — metres", {fill:"var(--ink3)"});
+  const na = el("g", {transform:`translate(${s-20*u},${s+56*u})`}, svg);
+  el("circle", {cx:0, cy:0, r:17*u, fill:"none", stroke:"var(--ink)", "stroke-width":u, opacity:".45"}, na);
+  el("polygon", {points:`0,${-14*u} ${5*u},${4*u} 0,0 ${-5*u},${4*u}`, fill:"var(--ink)"}, na);
+  el("text", {x:0, y:-19*u, "text-anchor":"middle", "font-family":"Archivo Narrow, sans-serif", "font-size":12*u, "font-weight":700, fill:"var(--ink)"}, na, "N");
+}
+
+
+function sideText(c){
+  const R = D.reactors[c.reactor];
+  const gen = c.gen ? `${c.gen.units} × ${c.gen.unit_mw} MW = ${f1(c.gen.mw)} MW` : "none";
+  $("tb").innerHTML = [
+    ["Site", `${f1(c.site_acres)} acres`], ["Campus", `${c.halls} halls · ${f1(c.facility_mw)} MW`],
+    ["IT load", `${f1(c.it_mw)} MW`], ["Generation", R.units], ["Grid-forming", `${f0(c.inv)} MW / ${f0(c.mwh)} MWh`],
+    ["On-site gen", gen], ["Date", "2026-10-15"]
+  ].map(([a,b]) => `<div class="tb-i"><span>${a}</span><b>${b}</b></div>`).join("");
+  $("tbr").innerHTML = `A9.2 — PLOT PLAN<em>${c.reactor} · ${c.halls} halls · ${c.arch} ${ARL[c.arch].toLowerCase()} · Rev B</em>`;
+  const fastTxt = c.fast_items.length ? c.fast_items.map(x=>x.label).join(" + ") : "none in this design";
+  const keys = [
+    ["island", `<b>Plant island</b> — ${f1(c.island[0])} × ${f1(c.island[1])} m, ${f1(c.island_acres)} acres; ${R.cool}`],
+    ["block", `<b>Data halls</b> — ${c.halls} × 176 racks on 46.0 × 39.7 m plots; block ${f1(c.block[0])} × ${f1(c.block[1])} m`],
+    ["pads", `<b>Unit substations</b> — ${c.subs} × 3000 kVA pads, 12 per hall`],
+    ["field", `<b>Dry-cooler field</b> — ${c.n_dry} units in ${c.dry_rows} rows, ${f1(c.field[0])} × ${f1(c.field[1])} m, ${f0(c.pipe_run)} m to the halls`],
+    ["bess", `<b>Grid-forming BESS</b> — ${c.n_mp} Megapack 2 XL, ${f0(c.inv)} MW / ${f0(c.mwh)} MWh, yard ${f1(c.yard[0])} × ${f1(c.yard[1])} m`],
+  ];
+  if (c.fast_items.find(x=>x.id==="fly")) keys.push(["fly", "<b>Flywheel</b> — CleanSource 42.5 MW, 30 × 20 m building"]);
+  if (c.fast_items.find(x=>x.id==="scap")) keys.push(["scap", "<b>Supercapacitor</b> — SkelGrid 24 MW, 29 × 8 m yard"]);
+  keys.push(["switchyard", "<b>Switchyard</b> — 138 kV collector, 34.5 kV campus MV, 120 × 90 m"]);
+  keys.push(["admin", "<b>Admin / NOC / gate</b> — 2,000 m²"]);
+  if (c.gen) keys.push(["gen", `<b>${c.gen.label}</b> — ${c.gen.units} × ${c.gen.unit_mw} MW engines, ${f1(c.gen.dims[0])} × ${f1(c.gen.dims[1])} m; ${c.gen.note}`]);
+  const lines = [["var(--tes)", "", "138 kV: plant to switchyard" + (c.arch === "A" ? ", and the utility tie at the west boundary" : "; no utility tie in architecture B")],
+    ["var(--load)", "", `34.5 kV feeders to the ${c.subs} unit substations`], ["var(--load)", "6 4", "34.5 kV to the ESS bus"]];
+  if (c.gen) lines.push(["var(--gas)", "", "34.5 kV from the on-site generation" + (c.gen.kind === "gas" ? "; dashed: gas lateral to the boundary" : "")]);
+  $("keys").innerHTML = keys.map(([id, t]) => `<div class="k"><i style="background:${KEY[id].col}">${KEY[id].n}</i><span>${t}</span></div>`).join("") +
+    lines.map(([col, dash, t]) => `<div class="k"><svg width="22" height="20" aria-hidden="true"><line x1="1" y1="10" x2="21" y2="10" stroke="${col}" stroke-width="2.4" stroke-dasharray="${dash}"/></svg><span>${t}</span></div>`).join("");
+  const bind = c.binding === "EPZ"
+    ? `The EPZ circle must end at the site boundary, so the parcel is the ${f1(c.S)} m square that holds it; everything else would fit in ${f1(c.S_pack)} m.`
+    : `The equipment needs a ${f1(c.S_pack)} m square under this placement rule, more than the ${f0(c.S_epz)} m the EPZ requires, so the layout sets the land.`;
+  $("cap").innerHTML = `Plan view, north up, drawn to scale. ${bind} Built footprint covers ${f1(c.coverage*100)} % of the parcel (${f1(c.built_acres)} acres; ${f1(c.equip_acres)} with circulation). Storage fast layer: ${fastTxt}.`;
+}
+
+function schedule(c){
+  const R = D.reactors[c.reactor];
+  const fails = c.fails && c.fails.length ? c.fails.join(", ") : "none";
+  const rows = [
+    ["Campus", `${c.halls} halls · ${f1(c.facility_mw)} MW facility · ${f1(c.it_mw)} MW IT · ${f0(c.racks)} racks`, `${f0(c.frac*100)} % of ${R.mwe} MWe`],
+    ["Parcel", `${f1(c.S)} × ${f1(c.S)} m · ${f1(c.site_ha)} ha · ${f1(c.site_acres)} acres`, c.binding === "EPZ" ? '<span class="verdict v-epz">EPZ binds</span>' : '<span class="verdict v-lay">layout binds</span>'],
+    ["Built footprint", `${f1(c.built_acres)} acres · ${f1(c.equip_acres)} acres with circulation`, `${f1(c.coverage*100)} % coverage · ${c.mw_it_per_acre} MW IT/acre`],
+    ["Data hall block", `${f1(c.block[0])} × ${f1(c.block[1])} m · ${c.cols} × 2 plots`, `${c.subs} unit substations`],
+    ["Dry-cooler field", `${c.n_dry} × DCX 2 MW at 1.5 MW · ${f1(c.field[0])} × ${f1(c.field[1])} m`, `${f1(c.q_dc)} MWt · ${f0(c.pipe_run)} m from the halls`],
+    ["Grid-forming storage", `${f0(c.inv)} MW / ${f0(c.mwh)} MWh · ${c.n_mp} Megapack 2 XL (${f1(c.mp_mwh)} MWh)`, `yard ${f1(c.yard[0])} × ${f1(c.yard[1])} m`],
+    ["Fast layer", c.fast_items.length ? c.fast_items.map(x=>x.label).join(" + ") : "none", "best-scoring on this inverter in the G5 sweep"],
+    ["Sweep result for this design", `score ${c.score == null ? "–" : c.score.toFixed(1)}`, `fails: ${fails}`],
+    ["On-site generation", c.gen ? `${c.gen.label}: ${c.gen.units} × ${c.gen.unit_mw} MW = ${f1(c.gen.mw)} MW installed` : "none (the utility tie restores and backs up the campus)", c.gen ? c.gen.note : ""],
+    ["Reactor heat rejection", `${f0(c.reject)} MWt (${R.mwt} MWt − electric output)`, `${c.reject_ratio.toFixed(2)}× the campus · ${c.reactor_drycoolers} dry coolers if dry-cooled`],
+  ];
+  $("sched").innerHTML = `<tr><th>Element</th><th>This case</th><th>Note</th></tr>` +
+    rows.map(r => `<tr><td>${r[0]}</td><td class="n" style="white-space:normal">${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+}
+
+function compare(){
+  const rows = [];
+  RX.forEach((r, ri) => HS.forEach((h, hi) => AR.forEach((a, ai) => {
+    const c = D.cases[r+"|"+h+"|"+a];
+    const sel = (r===S.r && h===S.h && a===S.a) ? " sel" : "";
+    const gs = (hi===0 && ai===0 && ri>0) ? " grpstart" : "";
+    rows.push(`<tr class="${sel}${gs}" data-k="${r}|${h}|${a}" tabindex="0"><td>${r}</td><td class="n">${h}</td><td class="n">${a}</td>
+      <td class="n">${f1(c.facility_mw)}</td><td class="n">${f0(c.frac*100)} %</td><td class="n">${f1(c.site_acres)}</td>
+      <td>${c.binding==="EPZ" ? '<span class="verdict v-epz">EPZ</span>' : '<span class="verdict v-lay">layout</span>'}</td>
+      <td class="n">${f1(c.built_acres)}</td><td class="n">${f0(c.coverage*100)} %</td>
+      <td class="n">${f0(c.inv)} / ${f0(c.mwh)}</td><td class="n">${c.n_mp}</td><td>${c.fast_items.length ? c.fast_items.map(x=>x.id==="fly"?"flywheel":"supercap").join(" + ") : "none"}</td>
+      <td class="n">${c.gen ? f1(c.gen.mw) + " MW" : "–"}</td><td class="n">${c.score == null ? "–" : c.score.toFixed(1)}</td><td>${c.fails.length ? c.fails.join(", ") : "none"}</td></tr>`);
+  })));
+  $("cmp").innerHTML = `<thead><tr><th>Reactor</th><th>Halls</th><th>Arch</th><th>Campus MW</th><th>Of rating</th><th>Parcel ac</th><th>Binds</th><th>Built ac</th><th>Cover</th><th>Inverter MW / MWh</th><th>Megapacks</th><th>Fast layer</th><th>On-site gen</th><th>G5 score</th><th>Fails</th></tr></thead><tbody>${rows.join("")}</tbody>`;
+}
+
+function sens(){
+  const rows = RX.map(r => { const c = D.cases[r+"|"+S.h+"|"+S.a]; return `<tr><td>${r}</td>${["200","300","400"].map(e => `<td class="n">${f1(c.epz_sens[e])}</td>`).join("")}</tr>`; });
+  $("sens").innerHTML = `<tr><th>${S.h} halls · ${S.a}</th><th>R 200 m</th><th>R 300 m</th><th>R 400 m</th></tr>` + rows.join("");
+}
+
+function render(){
+  const c = C();
+  ["pR","pH","pA"].forEach((id, i) => $(id).querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v == [S.r, S.h, S.a][i]))));
+  draw(c); sideText(c); schedule(c); compare(); sens();
+  try { localStorage.setItem("a92_sel", JSON.stringify(S)); } catch(e) {}
+}
+
+$("cmp").addEventListener("click", e => { const tr = e.target.closest("tr[data-k]"); if (!tr) return; const [r,h,a] = tr.dataset.k.split("|"); S = {r, h:+h, a}; render(); $("plan").scrollIntoView({behavior:"smooth", block:"start"}); });
+$("cmp").addEventListener("keydown", e => { if (e.key === "Enter") { const tr = e.target.closest("tr[data-k]"); if (tr) tr.click(); } });
+buildPickers(); render();
+</script>

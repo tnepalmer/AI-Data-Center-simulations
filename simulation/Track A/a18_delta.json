@@ -1,0 +1,142 @@
+[
+ {
+  "nadir": 59.194559066966434,
+  "final": 59.612076817243945,
+  "vmin": 0.992004360505862,
+  "events": [
+   "UFLS_S1"
+  ],
+  "case": "S7",
+  "smr": "natrium",
+  "variant": "hardcoded",
+  "total": 250.0,
+  "secs": 25.0
+ },
+ {
+  "nadir": 59.32132289099533,
+  "final": 59.67349016356336,
+  "vmin": 0.9870401667312905,
+  "events": [],
+  "case": "S7",
+  "smr": "natrium",
+  "variant": "corrected",
+  "total": 193.3,
+  "secs": 12.1
+ },
+ {
+  "nadir": 59.22762420826694,
+  "final": 59.49191442040393,
+  "vmin": 0.9917412396331375,
+  "events": [
+   "UFLS_S1"
+  ],
+  "case": "S7",
+  "smr": "nuscale",
+  "variant": "hardcoded",
+  "total": 250.0,
+  "secs": 22.0
+ },
+ {
+  "nadir": 59.30846716980335,
+  "final": 59.575044444917296,
+  "vmin": 0.9874250372849928,
+  "events": [],
+  "case": "S7",
+  "smr": "nuscale",
+  "variant": "corrected",
+  "total": 193.3,
+  "secs": 11.5
+ },
+ {
+  "nadir": 59.246665121048956,
+  "final": 59.4901320878668,
+  "vmin": 0.991509689289209,
+  "events": [
+   "UFLS_S1"
+  ],
+  "case": "S7",
+  "smr": "bwrx300",
+  "variant": "hardcoded",
+  "total": 250.0,
+  "secs": 20.0
+ },
+ {
+  "nadir": 59.27243014650498,
+  "final": 59.67275276636702,
+  "vmin": 0.9876521430906546,
+  "events": [
+   "UFLS_S1"
+  ],
+  "case": "S7",
+  "smr": "bwrx300",
+  "variant": "corrected",
+  "total": 193.3,
+  "secs": 20.0
+ },
+ {
+  "nadir": 59.73082692988767,
+  "final": 59.99959101328186,
+  "vmin": 0.9890883051249337,
+  "events": [],
+  "case": "S2",
+  "smr": "natrium",
+  "variant": "hardcoded",
+  "total": 165.0,
+  "secs": 13.3
+ },
+ {
+  "nadir": 59.729209111519346,
+  "final": 59.99739141643432,
+  "vmin": 0.9884094680616681,
+  "events": [],
+  "case": "S2",
+  "smr": "natrium",
+  "variant": "corrected",
+  "total": 127.1,
+  "secs": 13.6
+ },
+ {
+  "nadir": 59.72396175818494,
+  "final": 59.99999183468126,
+  "vmin": 0.9889608909892506,
+  "events": [],
+  "case": "S2",
+  "smr": "nuscale",
+  "variant": "hardcoded",
+  "total": 165.0,
+  "secs": 13.7
+ },
+ {
+  "nadir": 59.72015112316814,
+  "final": 59.99760675306747,
+  "vmin": 0.9871600955106498,
+  "events": [],
+  "case": "S2",
+  "smr": "nuscale",
+  "variant": "corrected",
+  "total": 127.1,
+  "secs": 14.0
+ },
+ {
+  "nadir": 59.67589180617105,
+  "final": 59.987803297013855,
+  "vmin": 0.9890447704064281,
+  "events": [],
+  "case": "S2",
+  "smr": "bwrx300",
+  "variant": "hardcoded",
+  "total": 165.0,
+  "secs": 13.8
+ },
+ {
+  "nadir": 59.67111376469503,
+  "final": 59.9840164412674,
+  "vmin": 0.9870300316247711,
+  "events": [],
+  "case": "S2",
+  "smr": "bwrx300",
+  "variant": "corrected",
+  "total": 127.1,
+  "secs": 13.7
+ }
+]

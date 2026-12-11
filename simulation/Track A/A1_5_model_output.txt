@@ -1,0 +1,65 @@
+==============================================================================
+A1.5  TIER COLLAPSE AND CRITICAL-LOAD CURVE
+==============================================================================
+
+[IT LOAD STATES]  campus, at the rack PDU
+  Full training                      199.9 MW
+  Writing a checkpoint                58.7 MW   (29 % of full)
+  Racks de-energised                  0.31 MW
+
+[TIER COLLAPSE]  what ANDES consumes
+  Tier                              MW  Character             
+  ------------------------------------  ----------------------
+  T1  IT at the rack PDU         199.9  FAST                  
+                                        slews at the collective rate, 0.5-1.5 Hz, +/-30 %
+  T2  Cooling                     21.6  SLOW tau=130 s        
+                                        first-order lag; floor 1.0 MW; 7.9 MW non-sheddable
+  T3  Network + storage           16.5  FLAT                  
+                                        optics traffic-independent; only ~0.5 MW of ASIC swing
+  T4  Facility BOP                 0.3  FLAT                  
+                                        lighting, security, admin HVAC, exterior
+  T5  Distribution losses          3.6  FAST (instantaneous)  
+                                        I2R follows load with no lag - CHECK ANDES DOUBLE-COUNT
+  ------------------------------------
+  FACILITY TOTAL                 241.9 MW
+
+  Fast-slewing (T1 + T5)             203.5 MW   84.1 % of facility
+  Lagged (T2)                         21.6 MW
+  Flat (T3 + T4)                      16.8 MW
+
+[THE STEP THE RIDE-THROUGH ITSELF CREATES]
+  Starting a checkpoint drops IT by 141.2 MW in seconds.
+  That is 58 % of facility load, and it is the LARGEST
+  single step anywhere in the S1-S7 set - larger than any modelled
+  disturbance. It is a LOAD REJECTION, so it drives frequency UP,
+  on an island already carrying latched UFLS shed from the trip.
+
+[CRITICAL-LOAD CURVE  --  FABRIC HELD UP]
+  Phase               dur s      IT    Cool    Net    TOTAL     MWh
+  0  Checkpoint         240    58.7    14.0   16.5     90.8    6.06
+  1  GPU shutdown       120     0.3     3.7   16.5     21.1    0.70
+  2  Thermal decay     1200     0.3     1.8   16.5     19.2    6.40
+  -----------------------------------------------------------------
+  ENERGY TO REACH A SAFE STATE                                 13.2 MWh
+  Indefinite hold rate after that                              18.4 MW
+
+[CRITICAL-LOAD CURVE  --  FABRIC SHED AFTER CHECKPOINT]
+  Phase               dur s      IT    Cool    Net    TOTAL     MWh
+  0  Checkpoint         240    58.7    14.0   16.5     90.8    6.06
+  1  GPU shutdown       120     0.3     3.7   16.5     21.1    0.70
+  2  Thermal decay     1200     0.3     1.8    2.0      4.5    1.49
+  -----------------------------------------------------------------
+  ENERGY TO REACH A SAFE STATE                                  8.3 MWh
+  Indefinite hold rate after that                               3.7 MW
+
+[WHY THIS REFRAMES C3]
+  The Rev C framing was 'usable MWh / critical MW = hours'.
+  With a 200 MWh fleet that gave ~5.3 h against a flat 37.9 MW.
+  The real requirement to get the GPUs down safely is
+  8-13 MWh - roughly 7 % of that fleet.
+  ENERGY IS NOT THE BINDING CONSTRAINT. Two things are:
+    1. POWER in the first seconds, before the checkpoint drop lands.
+    2. The HOLD DECISION - 3.7 MW vs 18.4 MW indefinitely,
+       which is a restart-time trade, not a physics limit.
+  At 18.4 MW the 200 MWh fleet holds 11 h; at 3.7 MW, 55 h.
+==============================================================================

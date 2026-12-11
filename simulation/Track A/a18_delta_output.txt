@@ -1,0 +1,66 @@
+==============================================================================
+A1.8  REGRESSION DELTA  --  does the A1.7 patch reach the model?
+==============================================================================
+
+[CONSTANTS]                        old        new
+  RECTIFIER_EFF               0.97          1   <-- changed
+  COOLING_RATIO_BASE          0.38        0.1   <-- changed
+  COOLING_LAG_TAU_S            240        130   <-- changed
+  COOLING_MIN_MW                12          1   <-- changed
+  FACILITY_BOP_MW                6        0.3   <-- changed
+  NETWORK_BASE_MW               18       16.5   <-- changed
+  NETWORK_GPU_FRAC            0.03      0.003   <-- changed
+
+[THE SECOND COPY OF THE LOAD MODEL]
+  andes_v10.py hardcodes the scenario loads as literal dicts.
+  They were derived from the OLD constants and then frozen.
+
+        source                                gpu   cool    net   bop   TOTAL
+  ---------------------------------------------------------------------------
+  S7    hardcoded in andes_v10              160.0   61.0   23.0   6.0   250.0
+  S7    recomputed, OLD constants           160.0   60.8   22.8   6.0   249.6
+  S7    recomputed, NEW constants           160.0   16.0   17.0   0.3   193.3
+        -> hardcoded vs OLD-recomputed drift: 0.40 MW   (consistent)
+        -> NEW total is 77 % of the hardcoded load
+
+  S2    hardcoded in andes_v10              100.0   38.0   21.0   6.0   165.0
+  S2    recomputed, OLD constants           100.0   38.0   21.0   6.0   165.0
+  S2    recomputed, NEW constants           100.0   10.0   16.8   0.3   127.1
+        -> hardcoded vs OLD-recomputed drift: 0.00 MW   (consistent)
+        -> NEW total is 77 % of the hardcoded load
+
+[RUNNING]  each SMR x {hardcoded, corrected} load, relays in loop
+    S7 natrium   hardcoded  load  250.0 MW  nadir 59.195  events ['UFLS_S1']  (25.0s)
+    S7 natrium   corrected  load  193.3 MW  nadir 59.321  events []  (12.1s)
+    S7 nuscale   hardcoded  load  250.0 MW  nadir 59.228  events ['UFLS_S1']  (22.0s)
+    S7 nuscale   corrected  load  193.3 MW  nadir 59.308  events []  (11.5s)
+    S7 bwrx300   hardcoded  load  250.0 MW  nadir 59.247  events ['UFLS_S1']  (20.0s)
+    S7 bwrx300   corrected  load  193.3 MW  nadir 59.272  events ['UFLS_S1']  (20.0s)
+    S2 natrium   hardcoded  load  165.0 MW  nadir 59.731  events []  (13.3s)
+    S2 natrium   corrected  load  127.1 MW  nadir 59.729  events []  (13.6s)
+    S2 nuscale   hardcoded  load  165.0 MW  nadir 59.724  events []  (13.7s)
+    S2 nuscale   corrected  load  127.1 MW  nadir 59.72  events []  (14.0s)
+    S2 bwrx300   hardcoded  load  165.0 MW  nadir 59.676  events []  (13.8s)
+    S2 bwrx300   corrected  load  127.1 MW  nadir 59.671  events []  (13.7s)
+
+==============================================================================
+DELTA TABLE
+==============================================================================
+  case SMR                  load MW            nadir Hz                  UFLS
+                       hard -> corr        hard -> corr          hard -> corr
+  --------------------------------------------------------------------------
+  S7   natrium      250.0 ->  193.3    59.195 ->  59.321 (+0.127)      1 ->   0
+  S7   nuscale      250.0 ->  193.3    59.228 ->  59.308 (+0.081)      1 ->   0
+  S7   bwrx300      250.0 ->  193.3    59.247 ->  59.272 (+0.026)      1 ->   1
+  S2   natrium      165.0 ->  127.1    59.731 ->  59.729 (-0.002)      0 ->   0
+  S2   nuscale      165.0 ->  127.1    59.724 ->  59.720 (-0.004)      0 ->   0
+  S2   bwrx300      165.0 ->  127.1    59.676 ->  59.671 (-0.005)      0 ->   0
+==============================================================================
+
+=== DESIGN-INTENT RE-RUN (a18_intent.py) ===
+[SOLVE] total = 1.103*gpu + 16.8 = 250  ->  gpu = 211.4 MW
+[DESIGN-INTENT S7 LOAD] {'gpu_mw': 211.4, 'cool_mw': 21.14, 'net_mw': 17.13, 'bop_mw': 0.3}  total 250.0 MW
+
+  S7 natrium   design-intent load 250.0 MW  nadir 59.188  events ['UFLS_S1']  (25s)
+  S7 nuscale   design-intent load 250.0 MW  nadir 59.231  events ['UFLS_S1']  (21s)
+  S7 bwrx300   design-intent load 250.0 MW  nadir 59.253  events ['UFLS_S1']  (20s)

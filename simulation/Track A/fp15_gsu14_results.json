@@ -1,0 +1,62 @@
+[
+ {
+  "combo": 1,
+  "scen": "S1",
+  "vk": 14.0,
+  "score": 71.0,
+  "verdict": "DEGRADED",
+  "err": null,
+  "f_min": 59.4585,
+  "v_min": 0.9693
+ },
+ {
+  "combo": 1,
+  "scen": "S6",
+  "vk": 14.0,
+  "score": 76.0,
+  "verdict": "PASS",
+  "err": null,
+  "f_min": 59.9949,
+  "v_min": 0.9686
+ },
+ {
+  "combo": 1,
+  "scen": "S7a",
+  "vk": 14.0,
+  "score": 72.5,
+  "verdict": "DEGRADED",
+  "err": null,
+  "f_min": 59.3973,
+  "v_min": 0.9707
+ },
+ {
+  "combo": 55,
+  "scen": "S1",
+  "vk": 14.0,
+  "score": 71.5,
+  "verdict": "DEGRADED",
+  "err": null,
+  "f_min": 59.5089,
+  "v_min": 0.9687
+ },
+ {
+  "combo": 55,
+  "scen": "S7a",
+  "vk": 14.0,
+  "score": 40.4,
+  "verdict": "FAIL",
+  "err": null,
+  "f_min": 58.3969,
+  "v_min": 0.9694
+ },
+ {
+  "combo": 28,
+  "scen": "S1",
+  "vk": 14.0,
+  "score": 68.6,
+  "verdict": "DEGRADED",
+  "err": null,
+  "f_min": 59.2984,
+  "v_min": 0.9694
+ }
+]

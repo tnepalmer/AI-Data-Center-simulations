@@ -1,0 +1,20 @@
+{
+ "make_bwrx300|6": 200,
+ "make_bwrx300|7": 250,
+ "make_bwrx300|8": 275,
+ "make_bwrx300|9": 300,
+ "make_bwrx300|10": 350,
+ "make_bwrx300|11": 300,
+ "make_natrium|6": 200,
+ "make_natrium|7": 250,
+ "make_natrium|8": 275,
+ "make_natrium|9": 300,
+ "make_natrium|10": 350,
+ "make_natrium|11": 375,
+ "make_nuscale_set1|6": 25,
+ "make_nuscale_set1|7": 50,
+ "make_nuscale_set1|8": 50,
+ "make_nuscale_set1|9": 75,
+ "make_nuscale_set1|10": 100,
+ "make_nuscale_set1|11": 125
+}

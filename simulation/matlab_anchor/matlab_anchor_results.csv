@@ -1,0 +1,4 @@
+smr,nadir_matlab_hz,nadir_andes_hz,err_nadir_hz,tnadir_matlab_s,tnadir_andes_s,rocof_matlab_hz_s,rocof_andes_hz_s,rocof_closedform_hz_s,err_rocof_pct,settle_matlab_hz,settle_andes_hz,settle_closedform_hz,err_settle_hz,ufls_matlab,ufls_andes,peak_storage_mw,pass
+natrium,59.6064,59.5707,0.0357,0.951,1.004,-0.7406,-0.7395,-0.7525,-0.16,-0.1452,-0.1486,-0.1452,0.0033,0,0,33.7,1
+nuscale,59.5890,59.5559,0.0331,1.023,1.092,-0.7206,-0.7143,-0.7305,-0.88,-0.1661,-0.1693,-0.1661,0.0032,0,0,32.7,1
+bwrx300,59.5213,59.4655,0.0558,1.080,1.196,-0.8060,-0.7986,-0.8182,-0.93,-0.1832,-0.1866,-0.1832,0.0034,0,0,39.6,1

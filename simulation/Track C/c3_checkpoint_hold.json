@@ -1,0 +1,32 @@
+[
+ {
+  "former_mw": 250.0,
+  "retain_mw": 58.7,
+  "nadir": 59.2914,
+  "settle": 59.8783,
+  "peak_pu": 1.0186,
+  "ripple_pp_hz": 0.033,
+  "held": false,
+  "fail_mode": "frequency"
+ },
+ {
+  "former_mw": 250.0,
+  "retain_mw": 40.0,
+  "nadir": 59.4336,
+  "settle": 59.901,
+  "peak_pu": 1.0186,
+  "ripple_pp_hz": 0.0269,
+  "held": true,
+  "fail_mode": null
+ },
+ {
+  "former_mw": 350.0,
+  "retain_mw": 58.7,
+  "nadir": 59.4965,
+  "settle": 59.8771,
+  "peak_pu": 0.7287,
+  "ripple_pp_hz": 0.0242,
+  "held": true,
+  "fail_mode": null
+ }
+]

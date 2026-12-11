@@ -1,0 +1,1378 @@
+{
+ "A_150_20ms": {
+  "mw": 150.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   150.0
+  ],
+  "nadir": 59.572,
+  "settle_25s": 59.8955,
+  "ripple": 0.0368,
+  "peak_pu": [
+   1.6923
+  ],
+  "peak_total_mw": 253.84,
+  "t_over_ilim_s": 0.0333,
+  "vmin": 0.7314,
+  "vmax": 1.056,
+  "margin_mhz": 272.0,
+  "ok_current": false,
+  "ok_freq": true,
+  "fails_on": "current"
+ },
+ "A_150_60ms": {
+  "mw": 150.0,
+  "shed_ms": 60,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "collapse"
+ },
+ "A_150_200ms": {
+  "mw": 150.0,
+  "shed_ms": 200,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "collapse"
+ },
+ "A_200_20ms": {
+  "mw": 200.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   200.0
+  ],
+  "nadir": 59.6529,
+  "settle_25s": 59.9012,
+  "ripple": 0.0272,
+  "peak_pu": [
+   1.269
+  ],
+  "peak_total_mw": 253.8,
+  "t_over_ilim_s": 0.0292,
+  "vmin": 0.737,
+  "vmax": 1.0141,
+  "margin_mhz": 352.9,
+  "ok_current": false,
+  "ok_freq": true,
+  "fails_on": "current"
+ },
+ "A_200_60ms": {
+  "mw": 200.0,
+  "shed_ms": 60,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   200.0
+  ],
+  "nadir": 58.9597,
+  "settle_25s": 59.9052,
+  "ripple": 0.0277,
+  "peak_pu": [
+   1.269
+  ],
+  "peak_total_mw": 253.8,
+  "t_over_ilim_s": 0.0708,
+  "vmin": 0.737,
+  "vmax": 1.0367,
+  "margin_mhz": -340.3,
+  "ok_current": false,
+  "ok_freq": false,
+  "fails_on": "current+frequency"
+ },
+ "A_200_200ms": {
+  "mw": 200.0,
+  "shed_ms": 200,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   200.0
+  ],
+  "nadir": 57.5211,
+  "settle_25s": 59.9443,
+  "ripple": 0.0289,
+  "peak_pu": [
+   1.269
+  ],
+  "peak_total_mw": 253.8,
+  "t_over_ilim_s": 0.2125,
+  "vmin": 0.737,
+  "vmax": 1.0926,
+  "margin_mhz": -1778.9,
+  "ok_current": false,
+  "ok_freq": false,
+  "fails_on": "current+frequency"
+ },
+ "A_212_20ms": {
+  "mw": 212.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   212.0
+  ],
+  "nadir": 59.6518,
+  "settle_25s": 59.9027,
+  "ripple": 0.0254,
+  "peak_pu": [
+   1.1972
+  ],
+  "peak_total_mw": 253.81,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7357,
+  "vmax": 1.0141,
+  "margin_mhz": 351.8,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "A_212_60ms": {
+  "mw": 212.0,
+  "shed_ms": 60,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   212.0
+  ],
+  "nadir": 58.9645,
+  "settle_25s": 59.9046,
+  "ripple": 0.0257,
+  "peak_pu": [
+   1.1972
+  ],
+  "peak_total_mw": 253.81,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7357,
+  "vmax": 1.0374,
+  "margin_mhz": -335.5,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "A_212_200ms": {
+  "mw": 212.0,
+  "shed_ms": 200,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   212.0
+  ],
+  "nadir": 57.5212,
+  "settle_25s": 59.9311,
+  "ripple": 0.0276,
+  "peak_pu": [
+   1.1972
+  ],
+  "peak_total_mw": 253.81,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7357,
+  "vmax": 1.0933,
+  "margin_mhz": -1778.8,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "A_225_20ms": {
+  "mw": 225.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   225.0
+  ],
+  "nadir": 59.6506,
+  "settle_25s": 59.9044,
+  "ripple": 0.0237,
+  "peak_pu": [
+   1.1281
+  ],
+  "peak_total_mw": 253.82,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7345,
+  "vmax": 1.014,
+  "margin_mhz": 350.6,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "A_225_60ms": {
+  "mw": 225.0,
+  "shed_ms": 60,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   225.0
+  ],
+  "nadir": 58.9693,
+  "settle_25s": 59.9046,
+  "ripple": 0.0238,
+  "peak_pu": [
+   1.1281
+  ],
+  "peak_total_mw": 253.82,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7345,
+  "vmax": 1.038,
+  "margin_mhz": -330.7,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "A_225_200ms": {
+  "mw": 225.0,
+  "shed_ms": 200,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   225.0
+  ],
+  "nadir": 57.5213,
+  "settle_25s": 59.9201,
+  "ripple": 0.0255,
+  "peak_pu": [
+   1.1281
+  ],
+  "peak_total_mw": 253.82,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7345,
+  "vmax": 1.0938,
+  "margin_mhz": -1778.7,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "A_250_20ms": {
+  "mw": 250.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 59.6487,
+  "settle_25s": 59.9077,
+  "ripple": 0.0208,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0139,
+  "margin_mhz": 348.7,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "A_250_60ms": {
+  "mw": 250.0,
+  "shed_ms": 60,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 58.9759,
+  "settle_25s": 59.9076,
+  "ripple": 0.0209,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0389,
+  "margin_mhz": -324.1,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "A_250_200ms": {
+  "mw": 250.0,
+  "shed_ms": 200,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 58.102,
+  "settle_25s": 59.9071,
+  "ripple": 0.0209,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0948,
+  "margin_mhz": -1198.0,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "A_300_20ms": {
+  "mw": 300.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   300.0
+  ],
+  "nadir": 59.6458,
+  "settle_25s": 59.9142,
+  "ripple": 0.0165,
+  "peak_pu": [
+   0.8463
+  ],
+  "peak_total_mw": 253.88,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7292,
+  "vmax": 1.0138,
+  "margin_mhz": 345.8,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "A_300_60ms": {
+  "mw": 300.0,
+  "shed_ms": 60,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   300.0
+  ],
+  "nadir": 59.0199,
+  "settle_25s": 59.9138,
+  "ripple": 0.0164,
+  "peak_pu": [
+   0.8463
+  ],
+  "peak_total_mw": 253.88,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7292,
+  "vmax": 1.0404,
+  "margin_mhz": -280.1,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "A_300_200ms": {
+  "mw": 300.0,
+  "shed_ms": 200,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   300.0
+  ],
+  "nadir": 58.3999,
+  "settle_25s": 59.9127,
+  "ripple": 0.0163,
+  "peak_pu": [
+   0.8463
+  ],
+  "peak_total_mw": 253.88,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7292,
+  "vmax": 1.0962,
+  "margin_mhz": -900.1,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "A_350_20ms": {
+  "mw": 350.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 59.6463,
+  "settle_25s": 59.9201,
+  "ripple": 0.0133,
+  "peak_pu": [
+   0.7254
+  ],
+  "peak_total_mw": 253.9,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7272,
+  "vmax": 1.0137,
+  "margin_mhz": 346.3,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "A_350_60ms": {
+  "mw": 350.0,
+  "shed_ms": 60,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 59.0822,
+  "settle_25s": 59.9199,
+  "ripple": 0.0133,
+  "peak_pu": [
+   0.7254
+  ],
+  "peak_total_mw": 253.9,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7272,
+  "vmax": 1.0414,
+  "margin_mhz": -217.8,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "A_350_200ms": {
+  "mw": 350.0,
+  "shed_ms": 200,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 58.6039,
+  "settle_25s": 59.9189,
+  "ripple": 0.0132,
+  "peak_pu": [
+   0.7254
+  ],
+  "peak_total_mw": 253.9,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7272,
+  "vmax": 1.0971,
+  "margin_mhz": -696.1,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "B_250_40ms": {
+  "mw": 250.0,
+  "shed_ms": 40,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 59.3105,
+  "settle_25s": 59.9077,
+  "ripple": 0.0208,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0262,
+  "margin_mhz": 10.5,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "B_250_80ms": {
+  "mw": 250.0,
+  "shed_ms": 80,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 58.7174,
+  "settle_25s": 59.9076,
+  "ripple": 0.0209,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0494,
+  "margin_mhz": -582.6,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "B_250_100ms": {
+  "mw": 250.0,
+  "shed_ms": 100,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 58.5035,
+  "settle_25s": 59.9076,
+  "ripple": 0.0209,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.059,
+  "margin_mhz": -796.5,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "B_250_150ms": {
+  "mw": 250.0,
+  "shed_ms": 150,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 58.2237,
+  "settle_25s": 59.9076,
+  "ripple": 0.0209,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.079,
+  "margin_mhz": -1076.3,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "C_250_gpu": {
+  "mw": 250.0,
+  "shed_ms": 20,
+  "pos": "gpu",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 59.5983,
+  "settle_25s": 59.9123,
+  "ripple": 0.0153,
+  "peak_pu": [
+   1.0032
+  ],
+  "peak_total_mw": 250.8,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7363,
+  "vmax": 1.0041,
+  "margin_mhz": 298.3,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "C_250_split5050": {
+  "mw": 250.0,
+  "shed_ms": 20,
+  "pos": "split5050",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 2,
+  "rating_mw": [
+   125.0,
+   125.0
+  ],
+  "nadir": 59.6434,
+  "settle_25s": 59.8979,
+  "ripple": 0.0477,
+  "peak_pu": [
+   1.1225,
+   0.9611
+  ],
+  "peak_total_mw": 251.06,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.8614,
+  "vmax": 1.0029,
+  "margin_mhz": 343.4,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "C_250_big_ess": {
+  "mw": 250.0,
+  "shed_ms": 20,
+  "pos": "big_ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 2,
+  "rating_mw": [
+   200.0,
+   50.0
+  ],
+  "nadir": 59.6353,
+  "settle_25s": 59.9023,
+  "ripple": 0.0362,
+  "peak_pu": [
+   0.9855,
+   2.6165
+  ],
+  "peak_total_mw": 251.77,
+  "t_over_ilim_s": 0.0333,
+  "vmin": 0.8411,
+  "vmax": 1.0295,
+  "margin_mhz": 335.3,
+  "ok_current": false,
+  "ok_freq": true,
+  "fails_on": "current"
+ },
+ "C_250_big_gpu": {
+  "mw": 250.0,
+  "shed_ms": 20,
+  "pos": "big_gpu",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 2,
+  "rating_mw": [
+   50.0,
+   200.0
+  ],
+  "nadir": 59.5991,
+  "settle_25s": 59.9035,
+  "ripple": 0.0677,
+  "peak_pu": [
+   3.1568,
+   0.9528
+  ],
+  "peak_total_mw": 251.16,
+  "t_over_ilim_s": 0.0625,
+  "vmin": 0.8598,
+  "vmax": 1.039,
+  "margin_mhz": 299.1,
+  "ok_current": false,
+  "ok_freq": true,
+  "fails_on": "current"
+ },
+ "C_350_gpu": {
+  "mw": 350.0,
+  "shed_ms": 20,
+  "pos": "gpu",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 59.5963,
+  "settle_25s": 59.9239,
+  "ripple": 0.0105,
+  "peak_pu": [
+   0.7166
+  ],
+  "peak_total_mw": 250.81,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7322,
+  "vmax": 1.0038,
+  "margin_mhz": 296.3,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "C_350_split5050": {
+  "mw": 350.0,
+  "shed_ms": 20,
+  "pos": "split5050",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 2,
+  "rating_mw": [
+   175.0,
+   175.0
+  ],
+  "nadir": 59.6443,
+  "settle_25s": 59.9043,
+  "ripple": 0.0281,
+  "peak_pu": [
+   0.7894,
+   0.714
+  ],
+  "peak_total_mw": 251.0,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.8606,
+  "vmax": 1.0029,
+  "margin_mhz": 344.3,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "C_350_big_ess": {
+  "mw": 350.0,
+  "shed_ms": 20,
+  "pos": "big_ess",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 2,
+  "rating_mw": [
+   280.0,
+   70.0
+  ],
+  "nadir": 59.6638,
+  "settle_25s": 59.9121,
+  "ripple": 0.0212,
+  "peak_pu": [
+   0.7123,
+   2.0003
+  ],
+  "peak_total_mw": 251.76,
+  "t_over_ilim_s": 0.0208,
+  "vmin": 0.8384,
+  "vmax": 1.0237,
+  "margin_mhz": 363.8,
+  "ok_current": false,
+  "ok_freq": true,
+  "fails_on": "current"
+ },
+ "C_350_big_gpu": {
+  "mw": 350.0,
+  "shed_ms": 20,
+  "pos": "big_gpu",
+  "retain": 0.0,
+  "outcome": "fail",
+  "n_formers": 2,
+  "rating_mw": [
+   70.0,
+   280.0
+  ],
+  "nadir": 59.6742,
+  "settle_25s": 59.8946,
+  "ripple": 0.0385,
+  "peak_pu": [
+   2.1376,
+   0.6679
+  ],
+  "peak_total_mw": 251.06,
+  "t_over_ilim_s": 0.0333,
+  "vmin": 0.8592,
+  "vmax": 1.0216,
+  "margin_mhz": 374.2,
+  "ok_current": false,
+  "ok_freq": true,
+  "fails_on": "current"
+ },
+ "D_250_r0": {
+  "mw": 250.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 59.6487,
+  "settle_25s": 59.9077,
+  "ripple": 0.0208,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0139,
+  "margin_mhz": 348.7,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "D_250_r25": {
+  "mw": 250.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 24.99,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 59.551,
+  "settle_25s": 59.852,
+  "ripple": 0.0334,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0134,
+  "margin_mhz": 251.0,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "D_250_r59": {
+  "mw": 250.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 58.7,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 59.2869,
+  "settle_25s": 59.7769,
+  "ripple": 0.0502,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0127,
+  "margin_mhz": -13.1,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "D_250_r50": {
+  "mw": 250.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 49.98,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 59.3571,
+  "settle_25s": 59.7963,
+  "ripple": 0.0459,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0128,
+  "margin_mhz": 57.1,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "D_250_r75": {
+  "mw": 250.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 74.97,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 59.1556,
+  "settle_25s": 59.7409,
+  "ripple": 0.0582,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0124,
+  "margin_mhz": -144.4,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "D_250_r100": {
+  "mw": 250.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 99.96,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 58.9534,
+  "settle_25s": 59.686,
+  "ripple": 0.0704,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0118,
+  "margin_mhz": -346.6,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "D_350_r0": {
+  "mw": 350.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 59.6463,
+  "settle_25s": 59.9201,
+  "ripple": 0.0133,
+  "peak_pu": [
+   0.7254
+  ],
+  "peak_total_mw": 253.9,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7272,
+  "vmax": 1.0137,
+  "margin_mhz": 346.3,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "D_350_r25": {
+  "mw": 350.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 24.99,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 59.6056,
+  "settle_25s": 59.8719,
+  "ripple": 0.0214,
+  "peak_pu": [
+   0.7254
+  ],
+  "peak_total_mw": 253.9,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7272,
+  "vmax": 1.013,
+  "margin_mhz": 305.6,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "D_350_r59": {
+  "mw": 350.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 58.7,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 59.4838,
+  "settle_25s": 59.8067,
+  "ripple": 0.0322,
+  "peak_pu": [
+   0.7254
+  ],
+  "peak_total_mw": 253.9,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7272,
+  "vmax": 1.012,
+  "margin_mhz": 183.8,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "D_350_r50": {
+  "mw": 350.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 49.98,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 59.5332,
+  "settle_25s": 59.8235,
+  "ripple": 0.0294,
+  "peak_pu": [
+   0.7254
+  ],
+  "peak_total_mw": 253.9,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7272,
+  "vmax": 1.0122,
+  "margin_mhz": 233.2,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "D_350_r75": {
+  "mw": 350.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 74.97,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 59.3894,
+  "settle_25s": 59.7752,
+  "ripple": 0.0374,
+  "peak_pu": [
+   0.7254
+  ],
+  "peak_total_mw": 253.9,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7272,
+  "vmax": 1.0115,
+  "margin_mhz": 89.4,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "D_350_r100": {
+  "mw": 350.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 99.96,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 59.2441,
+  "settle_25s": 59.7269,
+  "ripple": 0.0454,
+  "peak_pu": [
+   0.7254
+  ],
+  "peak_total_mw": 253.9,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7272,
+  "vmax": 1.0108,
+  "margin_mhz": -55.9,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "E_260_ckpt": {
+  "mw": 260.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 58.7,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   260.0
+  ],
+  "nadir": 59.3136,
+  "settle_25s": 59.7801,
+  "ripple": 0.0478,
+  "peak_pu": [
+   0.9764
+  ],
+  "peak_total_mw": 253.86,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7314,
+  "vmax": 1.0126,
+  "margin_mhz": 13.6,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "E_275_ckpt": {
+  "mw": 275.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 58.7,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   275.0
+  ],
+  "nadir": 59.35,
+  "settle_25s": 59.7847,
+  "ripple": 0.0446,
+  "peak_pu": [
+   0.9231
+  ],
+  "peak_total_mw": 253.87,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7305,
+  "vmax": 1.0124,
+  "margin_mhz": 50.0,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "E_300_ckpt": {
+  "mw": 300.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 58.7,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   300.0
+  ],
+  "nadir": 59.4023,
+  "settle_25s": 59.7923,
+  "ripple": 0.0398,
+  "peak_pu": [
+   0.8463
+  ],
+  "peak_total_mw": 253.88,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7292,
+  "vmax": 1.0122,
+  "margin_mhz": 102.3,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "E_325_ckpt": {
+  "mw": 325.0,
+  "shed_ms": 20,
+  "pos": "ess",
+  "retain": 58.7,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   325.0
+  ],
+  "nadir": 59.4463,
+  "settle_25s": 59.7996,
+  "ripple": 0.0357,
+  "peak_pu": [
+   0.7812
+  ],
+  "peak_total_mw": 253.89,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7281,
+  "vmax": 1.0121,
+  "margin_mhz": 146.3,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "E_250_2hall_40ms": {
+  "mw": 250.0,
+  "shed_ms": 40,
+  "pos": "ess",
+  "retain": 49.98,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   250.0
+  ],
+  "nadir": 59.2503,
+  "settle_25s": 59.7963,
+  "ripple": 0.0459,
+  "peak_pu": [
+   1.0154
+  ],
+  "peak_total_mw": 253.85,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7321,
+  "vmax": 1.0129,
+  "margin_mhz": -49.7,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "F_300_40ms_r0": {
+  "mw": 300.0,
+  "shed_ms": 40,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   300.0
+  ],
+  "nadir": 59.3052,
+  "settle_25s": 59.914,
+  "ripple": 0.0164,
+  "peak_pu": [
+   0.8463
+  ],
+  "peak_total_mw": 253.88,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7292,
+  "vmax": 1.0278,
+  "margin_mhz": 5.2,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "F_350_40ms_r0": {
+  "mw": 350.0,
+  "shed_ms": 40,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 59.3241,
+  "settle_25s": 59.92,
+  "ripple": 0.0133,
+  "peak_pu": [
+   0.7254
+  ],
+  "peak_total_mw": 253.9,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7272,
+  "vmax": 1.0289,
+  "margin_mhz": 24.1,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "F_400_40ms_r0": {
+  "mw": 400.0,
+  "shed_ms": 40,
+  "pos": "ess",
+  "retain": 0.0,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   400.0
+  ],
+  "nadir": 59.3627,
+  "settle_25s": 59.9253,
+  "ripple": 0.011,
+  "peak_pu": [
+   0.6348
+  ],
+  "peak_total_mw": 253.91,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7257,
+  "vmax": 1.03,
+  "margin_mhz": 62.7,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ },
+ "F_300_40ms_ckpt": {
+  "mw": 300.0,
+  "shed_ms": 40,
+  "pos": "ess",
+  "retain": 58.7,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   300.0
+  ],
+  "nadir": 59.241,
+  "settle_25s": 59.7922,
+  "ripple": 0.0398,
+  "peak_pu": [
+   0.8463
+  ],
+  "peak_total_mw": 253.88,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7292,
+  "vmax": 1.0123,
+  "margin_mhz": -59.0,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "F_350_40ms_ckpt": {
+  "mw": 350.0,
+  "shed_ms": 40,
+  "pos": "ess",
+  "retain": 58.7,
+  "outcome": "fail",
+  "n_formers": 1,
+  "rating_mw": [
+   350.0
+  ],
+  "nadir": 59.2678,
+  "settle_25s": 59.8066,
+  "ripple": 0.0322,
+  "peak_pu": [
+   0.7254
+  ],
+  "peak_total_mw": 253.9,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7272,
+  "vmax": 1.012,
+  "margin_mhz": -32.2,
+  "ok_current": true,
+  "ok_freq": false,
+  "fails_on": "frequency"
+ },
+ "F_400_40ms_ckpt": {
+  "mw": 400.0,
+  "shed_ms": 40,
+  "pos": "ess",
+  "retain": 58.7,
+  "outcome": "held",
+  "n_formers": 1,
+  "rating_mw": [
+   400.0
+  ],
+  "nadir": 59.3132,
+  "settle_25s": 59.8195,
+  "ripple": 0.0266,
+  "peak_pu": [
+   0.6348
+  ],
+  "peak_total_mw": 253.91,
+  "t_over_ilim_s": 0.0,
+  "vmin": 0.7257,
+  "vmax": 1.0118,
+  "margin_mhz": 13.2,
+  "ok_current": true,
+  "ok_freq": true,
+  "fails_on": ""
+ }
+}

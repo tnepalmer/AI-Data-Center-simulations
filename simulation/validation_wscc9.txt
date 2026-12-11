@@ -1,0 +1,9 @@
+Textbook case (fault bus 7, clear 0.0833s + trip line 5-7):
+  stable = True  (published: STABLE)
+  gen-2 rel. angle first swing = 83.4 deg at t=0.45s post-fault  (published: ~85 deg)
+  gen-3 rel. angle first swing = 61.1 deg
+  clearing  5 cycles (0.0833s): STABLE
+  clearing  6 cycles (0.1000s): STABLE
+  clearing  8 cycles (0.1333s): STABLE
+  clearing 10 cycles (0.1667s): UNSTABLE
+CCT bracket: 8-10 cycles (0.133-0.167 s)

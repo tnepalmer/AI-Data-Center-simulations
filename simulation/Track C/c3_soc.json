@@ -1,0 +1,72 @@
+{
+ "staircase_hold=True": {
+  "rows": [
+   {
+    "phase": "checkpoint",
+    "seconds": 240.0,
+    "mw": 83.4,
+    "mwh": 5.56
+   },
+   {
+    "phase": "gpu shutdown",
+    "seconds": 120.0,
+    "mw": 26.6,
+    "mwh": 0.8867
+   },
+   {
+    "phase": "thermal decay",
+    "seconds": 1200.0,
+    "mw": 26.6,
+    "mwh": 8.8667
+   }
+  ],
+  "total_mwh": 15.3134
+ },
+ "staircase_hold=False": {
+  "rows": [
+   {
+    "phase": "checkpoint",
+    "seconds": 240.0,
+    "mw": 83.4,
+    "mwh": 5.56
+   },
+   {
+    "phase": "gpu shutdown",
+    "seconds": 120.0,
+    "mw": 11.9,
+    "mwh": 0.3967
+   },
+   {
+    "phase": "thermal decay",
+    "seconds": 1200.0,
+    "mw": 8.2,
+    "mwh": 2.7333
+   }
+  ],
+  "total_mwh": 8.69
+ },
+ "window_tf60": {
+  "ok": true,
+  "tf": 60.0,
+  "former_mw": 250.0,
+  "e_former_mwh_callback": 0.50731,
+  "e_former_mwh_trace": 0.50667,
+  "agreement_pct": 0.12,
+  "pct_of_fleet": 0.2537,
+  "peak_mw": 254.0,
+  "nadir": 59.7042,
+  "cb_period_ms": 16.57
+ },
+ "window_tf120": {
+  "ok": true,
+  "tf": 120.0,
+  "former_mw": 250.0,
+  "e_former_mwh_callback": 1.15739,
+  "e_former_mwh_trace": 1.15675,
+  "agreement_pct": 0.05,
+  "pct_of_fleet": 0.5787,
+  "peak_mw": 254.0,
+  "nadir": 59.7042,
+  "cb_period_ms": 16.57
+ }
+}

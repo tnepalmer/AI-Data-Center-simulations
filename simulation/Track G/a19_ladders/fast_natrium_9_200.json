@@ -1,0 +1,40 @@
+{
+ "natrium|9|S1|200|0": {
+  "smr": "natrium",
+  "halls": 9,
+  "scen": "S1",
+  "gfm_mw": 200.0,
+  "fast_mw": 0.0,
+  "load_mw": 120.17,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "pass",
+  "passed": true,
+  "relay_events": [],
+  "of_margin_hz": 0.3871,
+  "shed_mw": 0,
+  "f_min_island": 59.7055,
+  "margin_mhz": 405.5,
+  "f_max_rotor": 60.2129,
+  "vmin": 0.9685,
+  "secs": 235.5
+ },
+ "natrium|9|S6|200|0": {
+  "smr": "natrium",
+  "halls": 9,
+  "scen": "S6",
+  "gfm_mw": 200.0,
+  "fast_mw": 0.0,
+  "load_mw": 266.95,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "pass",
+  "passed": true,
+  "relay_events": [],
+  "of_margin_hz": 0.3017,
+  "shed_mw": 0,
+  "f_min_island": 59.9438,
+  "margin_mhz": 643.8,
+  "f_max_rotor": 60.2983,
+  "vmin": 0.9587,
+  "secs": 138.2
+ }
+}

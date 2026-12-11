@@ -1,0 +1,91 @@
+{
+ "S1: AI Training Surge": {
+  "pre_ws": 80.1,
+  "post_ws": 80.1,
+  "n_arrays_moved": 0,
+  "max_deltas": {},
+  "score_terms_moved": {}
+ },
+ "S2: Grid Islanding": {
+  "pre_ws": 84.3,
+  "post_ws": 84.3,
+  "n_arrays_moved": 0,
+  "max_deltas": {},
+  "score_terms_moved": {}
+ },
+ "S3: Cooling Failure": {
+  "pre_ws": 82.1,
+  "post_ws": 82.1,
+  "n_arrays_moved": 0,
+  "max_deltas": {},
+  "score_terms_moved": {}
+ },
+ "S4: Black Start": {
+  "pre_ws": 81.4,
+  "post_ws": 81.4,
+  "n_arrays_moved": 0,
+  "max_deltas": {},
+  "score_terms_moved": {}
+ },
+ "S5: Inference Marathon": {
+  "pre_ws": 89.1,
+  "post_ws": 89.1,
+  "n_arrays_moved": 0,
+  "max_deltas": {},
+  "score_terms_moved": {}
+ },
+ "S6: Training to Inference": {
+  "pre_ws": 80.2,
+  "post_ws": 80.2,
+  "n_arrays_moved": 0,
+  "max_deltas": {},
+  "score_terms_moved": {}
+ },
+ "S7a: Prompt Restart (cause known)": {
+  "pre_ws": 74.9,
+  "post_ws": 74.9,
+  "n_arrays_moved": 0,
+  "max_deltas": {},
+  "score_terms_moved": {}
+ },
+ "S7b: Extended Outage (cause unknown)": {
+  "pre_ws": 45.0,
+  "post_ws": 32.6,
+  "n_arrays_moved": 0,
+  "max_deltas": {},
+  "score_terms_moved": {
+   "weighted_score": [
+    45.0,
+    32.6
+   ],
+   "raw_score": [
+    45.0,
+    32.6
+   ],
+   "adequacy_score_conservative": [
+    45.0,
+    32.6
+   ],
+   "weighted_score_optimistic": [
+    45.0,
+    32.6
+   ],
+   "cat_adequacy": [
+    45.0,
+    32.6
+   ],
+   "ad_unserved": [
+    11.2,
+    6.2
+   ],
+   "ad_import": [
+    3.8,
+    0.0
+   ],
+   "ad_endurance": [
+    30.0,
+    26.4
+   ]
+  }
+ }
+}

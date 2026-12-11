@@ -1,0 +1,85 @@
+============================================================================================
+A4.4  DESIGN-AXIS STATISTIC  --  recomputed on the post-A4 sweep
+============================================================================================
+
+  runs loaded: 567 of 567
+  runs with peak deviation < 50 mHz (the old 'inert' test): 0 (0 %)
+    before A4.0c this was 405 of 567 = 71 %
+
+--------------------------------------------------------------------------------------------
+  ALL RUNS   n = 567
+--------------------------------------------------------------------------------------------
+  axis        levels   spread now  spread before      change
+  SMR              3        10.79          14.20       -3.41
+  slow ESS         9         0.33           2.80       -2.47
+  fast layer       3         0.35           0.27       +0.08
+
+  SMR selection dominates the fast layer by 31:1   (was 53:1)
+
+--------------------------------------------------------------------------------------------
+  S2 + S7 only (the pre-A4 'dynamic' subset)   n = 162
+--------------------------------------------------------------------------------------------
+  axis        levels   spread now  spread before      change
+  SMR              3        31.86          35.00       -3.14
+  slow ESS         9         0.66           3.00       -2.34
+  fast layer       3         0.43           0.35       +0.08
+
+  SMR selection dominates the fast layer by 74:1   (was 100:1)
+
+--------------------------------------------------------------------------------------------
+  MEAN SCORE BY LEVEL  (all runs)
+--------------------------------------------------------------------------------------------
+  SMR        Natrium 345+155 MWe                                      74.55
+  SMR        NuScale 4x77 MWe                                         74.20
+  SMR        BWRX-300 300 MWe                                         63.75
+
+  slow ESS   Megapack 48u 187MW/749MWh                                70.98
+  slow ESS   TENER 64u   200MW/400MWh                                 70.95
+  slow ESS   Na-ion 100u 200MW/350MWh                                 70.91
+  slow ESS   Megapack 38u 148MW/593MWh                                70.89
+  slow ESS   Megapack 30u 117MW/468MWh                                70.89
+  slow ESS   TENER 48u   150MW/300MWh                                 70.77
+  slow ESS   Na-ion 75u  150MW/263MWh                                 70.74
+  slow ESS   TENER 36u   113MW/225MWh                                 70.70
+  slow ESS   Na-ion 56u  112MW/196MWh                                 70.65
+
+  fast layer Active Power CleanSource flywheel 42.5 MW                71.02
+  fast layer Supercapacitor + flywheel 66.5 MW                        70.81
+  fast layer Skeleton SkelGrid supercapacitor 24 MW                   70.67
+
+--------------------------------------------------------------------------------------------
+  OVER-FREQUENCY MARGIN  (A4.0d — new; negative = a stage was crossed)
+--------------------------------------------------------------------------------------------
+  runs with an over-frequency margin: 567
+  runs that CROSSED a threshold (margin < 0): 81 (14.3 %)
+  runs where a stage actually TRIPPED inside the window: 27
+    A trip needs the stage's timer to expire; the crossed stages carry
+    180 s / 300 s and the ANDES window is 40-120 s.  A negative margin
+    with no trip means the plant is PARKED above a stage that would
+    fire if nothing restored frequency — which is the S6 finding.
+
+  crossings by scenario: S6 81
+  worst margin: -1.470 Hz  (f_max 62.0697)  S6 · BWRX-300 300 MWe
+
+  margin distribution (Hz):
+     -1.500 ..  -1.292  ###                                      27
+     -1.292 ..  -1.083                                            0
+     -1.083 ..  -0.875                                            0
+     -0.875 ..  -0.667  ######                                   54
+     -0.667 ..  -0.458                                            0
+     -0.458 ..  -0.250                                            0
+     -0.250 ..  -0.042                                            0
+     -0.042 ..  +0.167                                            0
+     +0.167 ..  +0.375  ##########                               83
+     +0.375 ..  +0.583  ######################################  295
+     +0.583 ..  +0.792  #############                           108
+     +0.792 ..  +1.000                                            0
+
+--------------------------------------------------------------------------------------------
+  VERDICTS
+--------------------------------------------------------------------------------------------
+    DEGRADED      297  ( 52.4 %)
+    PASS          243  ( 42.9 %)
+    FAIL           27  (  4.8 %)
+
+============================================================================================

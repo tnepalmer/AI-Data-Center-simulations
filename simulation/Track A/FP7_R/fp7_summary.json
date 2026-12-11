@@ -1,0 +1,320 @@
+{
+ "cct": {
+  "nuscale|real|island": {
+   "last_stable": 24,
+   "first_unstable": 30,
+   "uv_trip_from": null
+  },
+  "nuscale|real|tied": {
+   "last_stable": 30,
+   "first_unstable": null,
+   "uv_trip_from": null
+  },
+  "nuscale|placeholder|island": {
+   "last_stable": 18,
+   "first_unstable": 24,
+   "uv_trip_from": null
+  },
+  "nuscale|placeholder|tied": {
+   "last_stable": 30,
+   "first_unstable": null,
+   "uv_trip_from": null
+  },
+  "natrium|real|island": {
+   "last_stable": 30,
+   "first_unstable": 36,
+   "uv_trip_from": null
+  },
+  "natrium|real|tied": {
+   "last_stable": 30,
+   "first_unstable": null,
+   "uv_trip_from": null
+  },
+  "natrium|placeholder|island": {
+   "last_stable": 18,
+   "first_unstable": 24,
+   "uv_trip_from": null
+  },
+  "natrium|placeholder|tied": {
+   "last_stable": 30,
+   "first_unstable": null,
+   "uv_trip_from": null
+  },
+  "bwrx300|real|island": {
+   "last_stable": 24,
+   "first_unstable": 30,
+   "uv_trip_from": null
+  },
+  "bwrx300|real|tied": {
+   "last_stable": 30,
+   "first_unstable": null,
+   "uv_trip_from": null
+  },
+  "bwrx300|placeholder|island": {
+   "last_stable": 18,
+   "first_unstable": 24,
+   "uv_trip_from": null
+  },
+  "bwrx300|placeholder|tied": {
+   "last_stable": 30,
+   "first_unstable": null,
+   "uv_trip_from": null
+  },
+  "bwrx300_gfm|real|island": {
+   "last_stable": null,
+   "first_unstable": 3,
+   "uv_trip_from": null
+  },
+  "bwrx300_gfm|real|tied": {
+   "last_stable": null,
+   "first_unstable": 6,
+   "uv_trip_from": null
+  },
+  "bwrx300_gfm|placeholder|island": {
+   "last_stable": null,
+   "first_unstable": 3,
+   "uv_trip_from": null
+  },
+  "bwrx300_gfm|placeholder|tied": {
+   "last_stable": 30,
+   "first_unstable": null,
+   "uv_trip_from": null
+  }
+ },
+ "n1": {
+  "nuscale|real|all assets": {
+   "collapsed": "False",
+   "nadir_hz": "59.272",
+   "margin_s1_mhz": "-27.8",
+   "margin_s2_mhz": "772.2",
+   "relay_ops": "UFLS_S1",
+   "shed_mw": "23.7",
+   "gfm_i_peak_pu": ""
+  },
+  "nuscale|real|slow BESS out": {
+   "collapsed": "False",
+   "nadir_hz": "59.172",
+   "margin_s1_mhz": "-127.6",
+   "margin_s2_mhz": "672.4",
+   "relay_ops": "UFLS_S1",
+   "shed_mw": "23.7",
+   "gfm_i_peak_pu": ""
+  },
+  "nuscale|real|fast layer out": {
+   "collapsed": "False",
+   "nadir_hz": "59.251",
+   "margin_s1_mhz": "-49.1",
+   "margin_s2_mhz": "750.9",
+   "relay_ops": "UFLS_S1",
+   "shed_mw": "23.7",
+   "gfm_i_peak_pu": ""
+  },
+  "nuscale|placeholder|all assets": {
+   "collapsed": "False",
+   "nadir_hz": "59.269",
+   "margin_s1_mhz": "-31.5",
+   "margin_s2_mhz": "768.5",
+   "relay_ops": "UFLS_S1",
+   "shed_mw": "23.7",
+   "gfm_i_peak_pu": ""
+  },
+  "nuscale|placeholder|slow BESS out": {
+   "collapsed": "False",
+   "nadir_hz": "59.179",
+   "margin_s1_mhz": "-121.2",
+   "margin_s2_mhz": "678.8",
+   "relay_ops": "UFLS_S1",
+   "shed_mw": "23.7",
+   "gfm_i_peak_pu": ""
+  },
+  "nuscale|placeholder|fast layer out": {
+   "collapsed": "False",
+   "nadir_hz": "59.241",
+   "margin_s1_mhz": "-58.6",
+   "margin_s2_mhz": "741.4",
+   "relay_ops": "UFLS_S1",
+   "shed_mw": "23.7",
+   "gfm_i_peak_pu": ""
+  },
+  "natrium|real|all assets": {
+   "collapsed": "False",
+   "nadir_hz": "59.994",
+   "margin_s1_mhz": "693.9",
+   "margin_s2_mhz": "1493.9",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": ""
+  },
+  "natrium|real|slow BESS out": {
+   "collapsed": "False",
+   "nadir_hz": "59.994",
+   "margin_s1_mhz": "693.8",
+   "margin_s2_mhz": "1493.8",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": ""
+  },
+  "natrium|real|fast layer out": {
+   "collapsed": "False",
+   "nadir_hz": "59.992",
+   "margin_s1_mhz": "692.0",
+   "margin_s2_mhz": "1492.0",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": ""
+  },
+  "natrium|real|TES out": {
+   "collapsed": "False",
+   "nadir_hz": "59.994",
+   "margin_s1_mhz": "693.9",
+   "margin_s2_mhz": "1493.9",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": ""
+  },
+  "natrium|placeholder|all assets": {
+   "collapsed": "False",
+   "nadir_hz": "59.995",
+   "margin_s1_mhz": "694.6",
+   "margin_s2_mhz": "1494.6",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": ""
+  },
+  "natrium|placeholder|slow BESS out": {
+   "collapsed": "False",
+   "nadir_hz": "59.995",
+   "margin_s1_mhz": "694.5",
+   "margin_s2_mhz": "1494.5",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": ""
+  },
+  "natrium|placeholder|fast layer out": {
+   "collapsed": "False",
+   "nadir_hz": "59.992",
+   "margin_s1_mhz": "692.2",
+   "margin_s2_mhz": "1492.2",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": ""
+  },
+  "natrium|placeholder|TES out": {
+   "collapsed": "False",
+   "nadir_hz": "59.995",
+   "margin_s1_mhz": "694.6",
+   "margin_s2_mhz": "1494.6",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": ""
+  },
+  "bwrx300|real|all assets": {
+   "collapsed": "True",
+   "nadir_hz": "",
+   "margin_s1_mhz": "",
+   "margin_s2_mhz": "",
+   "relay_ops": "ISLAND COLLAPSE",
+   "shed_mw": "",
+   "gfm_i_peak_pu": ""
+  },
+  "bwrx300|real|slow BESS out": {
+   "collapsed": "True",
+   "nadir_hz": "",
+   "margin_s1_mhz": "",
+   "margin_s2_mhz": "",
+   "relay_ops": "ISLAND COLLAPSE",
+   "shed_mw": "",
+   "gfm_i_peak_pu": ""
+  },
+  "bwrx300|real|fast layer out": {
+   "collapsed": "True",
+   "nadir_hz": "",
+   "margin_s1_mhz": "",
+   "margin_s2_mhz": "",
+   "relay_ops": "ISLAND COLLAPSE",
+   "shed_mw": "",
+   "gfm_i_peak_pu": ""
+  },
+  "bwrx300|placeholder|all assets": {
+   "collapsed": "True",
+   "nadir_hz": "",
+   "margin_s1_mhz": "",
+   "margin_s2_mhz": "",
+   "relay_ops": "ISLAND COLLAPSE",
+   "shed_mw": "",
+   "gfm_i_peak_pu": ""
+  },
+  "bwrx300|placeholder|slow BESS out": {
+   "collapsed": "True",
+   "nadir_hz": "",
+   "margin_s1_mhz": "",
+   "margin_s2_mhz": "",
+   "relay_ops": "ISLAND COLLAPSE",
+   "shed_mw": "",
+   "gfm_i_peak_pu": ""
+  },
+  "bwrx300|placeholder|fast layer out": {
+   "collapsed": "True",
+   "nadir_hz": "",
+   "margin_s1_mhz": "",
+   "margin_s2_mhz": "",
+   "relay_ops": "ISLAND COLLAPSE",
+   "shed_mw": "",
+   "gfm_i_peak_pu": ""
+  },
+  "bwrx300_gfm|real|all assets": {
+   "collapsed": "False",
+   "nadir_hz": "59.344",
+   "margin_s1_mhz": "44.2",
+   "margin_s2_mhz": "844.2",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": "1.0676"
+  },
+  "bwrx300_gfm|real|grid-forming inverter out": {
+   "collapsed": "True",
+   "nadir_hz": "",
+   "margin_s1_mhz": "",
+   "margin_s2_mhz": "",
+   "relay_ops": "ISLAND COLLAPSE",
+   "shed_mw": "",
+   "gfm_i_peak_pu": ""
+  },
+  "bwrx300_gfm|real|fast layer out": {
+   "collapsed": "False",
+   "nadir_hz": "59.31",
+   "margin_s1_mhz": "10.2",
+   "margin_s2_mhz": "810.2",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": "1.0978"
+  },
+  "bwrx300_gfm|placeholder|all assets": {
+   "collapsed": "False",
+   "nadir_hz": "59.343",
+   "margin_s1_mhz": "42.7",
+   "margin_s2_mhz": "842.7",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": "1.0684"
+  },
+  "bwrx300_gfm|placeholder|grid-forming inverter out": {
+   "collapsed": "True",
+   "nadir_hz": "",
+   "margin_s1_mhz": "",
+   "margin_s2_mhz": "",
+   "relay_ops": "ISLAND COLLAPSE",
+   "shed_mw": "",
+   "gfm_i_peak_pu": ""
+  },
+  "bwrx300_gfm|placeholder|fast layer out": {
+   "collapsed": "False",
+   "nadir_hz": "59.31",
+   "margin_s1_mhz": "10.2",
+   "margin_s2_mhz": "810.2",
+   "relay_ops": "none",
+   "shed_mw": "0",
+   "gfm_i_peak_pu": "1.0978"
+  }
+ }
+}

@@ -1,0 +1,123 @@
+config,network,cycles,variant,solved,stable,stop_t_s,stop_after_clear_s,f_last_hz,v4_last_pu,nadir_hz,f_max_hz,v4_recover_s,gpu_below_uv_s,uv_would_trip,error,elapsed_s
+nuscale,real,3,dip_off,True,True,,,,,59.875,60.178,0.017,0.05,False,,48.0
+nuscale,real,3,dip_on,True,True,,,,,59.873,60.177,0.0,0.05,False,,48.5
+nuscale,real,6,dip_off,True,True,,,,,59.759,60.341,0.038,0.1,False,,48.1
+nuscale,real,6,dip_on,True,True,,,,,59.753,60.339,0.0,0.1,False,,49.0
+nuscale,real,9,dip_on,True,True,,,,,59.625,60.498,0.0,0.15,False,,49.7
+nuscale,real,9,dip_off,True,True,,,,,59.634,60.501,0.05,0.154,False,,52.1
+nuscale,real,12,dip_on,True,True,,,,,59.495,60.653,0.0,0.2,False,,55.1
+nuscale,real,12,dip_off,True,True,,,,,59.506,60.658,0.058,0.208,False,,53.1
+nuscale,real,15,dip_on,True,True,,,,,59.366,60.804,0.0,0.25,False,,52.1
+nuscale,real,15,dip_off,True,True,,,,,59.333,60.81,0.059,0.26,False,,53.8
+nuscale,real,18,dip_off,False,False,5.2522,-0.0478,60.817,0.04,,,,,,TDS did not converge,17.1
+nuscale,real,18,dip_on,True,True,,,,,59.237,60.95,0.0,0.3,False,,58.1
+nuscale,real,24,dip_off,False,False,5.2522,-0.1478,60.817,0.04,,,,,,TDS did not converge,16.0
+nuscale,real,24,dip_on,True,True,,,,,58.976,61.223,0.0,0.4,False,,58.1
+nuscale,real,30,dip_off,False,False,5.2522,-0.2478,60.817,0.04,,,,,,TDS did not converge,16.8
+nuscale,real,30,dip_on,False,False,6.3671,0.8671,59.78,1.173,,,,,,TDS did not converge,24.4
+nuscale,real,36,dip_off,False,False,5.2522,-0.3478,60.817,0.04,,,,,,TDS did not converge,16.6
+nuscale,real,36,dip_on,False,False,6.2545,0.6545,60.709,1.145,,,,,,TDS did not converge,24.1
+nuscale,placeholder,3,dip_on,True,True,,,,,59.882,60.156,0.058,0.05,False,,49.8
+nuscale,placeholder,3,dip_off,True,True,,,,,59.88,60.159,0.054,0.054,False,,51.5
+nuscale,placeholder,6,dip_on,True,True,,,,,59.761,60.317,0.083,0.1,False,,51.4
+nuscale,placeholder,6,dip_off,True,True,,,,,59.76,60.321,0.071,0.112,False,,50.7
+nuscale,placeholder,9,dip_on,True,True,,,,,59.633,60.476,0.092,0.15,False,,45.3
+nuscale,placeholder,9,dip_off,True,True,,,,,59.634,60.481,0.079,0.162,False,,45.1
+nuscale,placeholder,12,dip_on,True,True,,,,,59.491,60.632,0.101,0.2,False,,54.6
+nuscale,placeholder,12,dip_off,True,True,,,,,59.505,60.637,0.087,0.216,False,,53.7
+nuscale,placeholder,15,dip_on,True,True,,,,,59.361,60.782,0.103,0.25,False,,52.1
+nuscale,placeholder,15,dip_off,True,True,,,,,59.375,60.789,0.096,0.266,False,,54.2
+nuscale,placeholder,18,dip_on,True,True,,,,,59.197,60.928,0.111,0.3,False,,56.1
+nuscale,placeholder,18,dip_off,True,True,,,,,59.228,60.937,0.104,0.321,False,,51.4
+nuscale,placeholder,24,dip_off,False,False,5.3052,-0.0948,60.951,0.052,,,,,,TDS did not converge,13.9
+nuscale,placeholder,24,dip_on,False,False,6.2367,0.8367,60.275,1.155,,,,,,TDS did not converge,21.4
+nuscale,placeholder,30,dip_on,False,False,6.2304,0.7304,60.498,1.129,,,,,,TDS did not converge,19.9
+nuscale,placeholder,30,dip_off,False,False,5.3052,-0.1948,60.951,0.052,,,,,,TDS did not converge,13.3
+nuscale,placeholder,36,dip_off,False,False,5.3052,-0.2948,60.951,0.052,,,,,,TDS did not converge,14.2
+nuscale,placeholder,36,dip_on,False,False,6.3033,0.7033,60.592,1.118,,,,,,TDS did not converge,20.3
+natrium,real,3,dip_on,True,True,,,,,59.872,60.177,0.0,0.05,False,,44.0
+natrium,real,3,dip_off,True,True,,,,,59.874,60.178,0.004,0.05,False,,43.3
+natrium,real,6,dip_on,False,False,5.1,0.0,60.338,0.051,,,,,,TDS did not converge,14.7
+natrium,real,6,dip_off,True,True,,,,,59.755,60.344,0.017,0.1,False,,43.0
+natrium,real,9,dip_on,True,True,,,,,59.619,60.497,0.0,0.15,False,,43.6
+natrium,real,9,dip_off,True,True,,,,,59.629,60.506,0.021,0.15,False,,47.3
+natrium,real,12,dip_on,True,True,,,,,59.489,60.651,0.0,0.2,False,,47.2
+natrium,real,12,dip_off,True,True,,,,,59.501,60.664,0.025,0.2,False,,48.3
+natrium,real,15,dip_on,True,True,,,,,59.359,60.8,0.0,0.25,False,,47.3
+natrium,real,15,dip_off,True,True,,,,,59.372,60.817,0.029,0.25,False,,47.0
+natrium,real,18,dip_on,True,True,,,,,59.229,60.943,0.0,0.3,False,,46.5
+natrium,real,18,dip_off,True,True,,,,,59.242,60.964,0.033,0.304,False,,47.6
+natrium,real,24,dip_on,True,True,,,,,58.971,61.208,0.0,0.4,False,,49.2
+natrium,real,24,dip_off,False,False,5.357,-0.043,61.123,0.044,,,,,,TDS did not converge,15.0
+natrium,real,30,dip_off,False,False,5.357,-0.143,61.123,0.044,,,,,,TDS did not converge,15.4
+natrium,real,30,dip_on,True,True,,,,,58.716,61.44,0.0,0.5,False,,50.7
+natrium,real,36,dip_off,False,False,5.357,-0.243,61.123,0.044,,,,,,TDS did not converge,13.2
+natrium,placeholder,3,dip_on,True,True,,,,,59.882,60.156,0.0,0.05,False,,40.1
+natrium,placeholder,3,dip_off,True,True,,,,,59.88,60.158,0.038,0.05,False,,41.9
+natrium,placeholder,6,dip_on,True,True,,,,,59.759,60.318,0.0,0.1,False,,45.7
+natrium,placeholder,6,dip_off,True,True,,,,,59.758,60.323,0.054,0.104,False,,43.7
+natrium,real,36,dip_on,True,True,,,,,59.147,61.636,0.0,0.6,True,,258.2
+natrium,placeholder,9,dip_on,True,True,,,,,59.63,60.476,0.0,0.15,False,,47.0
+natrium,placeholder,9,dip_off,True,True,,,,,59.631,60.485,0.058,0.154,False,,49.3
+natrium,placeholder,12,dip_on,True,True,,,,,59.5,60.63,0.0,0.2,False,,50.1
+natrium,placeholder,12,dip_off,True,True,,,,,59.502,60.643,0.067,0.208,False,,48.8
+natrium,placeholder,15,dip_on,True,True,,,,,59.371,60.779,0.0,0.25,False,,48.3
+natrium,placeholder,15,dip_off,True,True,,,,,59.372,60.795,0.071,0.258,False,,48.8
+natrium,placeholder,18,dip_on,True,True,,,,,59.241,60.923,0.0,0.3,False,,50.5
+natrium,placeholder,18,dip_off,True,True,,,,,59.241,60.942,0.079,0.308,False,,51.8
+natrium,placeholder,24,dip_on,False,False,7.034,1.634,59.543,1.199,,,,,,TDS did not converge,371.8
+natrium,placeholder,24,dip_off,False,False,7.1585,1.7585,59.647,1.199,,,,,,TDS did not converge,423.8
+natrium,placeholder,30,dip_off,False,False,5.4607,-0.0393,61.365,0.059,,,,,,TDS did not converge,19.7
+natrium,placeholder,30,dip_on,False,False,6.748,1.248,59.339,1.198,,,,,,TDS did not converge,209.5
+natrium,placeholder,36,dip_off,False,False,5.4607,-0.1393,61.365,0.059,,,,,,TDS did not converge,13.6
+natrium,placeholder,36,dip_on,False,False,6.5585,0.9585,59.296,1.199,,,,,,TDS did not converge,109.7
+bwrx300,real,3,dip_on,True,True,,,,,59.866,60.2,0.0,0.05,False,,43.2
+bwrx300,real,3,dip_off,True,True,,,,,59.868,60.201,0.017,0.05,False,,44.5
+bwrx300,real,6,dip_on,True,True,,,,,59.736,60.382,0.0,0.1,False,,51.5
+bwrx300,real,6,dip_off,True,True,,,,,59.742,60.384,0.042,0.1,False,,50.0
+bwrx300,real,9,dip_on,True,True,,,,,59.593,60.562,0.0,0.15,False,,50.3
+bwrx300,real,9,dip_off,True,True,,,,,59.603,60.565,0.054,0.154,False,,51.4
+bwrx300,real,12,dip_on,True,True,,,,,59.448,60.738,0.0,0.2,False,,49.4
+bwrx300,real,12,dip_off,True,True,,,,,59.459,60.743,0.058,0.208,False,,49.2
+bwrx300,real,15,dip_off,False,False,5.2339,-0.0161,60.861,0.04,,,,,,TDS did not converge,16.8
+bwrx300,real,15,dip_on,True,True,,,,,59.303,60.91,0.0,0.25,False,,58.6
+bwrx300,real,18,dip_off,False,False,5.2339,-0.0661,60.861,0.04,,,,,,TDS did not converge,14.8
+bwrx300,real,18,dip_on,True,True,,,,,59.158,61.077,0.0,0.3,False,,61.1
+bwrx300,real,24,dip_off,False,False,5.2339,-0.1661,60.861,0.04,,,,,,TDS did not converge,16.7
+bwrx300,real,30,dip_on,False,False,6.3556,0.8556,60.546,1.172,,,,,,TDS did not converge,25.9
+bwrx300,real,24,dip_on,True,True,,,,,58.856,61.395,0.0,0.4,False,,57.0
+bwrx300,real,30,dip_off,False,False,5.2339,-0.2661,60.861,0.04,,,,,,TDS did not converge,14.5
+bwrx300,real,36,dip_on,False,False,6.2491,0.6491,61.075,1.142,,,,,,TDS did not converge,19.4
+bwrx300,real,36,dip_off,False,False,5.2339,-0.3661,60.861,0.04,,,,,,TDS did not converge,14.6
+bwrx300,placeholder,3,dip_on,True,True,,,,,59.873,60.174,0.058,0.05,False,,48.2
+bwrx300,placeholder,3,dip_off,True,True,,,,,59.871,60.177,0.054,0.054,False,,46.5
+bwrx300,placeholder,6,dip_on,True,True,,,,,59.743,60.355,0.083,0.1,False,,49.4
+bwrx300,placeholder,6,dip_off,True,True,,,,,59.741,60.36,0.075,0.112,False,,48.8
+bwrx300,placeholder,9,dip_on,True,True,,,,,59.6,60.534,0.092,0.15,False,,50.3
+bwrx300,placeholder,9,dip_off,True,True,,,,,59.601,60.539,0.083,0.166,False,,50.3
+bwrx300,placeholder,12,dip_on,True,True,,,,,59.446,60.709,0.099,0.2,False,,47.4
+bwrx300,placeholder,12,dip_off,True,True,,,,,59.457,60.716,0.092,0.216,False,,47.9
+bwrx300,placeholder,15,dip_on,True,True,,,,,59.295,60.881,0.109,0.25,False,,50.2
+bwrx300,placeholder,15,dip_off,True,True,,,,,59.311,60.889,0.1,0.271,False,,49.0
+bwrx300,placeholder,18,dip_off,False,False,5.2873,-0.0127,61.015,0.051,,,,,,TDS did not converge,11.3
+bwrx300,placeholder,24,dip_on,False,False,6.2309,0.8309,60.513,1.153,,,,,,TDS did not converge,18.9
+bwrx300,placeholder,24,dip_off,False,False,5.2873,-0.1127,61.015,0.051,,,,,,TDS did not converge,13.0
+bwrx300,placeholder,18,dip_on,True,True,,,,,59.147,61.047,0.114,0.3,False,,49.7
+bwrx300,placeholder,30,dip_off,False,False,5.2873,-0.2127,61.015,0.051,,,,,,TDS did not converge,13.1
+bwrx300,placeholder,30,dip_on,False,False,6.2313,0.7313,60.779,1.129,,,,,,TDS did not converge,19.8
+bwrx300,placeholder,36,dip_off,False,False,5.2873,-0.3127,61.015,0.051,,,,,,TDS did not converge,13.0
+bwrx300,placeholder,36,dip_on,False,False,6.3072,0.7072,60.901,1.118,,,,,,TDS did not converge,21.2
+nuscale,real,36,dip_on_h480,False,False,6.2534,0.6534,60.59,1.144,,,,,,TDS did not converge,33.1
+nuscale,real,30,dip_on_h480,False,False,6.3546,0.8546,59.572,1.171,,,,,,TDS did not converge,34.8
+nuscale,placeholder,30,dip_on_h480,False,False,6.2314,0.7314,60.352,1.129,,,,,,TDS did not converge,30.3
+nuscale,placeholder,24,dip_on_h480,False,False,6.2351,0.8351,59.628,1.155,,,,,,TDS did not converge,32.2
+natrium,real,6,dip_on_h480,False,False,5.1,0.0,60.33,0.051,,,,,,TDS did not converge,19.0
+nuscale,placeholder,36,dip_on_h480,False,False,6.3029,0.7029,60.484,1.118,,,,,,TDS did not converge,27.5
+natrium,placeholder,30,dip_on_h480,False,False,6.7664,1.2664,59.089,1.199,,,,,,TDS did not converge,246.9
+natrium,placeholder,24,dip_on_h480,False,False,7.0186,1.6186,59.236,1.199,,,,,,TDS did not converge,387.9
+natrium,placeholder,36,dip_on_h480,False,False,6.5585,0.9585,59.132,1.199,,,,,,TDS did not converge,148.1
+bwrx300,real,30,dip_on_h480,False,False,6.3513,0.8513,60.365,1.171,,,,,,TDS did not converge,40.8
+bwrx300,real,36,dip_on_h480,False,False,6.2483,0.6483,60.942,1.142,,,,,,TDS did not converge,36.1
+bwrx300,placeholder,24,dip_on_h480,False,False,6.2348,0.8348,60.349,1.154,,,,,,TDS did not converge,35.1
+bwrx300,placeholder,30,dip_on_h480,False,False,6.2317,0.7317,60.637,1.128,,,,,,TDS did not converge,33.4
+bwrx300,placeholder,36,dip_on_h480,False,False,6.3069,0.7069,60.79,1.119,,,,,,TDS did not converge,33.9

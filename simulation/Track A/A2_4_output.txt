@@ -1,0 +1,233 @@
+============================================================================================
+A2.4  UPS TOPOLOGY, LV PLANE, AND WHAT TRACK C IS BACKING UP
+============================================================================================
+
+--------------------------------------------------------------------------------------------
+  ITEM 5 — power-shelf redundancy.  The vendor documents do NOT conflict.
+--------------------------------------------------------------------------------------------
+  NVIDIA reference architecture: 8 shelves x 33 kW = 264 kW installed
+  Rack draw: 142 kW nominal, 155 kW peak (HPE QuickSpecs)
+  Shelves needed: 4.30 -> 5 at nominal, 4.70 -> 5 at peak
+  Installed / draw = 1.86x
+
+    4+4:     132 kW working   vs 142 kW nominal NO   vs 155 kW peak NO 
+    5+3:     165 kW working   vs 142 kW nominal OK   vs 155 kW peak OK 
+    6+2:     198 kW working   vs 142 kW nominal OK   vs 155 kW peak OK 
+
+  ** 4+4 is ARITHMETICALLY IMPOSSIBLE for GB300 ** — 132 kW of
+  working capacity cannot carry a 142 kW rack.  So the
+  Supermicro '8 shelves = 132 kW' figure is NOT a shelf-capacity
+  statement for this rack.  132 kW is the published GB200 NVL72
+  rack rating (HPE QuickSpecs).  The two documents describe
+  DIFFERENT RACKS and were never in conflict.
+
+  RESOLVED: 5 working + 3 redundant = N+3 at the shelf level,
+  sized on the 155 kW peak.  The rack survives loss of 3 of 8 shelves.
+  That is BETTER than 2N, and it means rack-level power redundancy
+  is ALREADY SOLVED — no UPS is needed for shelf failure, only for
+  UPSTREAM events.
+
+--------------------------------------------------------------------------------------------
+  THE TIME AXIS — what each candidate actually covers
+--------------------------------------------------------------------------------------------
+  In-rack capacitance: 65 J/GPU x 72 = 4680 J = 4.68 kJ per rack
+     at 142 kW (nominal): 33.0 ms = 2.0 cycles at 60 Hz
+     at 155 kW (peak): 30.2 ms = 1.8 cycles at 60 Hz
+  NVIDIA describes these as SMOOTHING capacitors and claims no
+  ride-through duration.  Treat ~35 ms as a derived bound, not a spec.
+
+  OCP ORv3 BBU shelf: 18 kW nominal / 27 kW peak, 240 s at 15 kW = 1.00 kWh usable
+     to carry a 142 kW rack needs 8 shelves (16 OU of a ~44 OU rack = 36 % of the rack)
+     duration that buys: 203 s — vastly more than needed
+     ** The ORv3 BBU is POWER-limited, not energy-limited, at this
+     density.  It was designed for 15-18 kW racks. **
+
+--------------------------------------------------------------------------------------------
+  THE REQUIREMENT — and why it is ~1 s here, not minutes
+--------------------------------------------------------------------------------------------
+  ITIC (CBEMA) rev 2000, the IT-equipment envelope:
+     0 V dropout            20 ms
+     sag to 70 %           500 ms
+     sag to 80 %         10000 ms
+  ERCOT NOGRR282 Large Electronic Load (A4.1), binding at >= 75 MW:
+     0.50-0.80 pu          500 ms
+     0.80-0.90 pu         2000 ms
+
+  Binding case: ERCOT 0.5 s at 0.50-0.80 pu.  Design to 1 s.
+  There is NO generator start to bridge — the SMR is already running
+  and synchronised (decision A4-a).  The classic 240 s BBU and the
+  5-30 min centralised UPS are both sized for a problem this campus
+  does not have.
+
+  Energy to hold the whole IT tier for 1 s: 216.4 MW x 1 s = 60.1 kWh
+  For scale, the Track C slow fleet is ~200 MWh — this is 0.030 % of it.
+  ** The requirement is trivial in ENERGY and entirely about WHERE
+  the energy sits and whether it can ISOLATE the load. **
+
+--------------------------------------------------------------------------------------------
+  OPTION B — centralised UPS: what the series stage costs
+--------------------------------------------------------------------------------------------
+  mode                          eff   loss MW    GWh/yr    $M/yr   heat MW
+  double conversion VFI       97.0%      6.69      58.6     3.52      6.69
+  dynamic online              98.3%      3.74      32.8     1.97      3.74
+  line-interactive VI         99.0%      2.19      19.1     1.15      2.19
+  eco / VFD                   99.5%      1.09       9.5     0.57      1.09
+
+  The VFI-to-eco delta is ~5 MW and ~$2.6 M/yr — real, but not
+  architecture-deciding.  The stronger objection is that every watt
+  of that loss is ALSO heat the A1.3 cooling plant must reject, and
+  that a series stage at 250 MW must itself be N+1.
+
+--------------------------------------------------------------------------------------------
+  OPTION C — BESS as UPS.  The objection is TOPOLOGICAL, not temporal.
+--------------------------------------------------------------------------------------------
+  The usual argument against a BESS-as-UPS is 'too slow'.  That is the
+  WEAK argument, and a reviewer will break it: grid-forming inverters
+  respond in 1-2 ms and IEEE 2800-2022 defines the class.
+
+  The argument that holds is SERIES vs PARALLEL:
+     a UPS is IN SERIES with the load.  It DECOUPLES the load from the
+        upstream bus.  Whatever happens upstream, the load sees the
+        inverter output.  IEC 62040-3 VFI classifies exactly this.
+     a BESS is IN PARALLEL at bus 5.  It can only SUPPORT bus voltage.
+        For a fault between bus 5 and the rack, the BESS is on the
+        wrong side of the fault and contributes fault current, not
+        ride-through.
+
+  ** No standard certifies 'BESS replaces UPS'.  IEEE 1547 and 2800
+  protect the GRID from the DER; they say nothing about protecting a
+  LOAD from the grid.  That is IEC 62040-3 territory, and no BESS
+  product is listed to it. **
+
+--------------------------------------------------------------------------------------------
+  ITEM 4 — the LV plane.  Fault duty computed, not asserted.
+--------------------------------------------------------------------------------------------
+  MV source, from A2.3: 38.4 kA at 34.5 kV = 2295 MVA short-circuit at bus 4
+  Transformer %Z 6.5 % nominal, ANSI C57.12.00 tolerance +/-7.5 % -> worst case 6.01 %
+  Motor contribution at the IT unit substations is taken as ZERO: the
+  connected load is rack PSUs, which are non-regenerative.  Cooling
+  unit substations are a separate case and are NOT covered here.
+
+  plane        kVA    LV A   Isc nom  Isc worst  AIC tier  units  pods/unit
+  415         3000    4174      62.9       67.9        85     96       2.00   
+  480         3000    3608      54.4       58.7        65     96       2.00   
+  480         3750    4511      67.7       73.0        85     80       2.44   
+
+  ** 480 V buys EITHER the cheaper breaker class OR the smaller unit
+  count -- not both. **  At 3000 kVA the worst-case duty drops from
+  67.9 kA to 58.7 kA and clears the 65 kA tier; at 3750 kVA it
+  rises to 73.0 kA and needs 85 kA again.  A2.2 assumed the 80-unit
+  option came free.  It does not.
+
+  And 3750 kVA gives 2.44 pods per transformer -- the same
+  rounding artefact A2.2 rejected 2500 kVA for.
+
+  Rough trade: 16 fewer unit substations at $250-350 k installed = $4.0-5.6 M saved,
+  against a 65->85 kA uplift on 80 line-ups at $20-35 k = $1.6-2.8 M.
+  CAPEX favours 3750 kVA.  It is rejected anyway -- see below.
+
+--------------------------------------------------------------------------------------------
+  ITEM 4 continued — 800 VDC, and a claim that needs correcting
+--------------------------------------------------------------------------------------------
+  ** NVIDIA's two 800 VDC numbers have DIFFERENT baselines. **
+     'up to 5 % end-to-end efficiency'  is vs in-rack 54 VDC busbar
+     '45 % less copper'                 is vs 415 VAC
+  Quoting them as one claim against one architecture is a misreading,
+  and it is the kind of thing a reviewer catches.
+
+  Readiness FOR : NVIDIA Kyber production 2027; OCP Diablo 400
+                  (+/-400 VDC, Meta + Microsoft + Google); MV-input
+                  rectifiers exist at 3.5 MW.
+  Readiness AGAINST: ORNL (arXiv 2606.25095) documents demonstrated
+                  solid-state transformers only at 6.6-13.2 kV and
+                  0.35-1 MW -- two orders below a 3 MW unit sub.
+                  No DC-side arc-flash method in IEEE 1584-2018.
+                  No listed 800 VDC LV protective device class.
+  Effect if adopted: RECTIFIER_EFF 0.985 vs 1.000, i.e.
+  a modelled saving of 3.25 MW -- inside the
+  uncertainty of the loss model itself.  NOT a freeze-gate input.
+
+--------------------------------------------------------------------------------------------
+  THE RESOLUTION — this campus never performs a source transfer
+--------------------------------------------------------------------------------------------
+  Every UPS sizing argument above assumes the load's SOURCE CHANGES.
+  Under decision A4-a it does not:
+     normal state   grid-parallel, SMR synchronised and carrying load
+     islanding      the GRID-TIE BREAKER OPENS.  The SMR does not
+                    start, transfer, or pick up -- it was already there.
+  The load's source is CONTINUOUS through the event.  What the racks
+  see is a frequency and voltage TRANSIENT, not an interruption.
+
+  That transient is exactly what A4 measures in ANDES.  So the UPS
+  question for this campus is a RIDE-THROUGH question already inside
+  the existing model -- not a stored-energy sizing question.
+
+  A2.3 measured bus 8 at 0.863 pu during a bus-6 fault.
+  Against the envelopes:
+     ITIC   shallowest sag limit is 'to 80 % for 10 s'.  0.863 pu is
+            ABOVE 0.80 pu, so the event is in ITIC's NO-INTERRUPTION region for any duration.
+     ERCOT  the 0.5 s obligation applies over 0.50-0.80 pu.  0.863 pu is
+            above that band -- continuous operation is required and is achievable.
+     UV trip setting 0.70 pu -> margin +0.163 pu
+
+  The residual case is a fault on a hall's OWN MV bus or LV bus.
+  There, any campus-level UPS or BESS is on the wrong side of the
+  fault.  That hall is lost -- 24.99 MW, 12.5 % of campus -- and the
+  fix is fault isolation and one-line topology (A2.6), not storage.
+
+--------------------------------------------------------------------------------------------
+  WHAT TRACK C'S STORAGE IS ACTUALLY BACKING UP
+--------------------------------------------------------------------------------------------
+  NOT the IT load.  Track C's BESS sits in PARALLEL at bus 5 and
+  cannot decouple anything.  What it backs up is the ISLAND ITSELF:
+     1. frequency response -- arresting ROCOF and the UFLS-S1 margin.
+        A4.5 showed this is a BANDWIDTH problem: utilisation is only
+        20-26 %, and retuning beat adding MW by ~13x.
+     2. SMR load-following -- absorbing the AI swing (A4.1: 37.5 % of
+        GPU load in 2 s on training) that the reactor cannot follow.
+     3. voltage support at bus 5 and reactive margin.
+     4. energy through an SMR forced outage or refuelling, IF Track C
+        is sized for it -- a separate decision, not this one.
+  ** Track C should be sized on ROCOF, swing rate and controller
+  bandwidth.  It should NOT carry a UPS autonomy requirement, and any
+  sizing that does is sizing for a duty this architecture does not
+  impose. **
+
+--------------------------------------------------------------------------------------------
+  DECISION
+--------------------------------------------------------------------------------------------
+  A2.4-a  LV plane: 480 VAC, 3000 kVA unit substations, 96 campus-wide.
+          - clears the 65 kA AIC tier at worst-case %Z (58.7 kA)
+          - keeps A2.2's 2-pods-per-transformer mapping
+          - LV secondary 3608 A vs the 5000 A section ceiling
+          - RECTIFIER_EFF stays 1.000; item 4 CLOSED for the freeze
+          - 3750 kVA/80 units is cheaper but reintroduces both the
+            85 kA class and the pod rounding artefact
+
+  A2.4-b  No centralised UPS.  No rack BBU.  Ride-through only.
+          - the campus performs no source transfer (A4-a)
+          - in-rack capacitance covers the 33 ms notch
+          - a 216 MW series stage would cost 6.7 MW of loss and heat
+          - ORv3 BBU is power-limited: 16 OU of a 44 OU rack
+
+  A2.4-c  Item 5 CLOSED: 5 working + 3 redundant power shelves (N+3).
+          The Supermicro/NVIDIA conflict was a GB200-vs-GB300 mixup.
+
+  RISK CHECKED AND CLOSED: the 33 kW ORv3 HPR shelf is dual-rated.
+     Advanced Energy 33 kW ORv3 HPR datasheet: '346 to 480 VAC 3 phase
+        5 wire Wye', absolute limit 0-528 V
+     Vertiv PowerDirect Rack 33 kW: 'accepts 400/230 to 480/277 VAC'
+     Lenovo GB300 NVL72 product guide: 'Wide input voltage range of
+        200-277VAC (346-480 VAC WYE 5 wires)'
+  415 V is MID-RANGE, not the ceiling, and no source ties output
+  rating to input voltage.  Caveat: NVIDIA, HPE and Supermicro are all
+  SILENT on shelf input voltage, and the OCP base spec was
+  unreachable, so this rests on component vendor datasheets plus one
+  integrator rack document -- not a first-party NVIDIA statement.
+
+  BONUS for A2.5 -- 480 V also cuts the rack whip current:
+     415 V: shelf 45.9 A/phase, rack at 142 kW 198 A, at 155 kW peak 216 A
+     480 V: shelf 39.7 A/phase, rack at 142 kW 171 A, at 155 kW peak 186 A
+     -> 14 % less busway and whip copper for the same kW.  A2.5 owns the sizing.
+
+============================================================================================

@@ -1,0 +1,72 @@
+==============================================================================
+A1.6  PUE / WUE VERIFICATION OF THE LOAD MODEL
+==============================================================================
+
+[FACILITY BREAKDOWN]          design day  annual avg
+  IT at rack PDU (T1)              199.9       199.9  MW
+  Network + storage (T3)            16.5        16.5  MW
+  Cooling (T2)                      20.6        13.4  MW
+  BOP (T4)                           0.3         0.3  MW
+  Distribution losses (T5)           3.6         3.5  MW
+  --------------------------------------------------
+  FACILITY TOTAL                   240.8       233.6  MW
+  IT total (ISO 30134-2)           216.4       216.4  MW
+  cooling ratio used              0.0950      0.0620
+
+[PUE]
+  Design-day PUE                     1.113
+  Annualised PUE                     1.079
+  Partial PUE, cooling only          0.095 design / 0.062 annual
+
+[SANITY CHECKS]
+  [PASS] PUE inside the published direct-to-chip band
+         annualised 1.079 vs published 1.05-1.15 (El Capitan 1.08, Azure HBv4 1.11, DOE 'better' 1.1)
+  [PASS] Cooling partial PUE plausible against ASHRAE
+         0.062 annual. ASHRAE cites SuperMUC-NG below 0.07 with warm water + absorption chillers; this design keeps a trim chiller, so slightly above is expected.
+  [PASS] IT denominator follows ISO 30134-2
+         IT = compute + network + storage = 216.4 MW. Using GPU/rack alone (199.9) would report 1.205 - a common misstatement.
+  [PASS] Facility fits the 250 MW nameplate with margin
+         240.8 MW, margin 3.7 %. Design-day is the binding case for the electrical system, not the annual figure.
+  [PASS] Corrected model separates from the old one
+         old constants gave PUE 1.356 on a 312.2 MW facility - an AIR-COOLED number in a liquid-cooled design.
+  [PASS] Electrical input reconciles with heat rejected
+         all 240.8 MW of input becomes heat; the cooling model in A1.3 was built to reject IT + network + its own parasitics.
+  [FLAG] Electrical-room heat is accounted for
+         NOT COUNTED: 3.6 MW of transformer and feeder loss is rejected wherever the equipment sits. If unit substations are indoors, that is 3.6 MW of cooling load the model does not carry (~17 % of the cooling tier). A2.2 decides indoor vs outdoor.
+
+[WUE]  closes the open item flagged in A1.3
+  Adiabatic operating hours          1,314 h/yr
+  Annual water consumption           386,513 m3
+                                     102.1 M gal
+                                     313 acre-feet
+  WUE                                0.240 L/kWh (m3/MWh)
+  [PASS] WUE beats published evaporative benchmarks
+         0.240 vs Equinix 2023 portfolio 1.07 and evaporative-only 1.63; evaporative can reach 2.5. Air-cooled = 0.
+  [FLAG] Water demand is not a siting non-issue
+         313 acre-feet/yr in a hot-dry basin is a permitting item, not a rounding error. NVIDIA quotes conventional designs at 2.6 M gal/MW/yr; this is 0.44 M gal/MW/yr (6x better) but NOT zero.
+
+[THE WATER-VERSUS-POWER TRADE]  for Track D
+  Dry-only (no adiabatic): chiller duty must rise to ~0.55
+    cooling ratio      0.0950 -> 0.1281
+    facility           240.8 -> 248.1 MW   (+7.3 MW)
+    design PUE         1.113 -> 1.146
+    annual energy cost +54,030 MWh/yr
+    water saved         386,513 m3/yr
+    implied cost of avoided water at $50/MWh: $6.99/m3
+  -> Adiabatic is the cheaper answer ON PRICE. It is only the wrong
+     answer if water cannot be bought at any price, which in a
+     hot-dry basin is a real possibility. SITE SELECTION QUESTION.
+
+[A CATEGORY WARNING]
+  PUE is an ANNUAL ENERGY ratio. The microgrid is sized by
+  INSTANTANEOUS POWER at the worst moment. The annualised 1.079
+  is the right number for a sustainability report and the WRONG one
+  for generator, BESS or feeder sizing - use the design-day 1.113
+  and the A1.5 tier table. Do not let PUE leak into the electrical
+  design as a shortcut.
+
+==============================================================================
+RESULT: 7/9 checks pass, 2 flagged for follow-up (both are A2 scope).
+The load model is INTERNALLY CONSISTENT and lands where a real
+liquid-cooled AI facility lands. No upstream defect found.
+==============================================================================

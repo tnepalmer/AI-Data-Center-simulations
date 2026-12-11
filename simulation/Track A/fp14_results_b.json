@@ -1,0 +1,218 @@
+[
+ {
+  "combo": 1,
+  "scen": "S1",
+  "moves": 1,
+  "score": 70.9,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9693,
+  "v_gpu": 0.9889,
+  "v_band": 0.0339,
+  "vq": [
+   4.2,
+   5.3,
+   4.0,
+   2.3
+  ],
+  "secs": 20.2
+ },
+ {
+  "combo": 1,
+  "scen": "S2",
+  "moves": 1,
+  "score": 79.2,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9795,
+  "v_gpu": 0.9919,
+  "v_band": 0.0238,
+  "vq": [
+   4.8,
+   5.5,
+   4.0,
+   2.8
+  ],
+  "secs": 5.0
+ },
+ {
+  "combo": 1,
+  "scen": "S6",
+  "moves": 1,
+  "score": 75.8,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9686,
+  "v_gpu": 0.9893,
+  "v_band": 0.0387,
+  "vq": [
+   4.1,
+   5.4,
+   4.0,
+   2.1
+  ],
+  "secs": 12.2
+ },
+ {
+  "combo": 1,
+  "scen": "S7a",
+  "moves": 1,
+  "score": 72.5,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9707,
+  "v_gpu": 0.989,
+  "v_band": 0.0324,
+  "vq": [
+   4.2,
+   5.3,
+   4.0,
+   2.4
+  ],
+  "secs": 7.2
+ },
+ {
+  "combo": 28,
+  "scen": "S1",
+  "moves": 1,
+  "score": 38.6,
+  "verdict": "FAIL",
+  "err": null,
+  "v_min": 0.9694,
+  "v_gpu": 0.989,
+  "v_band": 0.0338,
+  "vq": [
+   4.2,
+   5.3,
+   4.0,
+   2.3
+  ],
+  "secs": 34.1
+ },
+ {
+  "combo": 28,
+  "scen": "S2",
+  "moves": 1,
+  "score": 77.2,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9795,
+  "v_gpu": 0.9918,
+  "v_band": 0.0238,
+  "vq": [
+   4.8,
+   5.5,
+   4.0,
+   2.8
+  ],
+  "secs": 15.3
+ },
+ {
+  "combo": 28,
+  "scen": "S6",
+  "moves": 1,
+  "score": 72.2,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9688,
+  "v_gpu": 0.988,
+  "v_band": 0.0393,
+  "vq": [
+   4.1,
+   5.3,
+   4.0,
+   2.0
+  ],
+  "secs": 12.1
+ },
+ {
+  "combo": 28,
+  "scen": "S7a",
+  "moves": 1,
+  "score": 0.0,
+  "verdict": "FAIL",
+  "err": null,
+  "v_min": 0.9602,
+  "v_gpu": 0.977,
+  "v_band": 0.0509,
+  "vq": [
+   3.6,
+   4.6,
+   4.0,
+   1.5
+  ],
+  "secs": 10.0
+ },
+ {
+  "combo": 55,
+  "scen": "S1",
+  "moves": 1,
+  "score": 71.4,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9687,
+  "v_gpu": 0.9885,
+  "v_band": 0.0347,
+  "vq": [
+   4.1,
+   5.3,
+   4.0,
+   2.3
+  ],
+  "secs": 19.8
+ },
+ {
+  "combo": 55,
+  "scen": "S2",
+  "moves": 1,
+  "score": 79.6,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9792,
+  "v_gpu": 0.9918,
+  "v_band": 0.0241,
+  "vq": [
+   4.8,
+   5.5,
+   4.0,
+   2.8
+  ],
+  "secs": 15.2
+ },
+ {
+  "combo": 55,
+  "scen": "S6",
+  "moves": 1,
+  "score": 77.2,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9688,
+  "v_gpu": 0.9884,
+  "v_band": 0.0384,
+  "vq": [
+   4.1,
+   5.3,
+   4.0,
+   2.1
+  ],
+  "secs": 12.6
+ },
+ {
+  "combo": 55,
+  "scen": "S7a",
+  "moves": 1,
+  "score": 40.4,
+  "verdict": "FAIL",
+  "err": null,
+  "v_min": 0.9694,
+  "v_gpu": 0.9882,
+  "v_band": 0.0339,
+  "vq": [
+   4.2,
+   5.3,
+   4.0,
+   2.3
+  ],
+  "secs": 38.9
+ }
+]

@@ -1,0 +1,382 @@
+{
+ "q12": {
+  "loss_fraction_of_served": 0.01511,
+  "full_served_mw": 238.3,
+  "rows": [
+   {
+    "phase": "checkpoint",
+    "columns_mw": 89.2,
+    "published_total_mw": 90.8,
+    "residual_mw": 1.6,
+    "predicted_bop_plus_loss_mw": 1.652,
+    "error_mw": 0.052
+   },
+   {
+    "phase": "gpu shutdown",
+    "columns_mw": 20.5,
+    "published_total_mw": 21.1,
+    "residual_mw": 0.6,
+    "predicted_bop_plus_loss_mw": 0.614,
+    "error_mw": 0.014
+   },
+   {
+    "phase": "thermal decay",
+    "columns_mw": 18.6,
+    "published_total_mw": 19.2,
+    "residual_mw": 0.6,
+    "predicted_bop_plus_loss_mw": 0.586,
+    "error_mw": -0.014
+   }
+  ],
+  "max_abs_error_mw": 0.052
+ },
+ "cooling_lag": {
+  "start_mw": 21.6,
+  "floor_mw": 7.9,
+  "tau_s": 130.0,
+  "mean_over_240s_mw": 14.15,
+  "a15_phase0_cooling_mw": 14.0,
+  "error_mw": 0.15,
+  "mean_over_60s_mw": 18.874,
+  "instantaneous_at_t0_mw": 21.6,
+  "note": "the ANDES window and the staircase are the same curve sampled over different intervals"
+ },
+ "staircase": {
+  "rows": [
+   {
+    "phase": "checkpoint",
+    "seconds": 240.0,
+    "mw_held": 90.8,
+    "mw_shed": 90.8,
+    "mwh_held": 6.053,
+    "mwh_shed": 6.053
+   },
+   {
+    "phase": "gpu shutdown",
+    "seconds": 120.0,
+    "mw_held": 21.1,
+    "mw_shed": 21.1,
+    "mwh_held": 0.703,
+    "mwh_shed": 0.703
+   },
+   {
+    "phase": "thermal decay",
+    "seconds": 1200.0,
+    "mw_held": 19.2,
+    "mw_shed": 4.5,
+    "mwh_held": 6.4,
+    "mwh_shed": 1.5
+   }
+  ],
+  "total_held_mwh": 13.157,
+  "total_shed_mwh": 8.257,
+  "a15_published_held": 13.2,
+  "a15_published_shed": 8.3,
+  "delta_held": -0.043,
+  "delta_shed": -0.043
+ },
+ "hold_curve": [
+  {
+   "fleet_mwh": 50.0,
+   "after_shutdown_held_mwh": 36.84,
+   "hours_at_18_4mw": 2.0,
+   "after_shutdown_shed_mwh": 41.74,
+   "hours_at_3_7mw": 11.28
+  },
+  {
+   "fleet_mwh": 100.0,
+   "after_shutdown_held_mwh": 86.84,
+   "hours_at_18_4mw": 4.72,
+   "after_shutdown_shed_mwh": 91.74,
+   "hours_at_3_7mw": 24.8
+  },
+  {
+   "fleet_mwh": 150.0,
+   "after_shutdown_held_mwh": 136.84,
+   "hours_at_18_4mw": 7.44,
+   "after_shutdown_shed_mwh": 141.74,
+   "hours_at_3_7mw": 38.31
+  },
+  {
+   "fleet_mwh": 200.0,
+   "after_shutdown_held_mwh": 186.84,
+   "hours_at_18_4mw": 10.15,
+   "after_shutdown_shed_mwh": 191.74,
+   "hours_at_3_7mw": 51.82
+  },
+  {
+   "fleet_mwh": 300.0,
+   "after_shutdown_held_mwh": 286.84,
+   "hours_at_18_4mw": 15.59,
+   "after_shutdown_shed_mwh": 291.74,
+   "hours_at_3_7mw": 78.85
+  },
+  {
+   "fleet_mwh": 400.0,
+   "after_shutdown_held_mwh": 386.84,
+   "hours_at_18_4mw": 21.02,
+   "after_shutdown_shed_mwh": 391.74,
+   "hours_at_3_7mw": 105.88
+  }
+ ],
+ "min_fleet": {
+  "shut_down_fabric_held": {
+   "energy_to_safe_state_mwh": 13.16,
+   "with_reserve_mwh": 14.47,
+   "rated_fleet_mwh": 16.08
+  },
+  "shut_down_fabric_shed": {
+   "energy_to_safe_state_mwh": 8.26,
+   "with_reserve_mwh": 9.08,
+   "rated_fleet_mwh": 10.09
+  },
+  "assumptions": {
+   "reserve_frac": 0.1,
+   "depth_of_discharge": 0.9,
+   "window_measured_mwh": 1.35949
+  },
+  "binding": {
+   "from_energy_mwh": 16.08,
+   "from_power_at_0p5C_mwh": 600.0,
+   "binds": "power",
+   "ratio": 37.3,
+   "note": "the C-rate of commodity cells sets the fleet, not the shut-down energy; sizing on energy alone understates it ~37x"
+  }
+ },
+ "A1_c30_retain0_step30": {
+  "ok": true,
+  "effective_step_s": 0.03333333333333333,
+  "former_mw": 250.0,
+  "retain_mw": 0.0,
+  "enforce": false,
+  "e_usable_mwh": 1000000000.0,
+  "e_event_mwh_callback": 0.54292,
+  "e_event_mwh_trace": 0.54292,
+  "agreement_pct": 0.001,
+  "e_former_only_mwh": 0.50667,
+  "peak_mw": 254.03,
+  "peak_pu": 1.0161,
+  "nadir_hz": 59.7042,
+  "final_hz": 59.9678,
+  "settled_former_mw": 38.158,
+  "settled_fleet_mw": 39.005,
+  "settled_sd_mw": 0.0,
+  "t_cross_59_3": null,
+  "t_cross_58_5": null,
+  "t_depleted": null,
+  "clamped": false,
+  "p_at_clamp_mw": NaN,
+  "p_after_clamp_mw": null,
+  "cb_period_ms": 16.57
+ },
+ "A2_c30_retain0_step240": {
+  "ok": true,
+  "effective_step_s": 0.004166666666666667,
+  "former_mw": 250.0,
+  "retain_mw": 0.0,
+  "enforce": false,
+  "e_usable_mwh": 1000000000.0,
+  "e_event_mwh_callback": 0.54293,
+  "e_event_mwh_trace": 0.54293,
+  "agreement_pct": 0.001,
+  "e_former_only_mwh": 0.50664,
+  "peak_mw": 253.85,
+  "peak_pu": 1.0154,
+  "nadir_hz": 59.6487,
+  "final_hz": 59.9678,
+  "settled_former_mw": 38.15,
+  "settled_fleet_mw": 39.005,
+  "settled_sd_mw": 0.0,
+  "t_cross_59_3": null,
+  "t_cross_58_5": null,
+  "t_depleted": null,
+  "clamped": false,
+  "p_at_clamp_mw": NaN,
+  "p_after_clamp_mw": null,
+  "cb_period_ms": 1.19
+ },
+ "A3_ckpt_300_unenforced": {
+  "ok": true,
+  "effective_step_s": 0.004166666666666667,
+  "former_mw": 300.0,
+  "retain_mw": 58.7,
+  "enforce": false,
+  "e_usable_mwh": 1000000000.0,
+  "e_event_mwh_callback": 1.35949,
+  "e_event_mwh_trace": 1.3595,
+  "agreement_pct": 0.0,
+  "e_former_only_mwh": 1.24068,
+  "peak_mw": 253.88,
+  "peak_pu": 0.8463,
+  "nadir_hz": 59.4023,
+  "final_hz": 59.9377,
+  "settled_former_mw": 92.773,
+  "settled_fleet_mw": 97.836,
+  "settled_sd_mw": 0.01,
+  "t_cross_59_3": null,
+  "t_cross_58_5": null,
+  "t_depleted": null,
+  "clamped": false,
+  "p_at_clamp_mw": NaN,
+  "p_after_clamp_mw": null,
+  "cb_period_ms": 1.91
+ },
+ "A4_ckpt_300_enforced": {
+  "ok": true,
+  "effective_step_s": 0.004166666666666667,
+  "former_mw": 300.0,
+  "retain_mw": 58.7,
+  "enforce": true,
+  "e_usable_mwh": 0.05,
+  "e_event_mwh_callback": 1.35838,
+  "e_event_mwh_trace": 1.35838,
+  "agreement_pct": 0.0,
+  "e_former_only_mwh": 0.27434,
+  "peak_mw": 253.88,
+  "peak_pu": 0.8463,
+  "nadir_hz": 57.0005,
+  "final_hz": 58.6061,
+  "settled_former_mw": 12.401,
+  "settled_fleet_mw": 97.734,
+  "settled_sd_mw": 0.002,
+  "t_cross_59_3": 3.5659,
+  "t_cross_58_5": 3.6284,
+  "t_depleted": 1.8118,
+  "clamped": true,
+  "p_at_clamp_mw": 97.79,
+  "p_after_clamp_mw": 97.74,
+  "cb_period_ms": 1.98
+ },
+ "B_ckpt_250": {
+  "ok": true,
+  "effective_step_s": 0.004166666666666667,
+  "former_mw": 250.0,
+  "retain_mw": 58.7,
+  "enforce": false,
+  "e_usable_mwh": 1000000000.0,
+  "e_event_mwh_callback": 1.35946,
+  "e_event_mwh_trace": 1.35947,
+  "agreement_pct": 0.0,
+  "e_former_only_mwh": 1.23208,
+  "peak_mw": 253.85,
+  "peak_pu": 1.0154,
+  "nadir_hz": 59.2869,
+  "final_hz": 59.9453,
+  "settled_former_mw": 92.888,
+  "settled_fleet_mw": 97.837,
+  "settled_sd_mw": 0.011,
+  "t_cross_59_3": 0.2534,
+  "t_cross_58_5": null,
+  "t_depleted": null,
+  "clamped": false,
+  "p_at_clamp_mw": NaN,
+  "p_after_clamp_mw": null,
+  "cb_period_ms": 1.91
+ },
+ "B_ckpt_275": {
+  "ok": true,
+  "effective_step_s": 0.004166666666666667,
+  "former_mw": 275.0,
+  "retain_mw": 58.7,
+  "enforce": false,
+  "e_usable_mwh": 1000000000.0,
+  "e_event_mwh_callback": 1.35948,
+  "e_event_mwh_trace": 1.35948,
+  "agreement_pct": 0.0,
+  "e_former_only_mwh": 1.23638,
+  "peak_mw": 253.87,
+  "peak_pu": 0.9231,
+  "nadir_hz": 59.35,
+  "final_hz": 59.9412,
+  "settled_former_mw": 92.807,
+  "settled_fleet_mw": 97.836,
+  "settled_sd_mw": 0.011,
+  "t_cross_59_3": null,
+  "t_cross_58_5": null,
+  "t_depleted": null,
+  "clamped": false,
+  "p_at_clamp_mw": NaN,
+  "p_after_clamp_mw": null,
+  "cb_period_ms": 1.91
+ },
+ "B_ckpt_300": {
+  "ok": true,
+  "effective_step_s": 0.004166666666666667,
+  "former_mw": 300.0,
+  "retain_mw": 58.7,
+  "enforce": false,
+  "e_usable_mwh": 1000000000.0,
+  "e_event_mwh_callback": 1.35949,
+  "e_event_mwh_trace": 1.3595,
+  "agreement_pct": 0.0,
+  "e_former_only_mwh": 1.24068,
+  "peak_mw": 253.88,
+  "peak_pu": 0.8463,
+  "nadir_hz": 59.4023,
+  "final_hz": 59.9377,
+  "settled_former_mw": 92.773,
+  "settled_fleet_mw": 97.836,
+  "settled_sd_mw": 0.01,
+  "t_cross_59_3": null,
+  "t_cross_58_5": null,
+  "t_depleted": null,
+  "clamped": false,
+  "p_at_clamp_mw": NaN,
+  "p_after_clamp_mw": null,
+  "cb_period_ms": 1.91
+ },
+ "cross_layer": {
+  "window_measured_fleet_mw": 97.836,
+  "window_static_load_mw": 97.27,
+  "window_losses_mw": 0.566,
+  "a15_phase0_total_mw": 90.8,
+  "gap_mw": 7.036,
+  "cooling_difference_mw": 7.14,
+  "unexplained_mw": -0.104,
+  "verdict": "the two layers reconcile to 0.10 MW once the cooling lag is accounted for"
+ },
+ "crate": {
+  "power_requirement_mw": 300.0,
+  "sustained_mw": 97.8,
+  "energy_requirement_mwh": 13.157,
+  "rows": [
+   {
+    "c_rate": 0.5,
+    "label": "0.5 C - shortest standard (2 h)",
+    "cells_mwh_for_power": 600.0,
+    "ratio_to_energy_need": 45.6,
+    "covers_catalogue": true
+   },
+   {
+    "c_rate": 0.33,
+    "label": "0.33 C - Megapack 2 (3 h)",
+    "cells_mwh_for_power": 909.1,
+    "ratio_to_energy_need": 69.1,
+    "covers_catalogue": false
+   },
+   {
+    "c_rate": 0.25,
+    "label": "0.25 C - 4 h, the volume product",
+    "cells_mwh_for_power": 1200.0,
+    "ratio_to_energy_need": 91.2,
+    "covers_catalogue": false
+   },
+   {
+    "c_rate": 2.0,
+    "label": "2 C - high-power, outside the grid catalogue",
+    "cells_mwh_for_power": 150.0,
+    "ratio_to_energy_need": 11.4,
+    "covers_catalogue": false
+   },
+   {
+    "c_rate": 8.0,
+    "label": "8 C - would fit the duty; no grid product",
+    "cells_mwh_for_power": 37.5,
+    "ratio_to_energy_need": 2.9,
+    "covers_catalogue": false
+   }
+  ],
+  "finding": "300 MW at the shortest standard commodity duration needs 600 MWh of cells, which lands inside the catalogue's 468-749 MWh. The fleets are not oversized by a procurement error -- that energy is what buying this much POWER from commodity cells costs.",
+  "energy_actually_used_pct": 2.19
+ }
+}

@@ -1,0 +1,4 @@
+smr,H_s,Sn_MVA,rocof_pred_hz_s,rocof_meas_hz_s,rocof_err_pct,settle_pred_hz,settle_pred_db_hz,settle_meas_hz,settle_err_pct,settle_db_err_pct
+natrium,5.2,383.3,-0.7525,-0.7395,1.7,-0.1229,-0.1452,-0.1486,-20.9,-2.4
+nuscale,6.0,342.2,-0.7305,-0.7143,2.2,-0.1464,-0.1661,-0.1693,-15.7,-1.9
+bwrx300,5.5,333.3,-0.8182,-0.7986,2.4,-0.1614,-0.1832,-0.1866,-15.6,-1.9

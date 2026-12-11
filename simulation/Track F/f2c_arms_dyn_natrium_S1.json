@@ -1,0 +1,58 @@
+{
+ "scenario": "S1: AI Training Surge",
+ "loads": {
+  "gpu_mw": 81.61541182851543,
+  "cool_mw": 9.037124216283722,
+  "net_mw": 7.317293248409397,
+  "bop_mw": 0.3
+ },
+ "A_pre_rotor_nometers": {
+  "n": 2791,
+  "f_min_rotor_hz": 59.554118,
+  "f_end_hz": 59.992927,
+  "v_min_pu": 0.967279,
+  "events": [],
+  "ufls": []
+ },
+ "B_post_rotor_nometers": {
+  "n": 2791,
+  "f_min_rotor_hz": 59.554118,
+  "f_end_hz": 59.992927,
+  "v_min_pu": 0.967279,
+  "events": [],
+  "ufls": []
+ },
+ "C_post_rotor_meters": {
+  "n": 2791,
+  "f_min_rotor_hz": 59.554118,
+  "f_end_hz": 59.992927,
+  "v_min_pu": 0.967279,
+  "events": [],
+  "ufls": []
+ },
+ "D_post_island": {
+  "n": 2791,
+  "f_min_rotor_hz": 59.554118,
+  "f_end_hz": 59.992927,
+  "v_min_pu": 0.967279,
+  "events": [],
+  "ufls": []
+ },
+ "delta_A_to_B_code_change": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_B_to_C_meter_effect": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_C_to_D_signal_change": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_A_to_D_total": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "ufls_changed": false
+}

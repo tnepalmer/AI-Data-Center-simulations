@@ -1,0 +1,1688 @@
+{
+ "campus": {
+  "facility_mw": 237.29,
+  "it_mw": 199.9,
+  "racks": 1408,
+  "gpus": 101376,
+  "halls": 8,
+  "hall_mw": 24.99,
+  "land_acres": 89.0,
+  "pcs_mw": 275.0,
+  "flywheel_mw": 42.5,
+  "shed_mw": 141.2,
+  "checkpoint_gpu_mw": 58.7,
+  "checkpoint_ac_mw": 58.7
+ },
+ "policy": {
+  "discount": 0.08,
+  "life_reactor": 60,
+  "life_gas": 30,
+  "reactor_life_basis": "vendor",
+  "s6_events_per_yr": 8760,
+  "life_bess": 15,
+  "life_flywheel": 20,
+  "life_shed": 20,
+  "life_tie": 40,
+  "life_facility": 20
+ },
+ "inputs": {
+  "occ_NuScale": {
+   "low": 14000.0,
+   "high": 17000.0,
+   "unit": "$/kWe",
+   "prov": "assumed",
+   "note": "OVERNIGHT basis: CFPP $9.3B/462 MWe = $20,130/kWe is all-in INCLUDING financing, and charging it at an 8% CRF would count financing twice (review, 1 Oct). No split is published; 14-17k is the research note's assumed overnight band. VOYGR-4 shares fixed cost over 4 modules not 6 -> skew high."
+  },
+  "occ_BWRX-300": {
+   "low": 14000.0,
+   "high": 19000.0,
+   "unit": "$/kWe",
+   "prov": "derived",
+   "note": "low: OPG Darlington follow-on unit C$4.4B (units 2-4) PLUS the C$1.6B shared site systems, since this campus has ONE unit and pays its own site = C$6.0B / 300 MWe x FX 0.70 (audit 14 Oct 2026: the old low of $10,300 used units 2-4 without the site systems); high: OPG unit 1 C$7.7B incl. site systems x FX 0.74. If site systems scale with unit count (1/4 share) the low would be ~$11,200: carried as a sensitivity, not the basis."
+  },
+  "occ_Natrium": {
+   "low": 11600.0,
+   "high": 17400.0,
+   "unit": "$/kWe",
+   "prov": "derived/assumed",
+   "note": "low: Kemmerer ~$4B / 345 MWe continuous (derived; DOE pays half, a commercial buyer would not); high: +50% FOAK overrun allowance (assumed). 500 MWe boost earns nothing with no export."
+  },
+  "fom_reactor": {
+   "low": 118.0,
+   "high": 216.0,
+   "unit": "$/kW-yr",
+   "prov": "sourced",
+   "note": "INL 2024 / EIA AEO2026 / Idaho Power IRP (2022-25$)"
+  },
+  "vom_reactor": {
+   "low": 2.2,
+   "high": 3.3,
+   "unit": "$/MWh",
+   "prov": "sourced",
+   "note": "INL 2024 (2.2-2.8) widened to 3.3"
+  },
+  "fuel_LEU": {
+   "low": 10.0,
+   "high": 12.1,
+   "unit": "$/MWh",
+   "prov": "sourced",
+   "note": "INL 2024, LEU SMR"
+  },
+  "fuel_HALEU": {
+   "low": 19.0,
+   "high": 36.0,
+   "unit": "$/MWh",
+   "prov": "derived",
+   "note": "assumed burnup 100-150 MWd/kg and fabrication $2-10k/kgHM"
+  },
+  "pcs_gfl": {
+   "low": 176.0,
+   "high": 288.0,
+   "unit": "$/kW",
+   "prov": "sourced/derived",
+   "note": "NREL 2024 PCS line to PNNL/Mongird"
+  },
+  "gfm_premium": {
+   "low": 0.0,
+   "high": 100.0,
+   "unit": "$/kW",
+   "prov": "sourced",
+   "note": "Modo (parity, NEM) to Thunder Said (+$100/kW)"
+  },
+  "bess_mwh": {
+   "low": 200.0,
+   "high": 750.0,
+   "unit": "MWh",
+   "prov": "project/assumed",
+   "note": "low: right-sized (Track C: 13.2 MWh shutdown + ~10 h fabric hold); high: 749 MWh, configuration of record as simulated. Plot-plan basis 551 MWh at 275 MW (2-h Megapack 2 XL) is inside."
+  },
+  "dc_block": {
+   "low": 175.0,
+   "high": 241.0,
+   "unit": "$/kWh",
+   "prov": "derived",
+   "note": "low: BNEF US turnkey $219/kWh (4-h) less PCS share ~$44/kWh; high: NREL energy-scaling $241/kWh. US tariff exposure skews high (Lazard 2026)."
+  },
+  "flywheel": {
+   "low": 392.0,
+   "high": 600.0,
+   "unit": "$/kW",
+   "prov": "derived/sourced",
+   "note": "DOE FEMP flywheel UPS escalated to 2024$ ($392-409) to DRUPS comparator ($400-600)"
+  },
+  "sscb_count": {
+   "low": 60.0,
+   "high": 90.0,
+   "unit": "devices",
+   "prov": "derived",
+   "note": "149.3 MW / ~2 MW per device (1000 VDC-rated, 2.5 kA, on an 800 VDC bus; D0-c) with grouping slack"
+  },
+  "sscb_unit": {
+   "low": 20000.0,
+   "high": 150000.0,
+   "unit": "$/device",
+   "prov": "assumed",
+   "note": "PLACEHOLDER pending vendor quote: 2-5x a mechanical DC breaker (Atom Power claim)"
+  },
+  "dtt_system": {
+   "low": 1000000.0,
+   "high": 4000000.0,
+   "unit": "$",
+   "prov": "assumed",
+   "note": "PLACEHOLDER: redundant trip IEDs, PRP GOOSE network, row I/O"
+  },
+  "facility_per_mw": {
+   "low": 15000000.0,
+   "high": 20000000.0,
+   "unit": "$/MW IT",
+   "prov": "sourced (secondary)",
+   "note": "AI-optimised liquid-cooled build, excl. IT and land (Goldman via COR, May 2026); C&W US 2026 $17.6M inside. Includes conventional UPS/gensets this design replaces -> conservative."
+  },
+  "sub_138": {
+   "low": 14400000.0,
+   "high": 25800000.0,
+   "unit": "$",
+   "prov": "sourced",
+   "note": "new 138 kV BAAH station for a 300 MW customer (Dayton 'Union', PJM)"
+  },
+  "line_miles": {
+   "low": 1.0,
+   "high": 5.0,
+   "unit": "mi",
+   "prov": "assumed",
+   "note": "tap length to the nearest 138 kV circuit"
+  },
+  "line_per_mile": {
+   "low": 2100000.0,
+   "high": 6500000.0,
+   "unit": "$/mi",
+   "prov": "sourced/derived",
+   "note": "MISO MTEP21 escalated to CenterPoint short-tap (ERCOT)"
+  },
+  "netupg_ERCOT": {
+   "low": 0.0,
+   "high": 120.0,
+   "unit": "$/kW",
+   "prov": "assumed",
+   "note": "ERCOT recovers most upgrades through TCOS (assumed); high allows SB 6 cost shift"
+  },
+  "netupg_PJM": {
+   "low": 86.0,
+   "high": 296.0,
+   "unit": "$/kW",
+   "prov": "derived",
+   "note": "three PJM data-center interconnections"
+  },
+  "sb6_study_fee": {
+   "low": 100000.0,
+   "high": 100000.0,
+   "unit": "$",
+   "prov": "sourced",
+   "note": "PUCT 58481 (16 TAC 25.194, adopted 18 Sep 2026): $100k interconnection study fee (ERCOT only)"
+  },
+  "sb6_security_yr": {
+   "low": 1.0,
+   "high": 4.0,
+   "unit": "yr",
+   "prov": "assumed",
+   "note": "PUCT 58481: $50k/MW is SECURITY, not a fee (adopted rule; White & Case). Released 20 % at energisation, the rest in 20 % steps on billing-demand milestones. Charged here as the cost of capital tied up for this many years (audit 14 Oct 2026: was charged as a $12.5 M sunk fee)."
+  },
+  "firm_ERCOT": {
+   "low": 0.0,
+   "high": 68.55,
+   "unit": "$/kW-yr",
+   "prov": "sourced/assumed",
+   "note": "low: 4CP intervals avoided (reactor rarely out at peak); high: postage-stamp $68.55/kW-yr billed on the withdrawal limit"
+  },
+  "firm_PJM": {
+   "low": 195.0,
+   "high": 295.0,
+   "unit": "$/kW-yr",
+   "prov": "derived",
+   "note": "NITS $76.4/kW-yr + capacity $325/MW-d ($118.6/kW-yr) to PJM-avg transmission + DOM capacity $444/MW-d (D2-b)"
+  },
+  "energy_ERCOT": {
+   "low": 37.0,
+   "high": 65.0,
+   "unit": "$/MWh",
+   "prov": "sourced/assumed",
+   "note": "import energy during reactor outages (D2-b Case G energy)"
+  },
+  "energy_PJM": {
+   "low": 50.0,
+   "high": 68.0,
+   "unit": "$/MWh",
+   "prov": "sourced/assumed",
+   "note": "D2-b Case G energy"
+  },
+  "land_ERCOT": {
+   "low": 2500.0,
+   "high": 11000.0,
+   "unit": "$/acre",
+   "prov": "sourced",
+   "note": "rural Texas (reactor site)"
+  },
+  "land_PJM": {
+   "low": 294000.0,
+   "high": 330000.0,
+   "unit": "$/acre",
+   "prov": "derived",
+   "note": "QTS Salem Twp, adjacent to Susquehanna NPP"
+  },
+  "gas_capex": {
+   "low": 1150.0,
+   "high": 2500.0,
+   "unit": "$/kW",
+   "prov": "sourced",
+   "note": "frame CT to RICE, 2027-30 COD"
+  },
+  "gas_fom": {
+   "low": 7.2,
+   "high": 36.8,
+   "unit": "$/kW-yr",
+   "prov": "derived",
+   "note": "CT to RICE envelope"
+  },
+  "gas_heat_rate": {
+   "low": 8.3,
+   "high": 11.2,
+   "unit": "MMBtu/MWh",
+   "prov": "sourced",
+   "note": "RICE 8,295 to SCCT 11,175 Btu/kWh HHV"
+  },
+  "gas_price": {
+   "low": 2.5,
+   "high": 5.0,
+   "unit": "$/MMBtu",
+   "prov": "assumed",
+   "note": "Henry Hub band"
+  },
+  "load_factor": {
+   "low": 0.8,
+   "high": 0.95,
+   "unit": "-",
+   "prov": "assumed",
+   "note": "average campus load / full-campus facility load (237.3 MW since 14 Oct 2026; was 250)"
+  },
+  "gpu_hour": {
+   "low": 2.25,
+   "high": 10.5,
+   "unit": "$/GPU-h",
+   "prov": "sourced",
+   "note": "D-3: B200 36-month commitment to GB200 on-demand (2026); base case is the LOW end"
+  },
+  "ckpt_interval": {
+   "low": 0.5,
+   "high": 4.0,
+   "unit": "h",
+   "prov": "assumed",
+   "note": "training checkpoint interval; rollback = half an interval of the whole cluster"
+  },
+  "restart_h": {
+   "low": 0.5,
+   "high": 2.0,
+   "unit": "h",
+   "prov": "assumed",
+   "note": "cluster restart after a campus-dark event"
+  },
+  "interim_months": {
+   "low": 0.0,
+   "high": 24.0,
+   "unit": "months",
+   "prov": "project/assumed",
+   "note": "architecture C islanded interim; F1 NuScale/PJM = 10 months"
+  },
+  "bess_fom": {
+   "low": 10.0,
+   "high": 20.0,
+   "unit": "$/kW-yr",
+   "prov": "sourced/assumed",
+   "note": "EXCLUDING augmentation (the $53 high end in the database includes it; augmentation is the separate 'fade' line, so including it here would count it twice). High end assumed."
+  },
+  "fade": {
+   "low": 0.01,
+   "high": 0.025,
+   "unit": "1/yr",
+   "prov": "sourced",
+   "note": "LFP capacity fade, ~1 cycle/day"
+  },
+  "unit_xfmr": {
+   "low": 75900.0,
+   "high": 218100.0,
+   "unit": "$/unit installed",
+   "prov": "derived/assumed",
+   "note": "3000 kVA pad-mount transformer $50.6-109.1k (D1a database: Geneva IL 2025 bids) x 1.5-2.0 installation (assumed). Used only for the S6 loss-of-life term."
+  }
+ },
+ "reactors": {
+  "NuScale": {
+   "mwe": 308.0,
+   "label": "NuScale VOYGR-4 (4 x 77 MWe)",
+   "fuel": "LEU",
+   "islanded_dark_h": 25.6,
+   "scram_dark_h": 25.6,
+   "partial_avail_mw": 231.0,
+   "partial_h": 641.0,
+   "campus_dark_events": [
+    0.067,
+    0.128
+   ],
+   "life_yr": 60,
+   "life_alt_yr": null,
+   "cycle_months": [
+    18,
+    21
+   ],
+   "refuel_outage_d": 10.0,
+   "cf_vendor": 0.95,
+   "basis": "sourced: NuScale NPM technical specifications (60-yr design life, 18-21 month cycle, 10-day outage, >95 % CF)"
+  },
+  "BWRX-300": {
+   "mwe": 300.0,
+   "label": "GE-Hitachi BWRX-300 (1 unit)",
+   "fuel": "LEU",
+   "islanded_dark_h": 465.0,
+   "scram_dark_h": 105.0,
+   "partial_avail_mw": null,
+   "partial_h": 0.0,
+   "campus_dark_events": [
+    0.4,
+    0.4
+   ],
+   "life_yr": 60,
+   "life_alt_yr": null,
+   "cycle_months": [
+    12,
+    24
+   ],
+   "refuel_outage_d": null,
+   "cf_vendor": null,
+   "basis": "sourced: GE Vernova BWRX-300 General Description 005N9751 (60-yr design life); 12-24 month cycles (ORNL/arXiv 2504.02599 survey). Outage duration and CF not published -> 0.93 CF and F1's 360 h/yr refuelling kept as `assumed`"
+  },
+  "Natrium": {
+   "mwe": 345.0,
+   "label": "TerraPower Natrium (345 MWe continuous)",
+   "fuel": "HALEU",
+   "islanded_dark_h": 465.0,
+   "scram_dark_h": 105.0,
+   "partial_avail_mw": null,
+   "partial_h": 0.0,
+   "campus_dark_events": [
+    0.4,
+    0.4
+   ],
+   "life_yr": 60,
+   "life_alt_yr": 80,
+   "cycle_months": [
+    18,
+    24
+   ],
+   "refuel_outage_d": null,
+   "cf_vendor": 0.9,
+   "basis": "sourced: 60-yr design life and 18-24 month cycle, >90 % CF (arXiv 2504.02599 survey); TerraPower: 'operational lifespan of up to 80 years' (Natrium Technology) -> carried as a sensitivity"
+  }
+ },
+ "D1b_capex": {
+  "NuScale|A|ERCOT": {
+   "items_mid": {
+    "reactor": 4774000000.0,
+    "bess_pcs": 77550000.0,
+    "bess_energy": 98800000.0,
+    "flywheel": 21080000.0,
+    "fast_shed": 8875000.0,
+    "facility": 3498250000.0,
+    "land": 600750.0,
+    "grid_tie": 49413988.09327801
+   },
+   "total": {
+    "stack_low": 7430461351.851851,
+    "mid": 8528569738.093278,
+    "stack_high": 9655447538.311497,
+    "p10": 7984605944.572537,
+    "p50": 8530326010.863665,
+    "p90": 9082106354.7274
+   },
+   "per_unit_mid": {
+    "per_mw_it": 42664180.78085682,
+    "per_rack": 6057222.8253503395,
+    "per_gpu": 84128.09479653249
+   },
+   "per_unit_p10": {
+    "per_mw_it": 39943001.22347442,
+    "per_rack": 5670884.903815723,
+    "per_gpu": 78762.29033077392
+   },
+   "per_unit_p90": {
+    "per_mw_it": 45433248.39783592,
+    "per_rack": 6450359.626937074,
+    "per_gpu": 89588.3281519038
+   }
+  },
+  "NuScale|A|PJM": {
+   "items_mid": {
+    "reactor": 4774000000.0,
+    "bess_pcs": 77550000.0,
+    "bess_energy": 98800000.0,
+    "flywheel": 21080000.0,
+    "fast_shed": 8875000.0,
+    "facility": 3498250000.0,
+    "land": 27768000.0,
+    "grid_tie": 78322390.0
+   },
+   "total": {
+    "stack_low": 7475832940.0,
+    "mid": 8584645390.0,
+    "stack_high": 9722357840.0,
+    "p10": 8043580285.5161,
+    "p50": 8585395026.128805,
+    "p90": 9137918150.543003
+   },
+   "per_unit_mid": {
+    "per_mw_it": 42944699.29964983,
+    "per_rack": 6097049.282670454,
+    "per_gpu": 84681.24003708965
+   },
+   "per_unit_p10": {
+    "per_mw_it": 40238020.4377994,
+    "per_rack": 5712770.089144957,
+    "per_gpu": 79344.02901590218
+   },
+   "per_unit_p90": {
+    "per_mw_it": 45712446.976203114,
+    "per_rack": 6489998.686465201,
+    "per_gpu": 90138.87064535002
+   }
+  },
+  "BWRX-300|A|ERCOT": {
+   "items_mid": {
+    "reactor": 4950000000.0,
+    "bess_pcs": 77550000.0,
+    "bess_energy": 98800000.0,
+    "flywheel": 21080000.0,
+    "fast_shed": 8875000.0,
+    "facility": 3498250000.0,
+    "land": 600750.0,
+    "grid_tie": 49413988.09327801
+   },
+   "total": {
+    "stack_low": 7318461351.851851,
+    "mid": 8704569738.093279,
+    "stack_high": 10119447538.311497,
+    "p10": 8012686693.232043,
+    "p50": 8702409036.662846,
+    "p90": 9418301582.471708
+   },
+   "per_unit_mid": {
+    "per_mw_it": 43544621.00096688,
+    "per_rack": 6182222.82535034,
+    "per_gpu": 85864.20590764361
+   },
+   "per_unit_p10": {
+    "per_mw_it": 40083475.2037621,
+    "per_rack": 5690828.617352303,
+    "per_gpu": 79039.28635211532
+   },
+   "per_unit_p90": {
+    "per_mw_it": 47115065.44508108,
+    "per_rack": 6689134.646641838,
+    "per_gpu": 92904.64787002552
+   }
+  },
+  "BWRX-300|A|PJM": {
+   "items_mid": {
+    "reactor": 4950000000.0,
+    "bess_pcs": 77550000.0,
+    "bess_energy": 98800000.0,
+    "flywheel": 21080000.0,
+    "fast_shed": 8875000.0,
+    "facility": 3498250000.0,
+    "land": 27768000.0,
+    "grid_tie": 78322390.0
+   },
+   "total": {
+    "stack_low": 7363832940.0,
+    "mid": 8760645390.0,
+    "stack_high": 10186357840.0,
+    "p10": 8068619038.983182,
+    "p50": 8761661244.87482,
+    "p90": 9471629117.88384
+   },
+   "per_unit_mid": {
+    "per_mw_it": 43825139.51975988,
+    "per_rack": 6222049.282670454,
+    "per_gpu": 86417.35114820076
+   },
+   "per_unit_p10": {
+    "per_mw_it": 40363276.833332576,
+    "per_rack": 5730553.294732373,
+    "per_gpu": 79591.01798239407
+   },
+   "per_unit_p90": {
+    "per_mw_it": 47381836.50767304,
+    "per_rack": 6727009.316678864,
+    "per_gpu": 93430.68495387312
+   }
+  },
+  "Natrium|A|ERCOT": {
+   "items_mid": {
+    "reactor": 5002500000.0,
+    "bess_pcs": 77550000.0,
+    "bess_energy": 98800000.0,
+    "flywheel": 21080000.0,
+    "fast_shed": 8875000.0,
+    "facility": 3498250000.0,
+    "land": 600750.0,
+    "grid_tie": 49413988.09327801
+   },
+   "total": {
+    "stack_low": 7120461351.851851,
+    "mid": 8757069738.093279,
+    "stack_high": 10422447538.311497,
+    "p10": 7882582127.063378,
+    "p50": 8758962586.376726,
+    "p90": 9634073153.642406
+   },
+   "per_unit_mid": {
+    "per_mw_it": 43807252.31662471,
+    "per_rack": 6219509.757168522,
+    "per_gpu": 86382.07996067392
+   },
+   "per_unit_p10": {
+    "per_mw_it": 39432626.94879129,
+    "per_rack": 5598424.806152968,
+    "per_gpu": 77755.90008545788
+   },
+   "per_unit_p90": {
+    "per_mw_it": 48194462.999711886,
+    "per_rack": 6842381.5011664815,
+    "per_gpu": 95033.07640509003
+   }
+  },
+  "Natrium|A|PJM": {
+   "items_mid": {
+    "reactor": 5002500000.0,
+    "bess_pcs": 77550000.0,
+    "bess_energy": 98800000.0,
+    "flywheel": 21080000.0,
+    "fast_shed": 8875000.0,
+    "facility": 3498250000.0,
+    "land": 27768000.0,
+    "grid_tie": 78322390.0
+   },
+   "total": {
+    "stack_low": 7165832940.0,
+    "mid": 8813145390.0,
+    "stack_high": 10489357840.0,
+    "p10": 7939471833.837061,
+    "p50": 8814923071.581465,
+    "p90": 9689647794.984018
+   },
+   "per_unit_mid": {
+    "per_mw_it": 44087770.83541771,
+    "per_rack": 6259336.214488637,
+    "per_gpu": 86935.22520123106
+   },
+   "per_unit_p10": {
+    "per_mw_it": 39717217.77807434,
+    "per_rack": 5638829.427441094,
+    "per_gpu": 78317.07538112631
+   },
+   "per_unit_p90": {
+    "per_mw_it": 48472475.21252635,
+    "per_rack": 6881852.127119332,
+    "per_gpu": 95581.27954332404
+   }
+  }
+ },
+ "it_reference": {
+  "gb200": [
+   3942400000.0,
+   4787200000.0
+  ],
+  "gb300": [
+   7040000000.0,
+   9152000000.0
+  ]
+ },
+ "D1c_interim": {
+  "NuScale|ERCOT": {
+   "tie_deferral_pv": {
+    "stack_low": 0.0,
+    "mid": 3660295.414316895,
+    "stack_high": 12842150.870227221,
+    "p10": 694253.3374594963,
+    "p50": 3484096.8916963963,
+    "p90": 6715300.571110825
+   },
+   "firm_service_avoided": {
+    "stack_low": 0.0,
+    "mid": 7530661.805555566,
+    "stack_high": 29006993.62139921,
+    "p10": 577803.5640313803,
+    "p50": 5677624.447259941,
+    "p90": 17188478.03336918
+   },
+   "interim_lost_gpu": {
+    "stack_low": 0.0,
+    "mid": 15324245.332000025,
+    "stack_high": 48748436.863051906,
+    "p10": 2657645.155317344,
+    "p50": 12908515.202105228,
+    "p90": 31355240.12194307
+   },
+   "interim_dark_h": {
+    "stack_low": 0.0,
+    "mid": 25.487360000000006,
+    "stack_high": 50.97472000000001,
+    "p10": 4.967076659547471,
+    "p50": 25.837577581016042,
+    "p90": 46.122907197093895
+   },
+   "net_cost_of_C": {
+    "stack_low": 0.0,
+    "mid": 4133288.112127564,
+    "stack_high": 6899292.37142548,
+    "p10": -4859934.892395675,
+    "p50": 2580640.0087551773,
+    "p90": 16198098.591503033
+   }
+  },
+  "NuScale|PJM": {
+   "tie_deferral_pv": {
+    "stack_low": 0.0,
+    "mid": 5801658.518518527,
+    "stack_high": 18337359.89026065,
+    "p10": 1097802.7720847826,
+    "p50": 5555653.487197809,
+    "p90": 10516280.397057686
+   },
+   "firm_service_avoided": {
+    "stack_low": 0.0,
+    "mid": 53829675.92592601,
+    "stack_high": 124829513.0315502,
+    "p10": 10873856.039915828,
+    "p50": 53624499.42091582,
+    "p90": 95251838.42625931
+   },
+   "interim_lost_gpu": {
+    "stack_low": 0.0,
+    "mid": 13971291.169000022,
+    "stack_high": 44444511.993363015,
+    "p10": 2423005.732705456,
+    "p50": 11768842.154430406,
+    "p90": 28586933.968147572
+   },
+   "interim_dark_h": {
+    "stack_low": 0.0,
+    "mid": 23.23712,
+    "stack_high": 46.47424,
+    "p10": 4.528541064555282,
+    "p50": 23.556417406878527,
+    "p90": 42.05078632262166
+   },
+   "net_cost_of_C": {
+    "stack_low": 0.0,
+    "mid": -45660043.275444515,
+    "stack_high": -98722360.92844784,
+    "p10": -82895734.65799844,
+    "p50": -44383847.168956056,
+    "p90": -9147727.279258778
+   }
+  },
+  "BWRX-300|ERCOT": {
+   "tie_deferral_pv": {
+    "stack_low": 0.0,
+    "mid": 3660295.414316895,
+    "stack_high": 12842150.870227221,
+    "p10": 694253.3374594963,
+    "p50": 3484096.8916963963,
+    "p90": 6715300.571110825
+   },
+   "firm_service_avoided": {
+    "stack_low": 0.0,
+    "mid": 7530661.805555566,
+    "stack_high": 29006993.62139921,
+    "p10": 577803.5640313803,
+    "p50": 5677624.447259941,
+    "p90": 17188478.03336918
+   },
+   "interim_lost_gpu": {
+    "stack_low": 0.0,
+    "mid": 62853422.72000009,
+    "stack_high": 199945129.68059283,
+    "p10": 10900505.96334339,
+    "p50": 52945135.12004207,
+    "p90": 128605570.56633678
+   },
+   "interim_dark_h": {
+    "stack_low": 0.0,
+    "mid": 104.53800000000001,
+    "stack_high": 209.07600000000002,
+    "p10": 20.372775361425173,
+    "p50": 105.97443929713612,
+    "p90": 189.17598655058043
+   },
+   "net_cost_of_C": {
+    "stack_low": 0.0,
+    "mid": 51662465.50012763,
+    "stack_high": 158095985.1889664,
+    "p10": 7367077.965949276,
+    "p50": 41572326.716251716,
+    "p90": 112129629.50148574
+   }
+  },
+  "BWRX-300|PJM": {
+   "tie_deferral_pv": {
+    "stack_low": 0.0,
+    "mid": 5801658.518518527,
+    "stack_high": 18337359.89026065,
+    "p10": 1097802.7720847826,
+    "p50": 5555653.487197809,
+    "p90": 10516280.397057686
+   },
+   "firm_service_avoided": {
+    "stack_low": 0.0,
+    "mid": 53829675.92592601,
+    "stack_high": 124829513.0315502,
+    "p10": 10873856.039915828,
+    "p50": 53624499.42091582,
+    "p90": 95251838.42625931
+   },
+   "interim_lost_gpu": {
+    "stack_low": 0.0,
+    "mid": 57304190.24000008,
+    "stack_high": 182292280.24414834,
+    "p10": 9938116.977628358,
+    "p50": 48270690.1852774,
+    "p90": 117251181.60211319
+   },
+   "interim_dark_h": {
+    "stack_low": 0.0,
+    "mid": 95.3085,
+    "stack_high": 190.617,
+    "p10": 18.574094210090028,
+    "p50": 96.6181182704002,
+    "p90": 172.4739282763779
+   },
+   "net_cost_of_C": {
+    "stack_low": 0.0,
+    "mid": -2327144.2044444606,
+    "stack_high": 39125407.32233748,
+    "p10": -36548210.50385988,
+    "p50": -696467.1023615524,
+    "p90": 30535975.812753834
+   }
+  },
+  "Natrium|ERCOT": {
+   "tie_deferral_pv": {
+    "stack_low": 0.0,
+    "mid": 3660295.414316895,
+    "stack_high": 12842150.870227221,
+    "p10": 694253.3374594963,
+    "p50": 3484096.8916963963,
+    "p90": 6715300.571110825
+   },
+   "firm_service_avoided": {
+    "stack_low": 0.0,
+    "mid": 7530661.805555566,
+    "stack_high": 29006993.62139921,
+    "p10": 577803.5640313803,
+    "p50": 5677624.447259941,
+    "p90": 17188478.03336918
+   },
+   "interim_lost_gpu": {
+    "stack_low": 0.0,
+    "mid": 62853422.72000009,
+    "stack_high": 199945129.68059283,
+    "p10": 10900505.96334339,
+    "p50": 52945135.12004207,
+    "p90": 128605570.56633678
+   },
+   "interim_dark_h": {
+    "stack_low": 0.0,
+    "mid": 104.53800000000001,
+    "stack_high": 209.07600000000002,
+    "p10": 20.372775361425173,
+    "p50": 105.97443929713612,
+    "p90": 189.17598655058043
+   },
+   "net_cost_of_C": {
+    "stack_low": 0.0,
+    "mid": 51662465.50012763,
+    "stack_high": 158095985.1889664,
+    "p10": 7367077.965949276,
+    "p50": 41572326.716251716,
+    "p90": 112129629.50148574
+   }
+  },
+  "Natrium|PJM": {
+   "tie_deferral_pv": {
+    "stack_low": 0.0,
+    "mid": 5801658.518518527,
+    "stack_high": 18337359.89026065,
+    "p10": 1097802.7720847826,
+    "p50": 5555653.487197809,
+    "p90": 10516280.397057686
+   },
+   "firm_service_avoided": {
+    "stack_low": 0.0,
+    "mid": 53829675.92592601,
+    "stack_high": 124829513.0315502,
+    "p10": 10873856.039915828,
+    "p50": 53624499.42091582,
+    "p90": 95251838.42625931
+   },
+   "interim_lost_gpu": {
+    "stack_low": 0.0,
+    "mid": 57304190.24000008,
+    "stack_high": 182292280.24414834,
+    "p10": 9938116.977628358,
+    "p50": 48270690.1852774,
+    "p90": 117251181.60211319
+   },
+   "interim_dark_h": {
+    "stack_low": 0.0,
+    "mid": 95.3085,
+    "stack_high": 190.617,
+    "p10": 18.574094210090028,
+    "p50": 96.6181182704002,
+    "p90": 172.4739282763779
+   },
+   "net_cost_of_C": {
+    "stack_low": 0.0,
+    "mid": -2327144.2044444606,
+    "stack_high": 39125407.32233748,
+    "p10": -36548210.50385988,
+    "p50": -696467.1023615524,
+    "p90": 30535975.812753834
+   }
+  }
+ },
+ "D1c_F1_point": {
+  "NuScale": {
+   "months": 10,
+   "tie_deferral_pv": 4865455.256499457,
+   "firm_service_avoided": 45143277.366889484,
+   "interim_lost_gpu": 4135330.197572559,
+   "interim_dark_h": 19.36426666666667,
+   "net_cost_of_C": -45873402.42581638
+  },
+  "BWRX-300": {
+   "months": 10,
+   "tie_deferral_pv": 4865455.256499457,
+   "firm_service_avoided": 45143277.366889484,
+   "interim_lost_gpu": 16961334.888840917,
+   "interim_dark_h": 79.42375,
+   "net_cost_of_C": -33047397.734548025
+  },
+  "Natrium": {
+   "months": 10,
+   "tie_deferral_pv": 4865455.256499457,
+   "firm_service_avoided": 45143277.366889484,
+   "interim_lost_gpu": 16961334.888840917,
+   "interim_dark_h": 79.42375,
+   "net_cost_of_C": -33047397.734548025
+  }
+ },
+ "D1d_tornado_capex": {
+  "base": 8528569738.093278,
+  "rows": [
+   {
+    "input": "facility_per_mw",
+    "low": 8028819738.093278,
+    "high": 9028319738.093279,
+    "swing": 999500000.000001
+   },
+   {
+    "input": "occ_NuScale",
+    "low": 8066569738.093278,
+    "high": 8990569738.093279,
+    "swing": 924000000.000001
+   },
+   {
+    "input": "bess_mwh",
+    "low": 8471369738.093278,
+    "high": 8585769738.093278,
+    "swing": 114400000.0
+   },
+   {
+    "input": "dc_block",
+    "low": 8512894738.093278,
+    "high": 8544244738.093278,
+    "swing": 31350000.0
+   },
+   {
+    "input": "pcs_gfl",
+    "low": 8513169738.093278,
+    "high": 8543969738.093278,
+    "swing": 30800000.0
+   },
+   {
+    "input": "netupg_ERCOT",
+    "low": 8514332338.093278,
+    "high": 8542807138.093278,
+    "swing": 28474800.0
+   },
+   {
+    "input": "gfm_premium",
+    "low": 8514819738.093278,
+    "high": 8542319738.093278,
+    "swing": 27500000.0
+   },
+   {
+    "input": "line_miles",
+    "low": 8519969738.093278,
+    "high": 8537169738.093278,
+    "swing": 17200000.0
+   },
+   {
+    "input": "line_per_mile",
+    "low": 8521969738.093278,
+    "high": 8535169738.093278,
+    "swing": 13200000.0
+   },
+   {
+    "input": "sub_138",
+    "low": 8522869738.093278,
+    "high": 8534269738.093278,
+    "swing": 11400000.0
+   },
+   {
+    "input": "sscb_unit",
+    "low": 8523694738.093278,
+    "high": 8533444738.093278,
+    "swing": 9750000.0
+   },
+   {
+    "input": "flywheel",
+    "low": 8524149738.093278,
+    "high": 8532989738.093278,
+    "swing": 8840000.0
+   }
+  ]
+ },
+ "D1d_tornado_allin": {
+  "base": 277.5129786788196,
+  "rows": [
+   {
+    "input": "load_factor",
+    "low": 302.22587864913703,
+    "high": 256.7021155459208,
+    "swing": 45.523763103216254
+   },
+   {
+    "input": "occ_NuScale",
+    "low": 256.98951224476195,
+    "high": 298.03644511287735,
+    "swing": 41.04693286811539
+   },
+   {
+    "input": "fom_reactor",
+    "low": 269.21532697967723,
+    "high": 285.810630377962,
+    "swing": 16.595303398284784
+   },
+   {
+    "input": "firm_ERCOT",
+    "low": 273.0413544126748,
+    "high": 281.9846029449644,
+    "swing": 8.943248532289601
+   },
+   {
+    "input": "bess_mwh",
+    "low": 273.28847223620033,
+    "high": 281.7374851214389,
+    "swing": 8.449012885238574
+   },
+   {
+    "input": "dc_block",
+    "low": 276.3553014325249,
+    "high": 278.6706559251143,
+    "swing": 2.3153544925893925
+   },
+   {
+    "input": "fuel_LEU",
+    "low": 276.46604717197033,
+    "high": 278.5599101856689,
+    "swing": 2.0938630136985807
+   },
+   {
+    "input": "pcs_gfl",
+    "low": 276.52378391142327,
+    "high": 278.5021734462159,
+    "swing": 1.9783895347926546
+   },
+   {
+    "input": "gfm_premium",
+    "low": 276.6297690650729,
+    "high": 278.3961882925663,
+    "swing": 1.7664192274934294
+   },
+   {
+    "input": "bess_fom",
+    "low": 276.75699729223595,
+    "high": 278.2689600654033,
+    "swing": 1.5119627731673404
+   },
+   {
+    "input": "netupg_ERCOT",
+    "low": 276.8565390584628,
+    "high": 278.16941829917647,
+    "swing": 1.3128792407136984
+   },
+   {
+    "input": "vom_reactor",
+    "low": 276.9645859847557,
+    "high": 278.0613713728835,
+    "swing": 1.0967853881278415
+   }
+  ]
+ },
+ "D2a_lcoe": {
+  "NuScale": {
+   "nameplate": {
+    "stack_low": 162.30469630990618,
+    "mid": 184.35614105221194,
+    "stack_high": 206.40758579451767,
+    "p10": 172.1942548614067,
+    "p50": 184.48484997178593,
+    "p90": 196.6980356271528
+   },
+   "delivered": {
+    "stack_low": 244.2439276410677,
+    "mid": 254.86003922244936,
+    "stack_high": 264.05255423834984,
+    "p10": 232.44944367430952,
+    "p50": 255.43194265983303,
+    "p90": 280.0229924899454
+   },
+   "headroom_ratio": {
+    "stack_low": 1.5458805310260897,
+    "mid": 1.4133764855095676,
+    "stack_high": 1.3017941313903916,
+    "p10": 1.3219820076655908,
+    "p50": 1.4148170727187852,
+    "p90": 1.5197472001793246
+   },
+   "delivered_at_6pct": {
+    "stack_low": 195.03447824573092,
+    "mid": 205.04802514063908,
+    "stack_high": 213.73311726266712,
+    "p10": 187.2311251535771,
+    "p50": 205.57241677093393,
+    "p90": 225.16187388972403
+   },
+   "delivered_at_10pct": {
+    "stack_low": 295.0380188234328,
+    "mid": 306.2760988682721,
+    "stack_high": 315.9923768007683,
+    "p10": 278.9774214884398,
+    "p50": 307.00344045893826,
+    "p90": 336.8209338658187
+   }
+  },
+  "BWRX-300": {
+   "nameplate": {
+    "stack_low": 165.53275429506544,
+    "mid": 197.94176788434152,
+    "stack_high": 230.35078147361756,
+    "p10": 178.59690703574427,
+    "p50": 197.80135051252302,
+    "p90": 217.99211907827356
+   },
+   "delivered": {
+    "stack_low": 250.18930057867848,
+    "mid": 275.1104260772949,
+    "stack_high": 296.34926860244565,
+    "p10": 243.4828515403316,
+    "p50": 275.3328337228836,
+    "p90": 309.91490424573806
+   },
+   "headroom_ratio": {
+    "stack_low": 1.5521099954984467,
+    "mid": 1.4190719958842941,
+    "stack_high": 1.3070399962092185,
+    "p10": 1.3273092239572546,
+    "p50": 1.4205183882554624,
+    "p90": 1.5258713546663452
+   },
+   "delivered_at_6pct": {
+    "stack_low": 199.71901866906745,
+    "mid": 220.7261223053059,
+    "stack_high": 238.668946420033,
+    "p10": 195.97962243042477,
+    "p50": 220.90600629654145,
+    "p90": 247.99213246351613
+   },
+   "delivered_at_10pct": {
+    "stack_low": 302.2848255808214,
+    "mid": 331.246012202053,
+    "stack_high": 355.88701146203755,
+    "p10": 292.56654017863497,
+    "p50": 331.46505512778344,
+    "p90": 373.80431965956575
+   }
+  },
+  "Natrium": {
+   "nameplate": {
+    "stack_low": 155.04781908400426,
+    "mid": 200.03313762973897,
+    "stack_high": 245.01845617547366,
+    "p10": 175.15741624885382,
+    "p50": 199.75209830355178,
+    "p90": 224.08867313978948
+   },
+   "delivered": {
+    "stack_low": 252.4017921522678,
+    "mid": 298.3867777883463,
+    "stack_high": 338.5399235871493,
+    "p10": 257.3643244138734,
+    "p50": 298.97730864615943,
+    "p90": 340.7363672296972
+   },
+   "headroom_ratio": {
+    "stack_low": 1.7273482207966584,
+    "mid": 1.5792898018712305,
+    "stack_high": 1.4546090280392914,
+    "p10": 1.4771667169846867,
+    "p50": 1.5808994966068857,
+    "p90": 1.6981471527738357
+   },
+   "delivered_at_6pct": {
+    "stack_low": 204.31082353268124,
+    "mid": 243.42567079453315,
+    "stack_high": 277.79343690977686,
+    "p10": 211.2516582748882,
+    "p50": 243.75523710752825,
+    "p90": 276.6670213785955
+   },
+   "delivered_at_10pct": {
+    "stack_low": 302.0413852614526,
+    "mid": 355.11774134170037,
+    "stack_high": 401.2425675145406,
+    "p10": 304.5804607840315,
+    "p50": 355.64876949494317,
+    "p90": 406.6121453383143
+   }
+  }
+ },
+ "D2_allin": {
+  "NuScale|ERCOT": {
+   "energy_cost": {
+    "stack_low": 253.5831498318397,
+    "mid": 277.47276451482384,
+    "stack_high": 300.10562567000034,
+    "p10": 253.4996172799399,
+    "p50": 278.1287288032503,
+    "p90": 304.34970551501186
+   },
+   "lost_gpu_per_mwh": {
+    "stack_low": 0.01547971714860191,
+    "mid": 0.040214163995784064,
+    "stack_high": 0.06117944194605683,
+    "p10": 0.019645726026781052,
+    "p50": 0.040548064452930924,
+    "p90": 0.061180969948694756
+   },
+   "items_mid_per_mwh": {
+    "reactor_capital": 212.07581981859602,
+    "reactor_fom": 28.279751709322024,
+    "reactor_vom_fuel": 13.759671232876714,
+    "bess_capital": 11.32756475521701,
+    "bess_fom": 2.2679441597510177,
+    "bess_fade": 0.9506122308386691,
+    "flywheel_capital": 1.3543033014323014,
+    "fast_shed": 0.4969895052494724,
+    "tie_capital": 2.278316236410332,
+    "firm_service": 4.471624266144814,
+    "import_energy": 0.14904109589041098,
+    "t6_loss_of_life": 0.06112620309506893
+   }
+  },
+  "NuScale|PJM": {
+   "energy_cost": {
+    "stack_low": 282.4262263027193,
+    "mid": 306.320860760228,
+    "stack_high": 328.96118751413076,
+    "p10": 281.15244944142023,
+    "p50": 306.8506937451431,
+    "p90": 335.6355640934116
+   },
+   "lost_gpu_per_mwh": {
+    "stack_low": 0.005628988054037273,
+    "mid": 0.01462333236210385,
+    "stack_high": 0.022247069798566964,
+    "p10": 0.0071439003733752,
+    "p50": 0.014744750710157257,
+    "p90": 0.022247625435889845
+   },
+   "items_mid_per_mwh": {
+    "reactor_capital": 212.07581981859602,
+    "reactor_fom": 28.279751709322024,
+    "reactor_vom_fuel": 13.759671232876714,
+    "bess_capital": 11.32756475521701,
+    "bess_fom": 2.2679441597510177,
+    "bess_fade": 0.9506122308386691,
+    "flywheel_capital": 1.3543033014323014,
+    "fast_shed": 0.4969895052494724,
+    "tie_capital": 3.6111874328908207,
+    "firm_service": 31.963470319634705,
+    "import_energy": 0.17242009132420094,
+    "t6_loss_of_life": 0.06112620309506893
+   }
+  },
+  "BWRX-300|ERCOT": {
+   "energy_cost": {
+    "stack_low": 248.81761178526395,
+    "mid": 286.4226341183169,
+    "stack_high": 320.7035198843661,
+    "p10": 255.14155427797925,
+    "p50": 286.7504863391208,
+    "p90": 321.26388935029667
+   },
+   "lost_gpu_per_mwh": {
+    "stack_low": 0.28076083308268857,
+    "mid": 0.7277732801375281,
+    "stack_high": 1.1047638712336993,
+    "p10": 0.35565898436534993,
+    "p50": 0.7342182843755269,
+    "p90": 1.1075572282793875
+   },
+   "items_mid_per_mwh": {
+    "reactor_capital": 219.89428322204657,
+    "reactor_fom": 27.54521270388509,
+    "reactor_vom_fuel": 13.067465753424658,
+    "bess_capital": 11.32756475521701,
+    "bess_fom": 2.2679441597510177,
+    "bess_fade": 0.9506122308386691,
+    "flywheel_capital": 1.3543033014323014,
+    "fast_shed": 0.4969895052494724,
+    "tie_capital": 2.278316236410332,
+    "firm_service": 4.471624266144814,
+    "import_energy": 2.7071917808219177,
+    "t6_loss_of_life": 0.06112620309506893
+   }
+  },
+  "BWRX-300|PJM": {
+   "energy_cost": {
+    "stack_low": 278.3127658817143,
+    "mid": 315.6720089025339,
+    "stack_high": 349.70956118055125,
+    "p10": 283.3978482353795,
+    "p50": 316.1476437474774,
+    "p90": 351.6981957177287
+   },
+   "lost_gpu_per_mwh": {
+    "stack_low": 0.1020948483937088,
+    "mid": 0.2646448291409293,
+    "stack_high": 0.4017323168122695,
+    "p10": 0.12933053976922304,
+    "p50": 0.26698846704565626,
+    "p90": 0.40274808301070175
+   },
+   "items_mid_per_mwh": {
+    "reactor_capital": 219.89428322204657,
+    "reactor_fom": 27.54521270388509,
+    "reactor_vom_fuel": 13.067465753424658,
+    "bess_capital": 11.32756475521701,
+    "bess_fom": 2.2679441597510177,
+    "bess_fade": 0.9506122308386691,
+    "flywheel_capital": 1.3543033014323014,
+    "fast_shed": 0.4969895052494724,
+    "tie_capital": 3.6111874328908207,
+    "firm_service": 31.963470319634705,
+    "import_energy": 3.1318493150684934,
+    "t6_loss_of_life": 0.06112620309506893
+   }
+  },
+  "Natrium|ERCOT": {
+   "energy_cost": {
+    "stack_low": 250.91265945683054,
+    "mid": 308.46342606388447,
+    "stack_high": 360.6546024298132,
+    "p10": 268.4248092001516,
+    "p50": 308.78972510268875,
+    "p90": 349.39705657239773
+   },
+   "lost_gpu_per_mwh": {
+    "stack_low": 0.28076083308268857,
+    "mid": 0.7277732801375281,
+    "stack_high": 1.1047638712336993,
+    "p10": 0.35565898436534993,
+    "p50": 0.7342182843755269,
+    "p90": 1.1075572282793875
+   },
+   "items_mid_per_mwh": {
+    "reactor_capital": 222.22649531682583,
+    "reactor_fom": 31.676994609467855,
+    "reactor_vom_fuel": 28.644263698630137,
+    "bess_capital": 11.32756475521701,
+    "bess_fom": 2.2679441597510177,
+    "bess_fade": 0.9506122308386691,
+    "flywheel_capital": 1.3543033014323014,
+    "fast_shed": 0.4969895052494724,
+    "tie_capital": 2.278316236410332,
+    "firm_service": 4.471624266144814,
+    "import_energy": 2.7071917808219177,
+    "t6_loss_of_life": 0.06112620309506893
+   }
+  },
+  "Natrium|PJM": {
+   "energy_cost": {
+    "stack_low": 280.4078135532809,
+    "mid": 337.7128008481014,
+    "stack_high": 389.66064372599845,
+    "p10": 297.2596999310329,
+    "p50": 338.5200053103591,
+    "p90": 380.0332327170111
+   },
+   "lost_gpu_per_mwh": {
+    "stack_low": 0.1020948483937088,
+    "mid": 0.2646448291409293,
+    "stack_high": 0.4017323168122695,
+    "p10": 0.12933053976922304,
+    "p50": 0.26698846704565626,
+    "p90": 0.40274808301070175
+   },
+   "items_mid_per_mwh": {
+    "reactor_capital": 222.22649531682583,
+    "reactor_fom": 31.676994609467855,
+    "reactor_vom_fuel": 28.644263698630137,
+    "bess_capital": 11.32756475521701,
+    "bess_fom": 2.2679441597510177,
+    "bess_fade": 0.9506122308386691,
+    "flywheel_capital": 1.3543033014323014,
+    "fast_shed": 0.4969895052494724,
+    "tie_capital": 3.6111874328908207,
+    "firm_service": 31.963470319634705,
+    "import_energy": 3.1318493150684934,
+    "t6_loss_of_life": 0.06112620309506893
+   }
+  }
+ },
+ "D2_gas_option": {
+  "BWRX-300": {
+   "dark_hours_cost": {
+    "stack_low": 106064640.0,
+    "mid": 300516480.0,
+    "stack_high": 494968320.0,
+    "p10": 146250384.1055467,
+    "p50": 304645570.6207092,
+    "p90": 455639768.4667996
+   },
+   "gas_annual": {
+    "stack_low": 27779670.42873571,
+    "mid": 47217490.714872025,
+    "stack_high": 67297006.19116458,
+    "p10": 35356045.75264561,
+    "p50": 47195620.09817585,
+    "p90": 58812631.364914596
+   }
+  },
+  "Natrium": {
+   "dark_hours_cost": {
+    "stack_low": 106064640.0,
+    "mid": 300516480.0,
+    "stack_high": 494968320.0,
+    "p10": 146250384.1055467,
+    "p50": 304645570.6207092,
+    "p90": 455639768.4667996
+   },
+   "gas_annual": {
+    "stack_low": 27779670.42873571,
+    "mid": 47217490.714872025,
+    "stack_high": 67297006.19116458,
+    "p10": 35356045.75264561,
+    "p50": 47195620.09817585,
+    "p90": 58812631.364914596
+   }
+  }
+ },
+ "D2c_t6": {
+  "weekly": {
+   "hot_spot_c": 115.05137566042148,
+   "V": 7.169616458303122,
+   "extra_equiv_h_per_yr": 9.62460167495287,
+   "ageing_rate_increase": 0.001098698821341652,
+   "life_fraction_per_yr": 0.04872013667597196,
+   "life_years": 20.525393979306813
+  },
+  "daily": {
+   "hot_spot_c": 115.05137566042148,
+   "V": 7.169616458303122,
+   "extra_equiv_h_per_yr": 67.55730021841919,
+   "ageing_rate_increase": 0.007712020572878902,
+   "life_fraction_per_yr": 0.04904198500121344,
+   "life_years": 20.390691771045912
+  },
+  "hourly": {
+   "hot_spot_c": 115.05137566042148,
+   "V": 7.169616458303122,
+   "extra_equiv_h_per_yr": 1621.3752052420605,
+   "ageing_rate_increase": 0.18508849374909367,
+   "life_fraction_per_yr": 0.057674306695789226,
+   "life_years": 17.338743320741287
+  }
+ },
+ "D2c_bess_fade": {
+  "stack_low": 350000.0,
+  "mid": 1729000.0,
+  "stack_high": 4518750.0,
+  "p10": 832940.150506199,
+  "p50": 1605373.7989502694,
+  "p90": 2806343.506468523
+ },
+ "D2d_lost_gpu": {
+  "NuScale|A|ckpt_held": {
+   "stack_low": 25741.660031999763,
+   "mid": 73142.64143999934,
+   "stack_high": 120812.71910399888,
+   "p10": 35642.83185207297,
+   "p50": 74183.32869427615,
+   "p90": 110882.167810623
+  },
+  "NuScale|A|ckpt_lost": {
+   "stack_low": 25766.12332799976,
+   "mid": 73454.54846399934,
+   "stack_high": 121726.01548799888,
+   "p10": 35825.204439342226,
+   "p50": 74489.32222995584,
+   "p90": 111374.5645398446
+  },
+  "NuScale|island|ckpt_held": {
+   "stack_low": 5850377.28,
+   "mid": 16623327.600000001,
+   "stack_high": 27457436.16,
+   "p10": 8100643.602743933,
+   "p50": 16859847.430517465,
+   "p90": 25200492.684232734
+  },
+  "NuScale|island|ckpt_lost": {
+   "stack_low": 5855937.12,
+   "mid": 16694215.56,
+   "stack_high": 27665003.52,
+   "p10": 8142091.918032399,
+   "p50": 16929391.41589921,
+   "p90": 25312401.031783096
+  },
+  "BWRX-300|A|ckpt_held": {
+   "stack_low": 466885.1404799957,
+   "mid": 1323694.3103999877,
+   "stack_high": 2181607.46495998,
+   "p10": 644124.386763362,
+   "p50": 1341744.7360393354,
+   "p90": 2006463.5034741522
+  },
+  "BWRX-300|A|ckpt_lost": {
+   "stack_low": 466985.50271999574,
+   "mid": 1324973.9289599878,
+   "stack_high": 2185354.32191998,
+   "p10": 644774.9703704481,
+   "p50": 1342634.8424489547,
+   "p90": 2008615.4023863226
+  },
+  "BWRX-300|island|ckpt_held": {
+   "stack_low": 106110259.2,
+   "mid": 300839616.0,
+   "stack_high": 495819878.4,
+   "p10": 146391906.0825836,
+   "p50": 304941985.4634881,
+   "p90": 456014432.60776603
+  },
+  "BWRX-300|island|ckpt_lost": {
+   "stack_low": 106133068.8,
+   "mid": 301130438.4,
+   "stack_high": 496671436.8,
+   "p10": 146539765.99328503,
+   "p50": 305144282.3747653,
+   "p90": 456503500.5423503
+  },
+  "Natrium|A|ckpt_held": {
+   "stack_low": 466885.1404799957,
+   "mid": 1323694.3103999877,
+   "stack_high": 2181607.46495998,
+   "p10": 644124.386763362,
+   "p50": 1341744.7360393354,
+   "p90": 2006463.5034741522
+  },
+  "Natrium|A|ckpt_lost": {
+   "stack_low": 466985.50271999574,
+   "mid": 1324973.9289599878,
+   "stack_high": 2185354.32191998,
+   "p10": 644774.9703704481,
+   "p50": 1342634.8424489547,
+   "p90": 2008615.4023863226
+  },
+  "Natrium|island|ckpt_held": {
+   "stack_low": 106110259.2,
+   "mid": 300839616.0,
+   "stack_high": 495819878.4,
+   "p10": 146391906.0825836,
+   "p50": 304941985.4634881,
+   "p90": 456014432.60776603
+  },
+  "Natrium|island|ckpt_lost": {
+   "stack_low": 106133068.8,
+   "mid": 301130438.4,
+   "stack_high": 496671436.8,
+   "p10": 146539765.99328503,
+   "p50": 305144282.3747653,
+   "p90": 456503500.5423503
+  }
+ },
+ "D3": {
+  "mid": {
+   "ladder": [
+    {
+     "mw": 212,
+     "held_gpu": 0.0,
+     "what": "survives the transfer; holds no GPU load",
+     "inverter_usd": 59784000.0,
+     "held_facility_mw": 17.1,
+     "marginal_usd_per_min": 69333.33333333336,
+     "minutes_on_installed": 1424.9999999999998
+    },
+    {
+     "mw": 250,
+     "held_gpu": 49.98,
+     "what": "holds 2 halls; at the 58.7 MW checkpoint +1.8 mHz against +-24.8 ripple -- uncallable (A1.9, 15 Oct; was fails by 41 mHz)",
+     "inverter_usd": 70500000.0,
+     "held_facility_mw": 81.08,
+     "marginal_usd_per_min": 328745.4191033138,
+     "minutes_on_installed": 300.5365071534287
+    },
+    {
+     "mw": 275,
+     "held_gpu": 58.7,
+     "what": "holds the 58.7 MW checkpoint +58.0 mHz vs +-22.0 ripple (D-1, A1.9 basis, 15 Oct: c2_4_sweep and g2_ladder agree; was +50.0 at 250 MW, +24.9 at the withdrawn 62.1 MW)",
+     "inverter_usd": 77550000.0,
+     "held_facility_mw": 89.80000000000001,
+     "marginal_usd_per_min": 364101.3645224172,
+     "minutes_on_installed": 271.35300668151444
+    },
+    {
+     "mw": 300,
+     "held_gpu": 58.7,
+     "what": "checkpoint +79 mHz",
+     "inverter_usd": 84600000.0,
+     "held_facility_mw": 89.80000000000001,
+     "marginal_usd_per_min": 364101.3645224172,
+     "minutes_on_installed": 271.35300668151444
+    },
+    {
+     "mw": 350,
+     "held_gpu": 74.97,
+     "what": "holds 3 halls",
+     "inverter_usd": 98700000.0,
+     "held_facility_mw": 106.07,
+     "marginal_usd_per_min": 430069.39571150095,
+     "minutes_on_installed": 229.73036673894597
+    }
+   ],
+   "latency_usd_per_ms": 1974000.0,
+   "rollback_value_per_event": 727056.0
+  },
+  "low": {
+   "ladder": [
+    {
+     "mw": 212,
+     "held_gpu": 0.0,
+     "what": "survives the transfer; holds no GPU load",
+     "inverter_usd": 37312000.0,
+     "held_facility_mw": 17.1,
+     "marginal_usd_per_min": 58333.33333333334,
+     "minutes_on_installed": 600.0
+    },
+    {
+     "mw": 250,
+     "held_gpu": 49.98,
+     "what": "holds 2 halls; at the 58.7 MW checkpoint +1.8 mHz against +-24.8 ripple -- uncallable (A1.9, 15 Oct; was fails by 41 mHz)",
+     "inverter_usd": 44000000.0,
+     "held_facility_mw": 81.08,
+     "marginal_usd_per_min": 276588.693957115,
+     "minutes_on_installed": 126.54168722249631
+    },
+    {
+     "mw": 275,
+     "held_gpu": 58.7,
+     "what": "holds the 58.7 MW checkpoint +58.0 mHz vs +-22.0 ripple (D-1, A1.9 basis, 15 Oct: c2_4_sweep and g2_ladder agree; was +50.0 at 250 MW, +24.9 at the withdrawn 62.1 MW)",
+     "inverter_usd": 48400000.0,
+     "held_facility_mw": 89.80000000000001,
+     "marginal_usd_per_min": 306335.28265107214,
+     "minutes_on_installed": 114.25389755011135
+    },
+    {
+     "mw": 300,
+     "held_gpu": 58.7,
+     "what": "checkpoint +79 mHz",
+     "inverter_usd": 52800000.0,
+     "held_facility_mw": 89.80000000000001,
+     "marginal_usd_per_min": 306335.28265107214,
+     "minutes_on_installed": 114.25389755011135
+    },
+    {
+     "mw": 350,
+     "held_gpu": 74.97,
+     "what": "holds 3 halls",
+     "inverter_usd": 61600000.0,
+     "held_facility_mw": 106.07,
+     "marginal_usd_per_min": 361837.2319688109,
+     "minutes_on_installed": 96.72857546902989
+    }
+   ],
+   "latency_usd_per_ms": 1232000.0,
+   "rollback_value_per_event": 57024.0
+  },
+  "high": {
+   "ladder": [
+    {
+     "mw": 212,
+     "held_gpu": 0.0,
+     "what": "survives the transfer; holds no GPU load",
+     "inverter_usd": 82256000.0,
+     "held_facility_mw": 17.1,
+     "marginal_usd_per_min": 80333.33333333336,
+     "minutes_on_installed": 2250.0
+    },
+    {
+     "mw": 250,
+     "held_gpu": 49.98,
+     "what": "holds 2 halls; at the 58.7 MW checkpoint +1.8 mHz against +-24.8 ripple -- uncallable (A1.9, 15 Oct; was fails by 41 mHz)",
+     "inverter_usd": 97000000.0,
+     "held_facility_mw": 81.08,
+     "marginal_usd_per_min": 380902.14424951264,
+     "minutes_on_installed": 474.5313270843611
+    },
+    {
+     "mw": 275,
+     "held_gpu": 58.7,
+     "what": "holds the 58.7 MW checkpoint +58.0 mHz vs +-22.0 ripple (D-1, A1.9 basis, 15 Oct: c2_4_sweep and g2_ladder agree; was +50.0 at 250 MW, +24.9 at the withdrawn 62.1 MW)",
+     "inverter_usd": 106700000.0,
+     "held_facility_mw": 89.80000000000001,
+     "marginal_usd_per_min": 421867.4463937622,
+     "minutes_on_installed": 428.45211581291755
+    },
+    {
+     "mw": 300,
+     "held_gpu": 58.7,
+     "what": "checkpoint +79 mHz",
+     "inverter_usd": 116400000.0,
+     "held_facility_mw": 89.80000000000001,
+     "marginal_usd_per_min": 421867.4463937622,
+     "minutes_on_installed": 428.45211581291755
+    },
+    {
+     "mw": 350,
+     "held_gpu": 74.97,
+     "what": "holds 3 halls",
+     "inverter_usd": 135800000.0,
+     "held_facility_mw": 106.07,
+     "marginal_usd_per_min": 498301.559454191,
+     "minutes_on_installed": 362.7321580088621
+    }
+   ],
+   "latency_usd_per_ms": 2716000.0,
+   "rollback_value_per_event": 2128896.0
+  }
+ }
+}

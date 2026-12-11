@@ -1,0 +1,80 @@
+{
+ "lfl_asbuilt_0": {
+  "nadir_bus8": 52.38060050907757,
+  "end_bus8": 56.3731306559495,
+  "vmin": 0.7669720595899077,
+  "P_gfm_end_mw": -73.43214962111936,
+  "P_gfm_max_mw": 253.40848980328323,
+  "dw_end_hz": -3.6268693395846006,
+  "dw_at_limit": false,
+  "PIplim_xi_end": -1.0535816341969815,
+  "Pmax_sys_after_setup": 0.3,
+  "Sn": 150.0
+ },
+ "lfl_asbuilt_100": {
+  "nadir_bus8": 51.984944732875775,
+  "end_bus8": 54.97080702530348,
+  "vmin": 0.7669720595899077,
+  "P_gfm_end_mw": 26.448587881042393,
+  "P_gfm_max_mw": 253.40848980328323,
+  "dw_end_hz": -5.029192971245926,
+  "dw_at_limit": false,
+  "PIplim_xi_end": -1.204401066745803,
+  "Pmax_sys_after_setup": 0.3,
+  "Sn": 150.0
+ },
+ "lfl_asbuilt_190": {
+  "nadir_bus8": 48.060017209794246,
+  "end_bus8": 48.06337926418595,
+  "vmin": 0.7669720595899077,
+  "P_gfm_end_mw": 117.19203695185236,
+  "P_gfm_max_mw": 253.40848980328323,
+  "dw_end_hz": -11.93662073189215,
+  "dw_at_limit": true,
+  "PIplim_xi_end": -15.144372376429088,
+  "Pmax_sys_after_setup": 0.3,
+  "Sn": 150.0
+ },
+ "lfl_KIplim0_0": {
+  "nadir_bus8": 54.91056284278068,
+  "end_bus8": 59.779959466759124,
+  "vmin": 0.7671829572562276,
+  "P_gfm_end_mw": 27.505066212887165,
+  "P_gfm_max_mw": 253.40674287417158,
+  "dw_end_hz": -0.22004052938775737,
+  "dw_at_limit": false,
+  "PIplim_xi_end": 0.0,
+  "Pmax_sys_after_setup": 0.3,
+  "Sn": 150.0
+ },
+ "lfl_KIplim0_100": {
+  "nadir_bus8": 54.91056284278068,
+  "end_bus8": 59.245904279575576,
+  "vmin": 0.7671829572562276,
+  "P_gfm_end_mw": 94.2619645335963,
+  "P_gfm_max_mw": 253.40674287417158,
+  "dw_end_hz": -0.7540957153454828,
+  "dw_at_limit": false,
+  "PIplim_xi_end": 0.0,
+  "Pmax_sys_after_setup": 0.3,
+  "Sn": 150.0
+ },
+ "lfl_KIplim0_190": {
+  "nadir_bus8": 54.786766765262215,
+  "end_bus8": 58.718386476168455,
+  "vmin": 0.7671829572562276,
+  "P_gfm_end_mw": 151.70028175090982,
+  "P_gfm_max_mw": 253.40674287417158,
+  "dw_end_hz": -1.2816135243144184,
+  "dw_at_limit": false,
+  "PIplim_xi_end": 0.0,
+  "Pmax_sys_after_setup": 0.3,
+  "Sn": 150.0
+ },
+ "guard": {
+  "passed": true,
+  "bus8_response_hz": 0.10237877663041672,
+  "genrou_response_hz": 7.105427357601002e-15,
+  "threshold_hz": 0.02
+ }
+}

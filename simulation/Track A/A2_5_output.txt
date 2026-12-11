@@ -1,0 +1,143 @@
+============================================================================================
+A2.5  BUSWAY AND FEEDER AMPACITY
+============================================================================================
+  Plane: 480 VAC (A2.4-a) · 3000 kVA unit substations · 34.5 kV primary (A2.1)
+  Architecture: 11+1 units per hall, 2 pods (16 racks) per transformer
+
+============================================================================================
+  1 - THE CURRENT LADDER, rack to substation primary
+============================================================================================
+  element                                         kW/kVA    A @480    A @415     x1.25   busway
+  rack whip, nominal                                 142       171       198       213      800
+  rack whip, peak                                    155       186       216       233      800
+  pod busway, nominal                               1136      1366      1580      1708     2000
+  pod busway, peak                                  1240      1491      1725      1864     2000
+  transformer secondary (2 pods, IT only)           2272      2733      3161      3416     4000
+  transformer secondary (A2.2 block, all load)      2735      3290      3806      4113     5000
+
+  Transformer FLA at 3000 kVA, 480 V = 3608 A
+  Loading at the A2.2 block: 91.2 % (2735 of 3000 kVA)
+
+============================================================================================
+  2 - THE ACTUAL QUESTION: does 2-pods-per-transformer build?
+============================================================================================
+  ONE busway off the secondary: 3290 A continuous, x1.25 = 4113 A -> 5000 A section
+     A 5000 A busway is a special-order item, needs
+     bolted joints on a maintenance schedule, and is awkward to
+     route above a rack row.  It also puts 2 pods behind one
+     protective device -- 16 racks, 2.27 MW, on a single fault.
+
+  TWO busways, one per pod, sized on the 155 kW rack peak:
+     1491 A continuous, x1.25 = 1864 A -> 2000 A section, standard catalogue item
+     and one pod (8 racks, 1.136 MW) per protective device
+
+  ** FINDING A2.5-1 — the 2-pods-per-transformer mapping A2.2 chose
+  for its clean arithmetic ALSO produces the buildable answer, but
+  only if the secondary splits into TWO 2000 A runs rather than one
+  5000 A run.  Two runs halve the fault-exposed block and stay on
+  catalogue parts.  This has to be stated explicitly — it is not
+  implied by 'one transformer per 2 pods'. **
+
+============================================================================================
+  3 - VOLTAGE DROP along the busway
+============================================================================================
+  Busway resistance 8.0 uohm/m over 40 m (A2.2 assumption, band 6-12).
+  ** NOT sourced to a manufacturer document.  Swept below. **
+
+    r uohm/m     run    I (A)  Vdrop (V)  % of 480   vs 3 % NEC
+         6.0     pod     1491      0.620     0.129           OK
+         6.0   2-pod     3290      1.368     0.285           OK
+         8.0     pod     1491      0.827     0.172           OK
+         8.0   2-pod     3290      1.824     0.380           OK
+        12.0     pod     1491      1.240     0.258           OK
+        12.0   2-pod     3290      2.735     0.570           OK
+
+  ** FINDING A2.5-2 — busway voltage drop is NOT a design constraint
+  here.  Even at the top of the resistance band and the larger run,
+  the drop is a fraction of a percent against NEC's 3 % branch
+  recommendation.  The 40 m run is short and the plane is 480 V.
+  The binding constraint on this feeder is AMPACITY and FAULT
+  WITHSTAND, not regulation. **
+
+============================================================================================
+  4 - LOSSES, and testing A2.2's '40 % of the loss is busway' claim
+============================================================================================
+  Campus: 96 units installed, 88 working (1 standby per hall carries no current).
+
+    r uohm/m    config   runs    I/run  loss/run kW   campus MW    $M/yr
+         6.0   2 x pod    176     1491        1.602       0.282     0.15
+         6.0 1 x 2-pod     88     3290        7.794       0.686     0.36
+         8.0   2 x pod    176     1491        2.136       0.376     0.20
+         8.0 1 x 2-pod     88     3290       10.393       0.915     0.48
+        12.0   2 x pod    176     1491        3.203       0.564     0.30
+        12.0 1 x 2-pod     88     3290       15.589       1.372     0.72
+
+  A2.2 reported busway loss 1.33 MW of a 3.29 MW electrical total
+  (40 %), computed at 3,805 A on ONE run per transformer at 415 V.
+  Recomputed on the A2.4-a plane with two pod runs: 0.376 MW.
+  That is 28 % of A2.2's figure.
+
+  RECONCILIATION -- A2.2's own case, reproduced: one run per
+  transformer at 415 V carries 3806 A, dissipating
+  1.223 MW campus-wide against A2.2's reported 1.33 MW.
+  Agreement is 92 %, so A2.2's ARITHMETIC was
+  right.  What changed is the PLANE, not the calculation.
+
+  ** FINDING A2.5-3 — the claim does not survive the plane change. **
+  Loss goes as I^2, so splitting one run into two HALVES it: each
+  run carries half the current, so each dissipates a quarter, and
+  two of them dissipate half.  Moving 415 -> 480 V cuts current a
+  further 14 %, which is another 25 % off the loss.
+  Both effects are free -- they are consequences of decisions
+  already taken for other reasons (A2.2's pod mapping, A2.4-a's
+  voltage), not new spend.
+
+============================================================================================
+  5 - Testing A2.4's '14 % less copper' claim in RATINGS
+============================================================================================
+  element                          A @415        part   A @480        part    step saved
+  rack whip (peak), cable             270   300 kcmil      233   250 kcmil     1 size(s)
+  pod busway (peak)                  2156      2500 A     1864      2000 A     1 step(s)
+  2-pod secondary                    4757      5000 A     4113      5000 A          same
+
+  ** FINDING A2.5-4 — the 14 % current reduction is real but it
+  only converts into a smaller PART where it happens to cross a
+  catalogue boundary.  Total size steps saved across the ladder: 2. **
+  It lands on the whip -- 1408 of them campus-wide, so one
+  conductor size IS worth having -- and on the pod busway.
+  Amps are continuous; sections are quantised.  The honest way to
+  claim the 480 V benefit is as HEADROOM inside the same section
+  plus the I^2R saving above -- not as a smaller bill of materials.
+
+============================================================================================
+  6 - MV SIDE: the 34.5 kV feeder to each unit substation
+============================================================================================
+  2735 kVA at 34.5 kV = 45.8 A per unit
+  x1.25 continuous = 57.2 A
+  A 1/0 AWG 35 kV shielded cable is rated ~185 A in duct (NEC 310.60(C)(77)) -- 31 % utilised.
+
+  ** FINDING A2.5-5 — the MV feeder is not ampacity-limited at all;
+  it is limited by minimum bending radius, shield-grounding practice
+  and fault-withstand.  The conductor will be chosen for SHORT-
+  CIRCUIT withstand against A2.3's duty, not for load current. **
+  A whole HALL at 30.09 MVA is only 504 A at 34.5 kV -- which is
+  the quantitative reason A2.1's 34.5 kV decision makes the MV
+  distribution trivial and pushes all the difficulty to the LV plane.
+
+============================================================================================
+  7 - WHAT A2.5 DOES NOT CLOSE
+============================================================================================
+  1. Busway resistance is an ASSUMPTION (8 uohm/m).  Every loss
+     number above scales linearly with it.  Needs a manufacturer
+     document before the final package.
+  2. L_ESS (bus 4 -> 5) is STILL A PLACEHOLDER at r=0.001, x=0.004 pu.
+     A2.2 derived the four LOAD feeders only.  Surfaced by the A2.6
+     feeder_sync guard.  Owed to Track C.
+  3. Busway fault withstand against A2.3's LV duty (58.7 kA worst
+     case at 480 V / 3000 kVA) is a SEPARATE rating from ampacity
+     and has not been checked here.
+  4. Ambient derate.  A2.2-b put the unit substations OUTDOORS at a
+     hot-dry site; busway inside the hall is conditioned, but the
+     secondary run between them is not.
+
+============================================================================================

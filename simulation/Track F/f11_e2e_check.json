@@ -1,0 +1,29 @@
+[
+ {
+  "combo_id": 1,
+  "label": "NuScale 4x77 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh",
+  "run": 100.0,
+  "rescore": 100.0,
+  "tie_credit": 0.9956,
+  "region": "ERCOT",
+  "equal": true
+ },
+ {
+  "combo_id": 28,
+  "label": "BWRX-300 300 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh",
+  "run": 0.0,
+  "rescore": 0.0,
+  "tie_credit": 0.9956,
+  "region": "ERCOT",
+  "equal": true
+ },
+ {
+  "combo_id": 55,
+  "label": "Natrium 345+155 MWe | Skeleton SkelGrid supercapacitor 24 MW | Megapack 30u 117MW/468MWh",
+  "run": 94.7,
+  "rescore": 94.7,
+  "tie_credit": 0.9956,
+  "region": "ERCOT",
+  "equal": true
+ }
+]

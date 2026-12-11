@@ -1,0 +1,90 @@
+{
+ "A_pre_rotor_nometers": {
+  "n": 2109,
+  "f_min_rotor_hz": 58.663191,
+  "f_end_hz": 59.446513,
+  "v_min_pu": 0.957564,
+  "events": [
+   {
+    "name": "UFLS_S1",
+    "t": 11.5668,
+    "shed_mw": 25.0
+   }
+  ],
+  "ufls": [
+   "UFLS_S1"
+  ]
+ },
+ "B_post_rotor_nometers": {
+  "n": 2109,
+  "f_min_rotor_hz": 58.663191,
+  "f_end_hz": 59.446513,
+  "v_min_pu": 0.957564,
+  "events": [
+   {
+    "name": "UFLS_S1",
+    "t": 11.5668,
+    "shed_mw": 25.0
+   }
+  ],
+  "ufls": [
+   "UFLS_S1"
+  ],
+  "relay_signal": "GENROU.omega",
+  "signal_divergence_mhz": 0.0
+ },
+ "C_post_rotor_meters": {
+  "n": 2109,
+  "f_min_rotor_hz": 58.663191,
+  "f_end_hz": 59.446513,
+  "v_min_pu": 0.957564,
+  "events": [
+   {
+    "name": "UFLS_S1",
+    "t": 11.5668,
+    "shed_mw": 25.0
+   }
+  ],
+  "ufls": [
+   "UFLS_S1"
+  ]
+ },
+ "D_post_island": {
+  "n": 2108,
+  "f_min_rotor_hz": 58.627783179922304,
+  "f_end_hz": 59.446515,
+  "v_min_pu": 0.957564,
+  "events": [
+   {
+    "name": "UFLS_S1",
+    "t": 11.7001,
+    "shed_mw": 25.0
+   }
+  ],
+  "ufls": [
+   "UFLS_S1"
+  ],
+  "relay_signal": "BusFreq",
+  "f_min_relay_hz": 58.65019602533579,
+  "signal_divergence_mhz": 142.02446390838475,
+  "iterations": 2
+ },
+ "delta_A_to_B_code_change": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_B_to_C_meter_effect": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_C_to_D_signal_change": {
+  "identical": false,
+  "note": "shape (2109,) vs (2108,)"
+ },
+ "delta_A_to_D_total": {
+  "identical": false,
+  "note": "shape (2109,) vs (2108,)"
+ },
+ "ufls_changed": false,
+ "elapsed_s": 78.2
+}

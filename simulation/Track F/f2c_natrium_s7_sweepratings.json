@@ -1,0 +1,56 @@
+{
+ "PRE_rotor": {
+  "f_min": 58.469004,
+  "ufls": [
+   "UFLS_S1",
+   "UFLS_S2"
+  ],
+  "times": [
+   11.5668,
+   13.1336
+  ],
+  "shed": [
+   25.0,
+   37.5
+  ],
+  "sig": null,
+  "f_min_relay": null,
+  "div_mhz": null
+ },
+ "POST_rotor": {
+  "f_min": 58.469004,
+  "ufls": [
+   "UFLS_S1",
+   "UFLS_S2"
+  ],
+  "times": [
+   11.5668,
+   13.1336
+  ],
+  "shed": [
+   25.0,
+   37.5
+  ],
+  "sig": "GENROU.omega",
+  "f_min_relay": 58.46900439783124,
+  "div_mhz": 0.0
+ },
+ "POST_island": {
+  "f_min": 58.419544,
+  "ufls": [
+   "UFLS_S1",
+   "UFLS_S2"
+  ],
+  "times": [
+   11.7001,
+   13.2002
+  ],
+  "shed": [
+   25.0,
+   37.5
+  ],
+  "sig": "BusFreq",
+  "f_min_relay": 58.469173198312426,
+  "div_mhz": 148.78272900734402
+ }
+}

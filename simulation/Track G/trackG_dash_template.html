@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track G — Storage Sized to the Reactor · v13</title>
+<style>
+:root{
+  color-scheme:light;
+  --page:#f9f9f7; --surface:#fcfcfb; --surface2:#f3f2ee;
+  --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+  --grid:#e1e0d9; --axis:#c3c2b7; --border:rgba(11,11,11,.10);
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a;
+  --good:#0ca30c; --warn:#fab219; --serious:#ec835a; --crit:#d03b3b;
+  --band:rgba(137,135,129,.16); --accent:#2a78d6;
+}
+@media (prefers-color-scheme:dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme:dark;
+    --page:#0d0d0d; --surface:#1a1a19; --surface2:#232321;
+    --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --axis:#383835; --border:rgba(255,255,255,.10);
+    --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+    --band:rgba(195,194,183,.12); --accent:#3987e5;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --page:#0d0d0d; --surface:#1a1a19; --surface2:#232321;
+  --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --axis:#383835; --border:rgba(255,255,255,.10);
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+  --band:rgba(195,194,183,.12); --accent:#3987e5;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:22px;margin:0 0 4px;font-weight:650;letter-spacing:-.01em}
+h2{font-size:15px;margin:0 0 2px;font-weight:600}
+.sub{color:var(--ink2);margin:0 0 6px;max-width:92ch}
+.small{font-size:12.5px;color:var(--ink2)}
+.muted{color:var(--muted)}
+code{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--surface2);padding:1px 4px;border-radius:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin:0 0 14px}
+.controls{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;position:sticky;top:0;z-index:5;background:var(--page);padding:10px 0;border-bottom:1px solid var(--border);margin-bottom:14px}
+.seg{display:inline-flex;flex-wrap:wrap;max-width:100%;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:13px;border:0;background:none;color:var(--ink2);padding:6px 12px;cursor:pointer;border-right:1px solid var(--border)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--page);font-weight:600}
+.seg button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.lbl{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:8px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:14px}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+.tile .k{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.tile .v{font-size:24px;font-weight:650;letter-spacing:-.01em;font-variant-numeric:tabular-nums;margin-top:2px}
+.tile .d{font-size:12px;color:var(--ink2);margin-top:2px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.card{min-width:0}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font:11px system-ui,-apple-system,"Segoe UI",sans-serif;fill:var(--muted)}
+svg .lab{fill:var(--ink2)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--ink2);margin:6px 0 4px}
+table{border-collapse:collapse;width:100%;font-size:12.5px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+tr.sel td{background:var(--surface2)}
+tbody tr{cursor:pointer}
+.st{display:inline-flex;align-items:center;gap:5px;font-weight:600;font-size:12px}
+.tip{position:fixed;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12px;box-shadow:0 4px 16px rgba(0,0,0,.18);display:none;z-index:20;max-width:300px}
+.note{border-left:3px solid var(--accent);padding:8px 12px;background:var(--surface2);border-radius:0 8px 8px 0;font-size:13px;color:var(--ink2);margin:10px 0 0}
+a{color:var(--accent)}
+.howto summary{cursor:pointer;color:var(--ink2)} .howto[open] summary{margin-bottom:8px} .howto p{margin:0 0 6px}
+.tablewrap{overflow-x:auto}
+</style></head>
+<body>
+<div class="wrap">
+  <h1>Track G — storage sized to the reactor</h1>
+  <p class="sub">The campus as a fraction of what each reactor can deliver, the <b>minimum</b> storage each size needs to pass the project&rsquo;s criteria, and what each size costs. Every storage figure is a <b>storage rating</b>; the reactors stay at their published 308 / 300 / 345&nbsp;MWe. A hall is 29.66&nbsp;MW of facility load. <span class="muted">Built from stored results only &mdash; G2 and G5 ladders (328 dynamic runs), the G5 full sweep (8,370 runs, 6&ndash;11 halls, both architectures) and G4/G5 economics (Track&nbsp;D cost model, unmodified). The 8-hall sweep of record (237.29&nbsp;MW) is unchanged.</span></p>
+
+  <details class="card howto"><summary><b>How to read this page</b> &mdash; terms, units and codes</summary>
+    <p class="small"><b>Hall</b> one data hall = 29.66&nbsp;MW of facility load; 8 halls = 237.29&nbsp;MW is the reference campus. <b>% rating</b> campus peak load &divide; the reactor&rsquo;s electrical rating (MWe). <b>Grid-forming inverter</b> storage that sets voltage and frequency itself, like a generator; its rating is in MW and its battery is 2&nbsp;h &times; that rating (MWh). <b>Minimum inverter</b> the smallest rating, in 25&nbsp;MW steps, that passes the reactor-trip test (S7a) and the fast-load tests (S1, S6) with no protection operation. <b>Fast layer</b> a supercapacitor (24&nbsp;MW), flywheel (42.5&nbsp;MW) or both (66.5&nbsp;MW) that catches the first seconds.</p>
+    <p class="small"><b>Margin, mHz</b> how far the lowest frequency stayed above the 59.3&nbsp;Hz first under-frequency shedding setting (UFLS stage 1), in thousandths of a hertz; negative = shedding operated. <b>pu</b> inverter current as a fraction of its rating (the limit is 1.2&nbsp;pu). <b>Score</b> points of 100 (PASS &ge; 75). <b>All-in $/MWh</b> the cost of power per MWh of campus demand, including reactor, storage and grid charges and the value of GPU time lost to outages; <b>P10&ndash;P90</b> the range holding 80&nbsp;% of the Monte Carlo cost samples; <b>mid</b> the median. <b>A</b> grid-parallel (a utility tie that imports only), priced in the ERCOT or PJM market; <b>B</b> permanently islanded. <b>PPA</b> power-purchase agreement.</p>
+    <p class="small"><b>Codes:</b> <b>G2</b> the inverter-sizing ladders &middot; <b>G4</b> economics by size &middot; <b>G5</b> the full 8,370-run sweep at 6&ndash;11 halls &middot; <b>D2 / D2-b</b> Track&nbsp;D&rsquo;s cost-of-power definition and its grid-plus-PPA comparator &middot; <b>O-7</b> the scenario weights (S1&ndash;S6 1.0, S7a/S7b 0.75) &middot; <b>A4-a</b> the sub-second simulation is islanded in both architectures &middot; <b>S1&hellip;S7b</b> the scenarios (S1 training surge, S4 black start, S6 training&rarr;inference drop, S7a/S7b reactor scram).</p>
+  </details>
+
+  <div class="controls" role="group" aria-label="Selection">
+    <div><span class="lbl">Reactor</span><span class="seg" id="segR"></span></div>
+    <div><span class="lbl">Campus</span><span class="seg" id="segH"></span></div>
+    <div><span class="lbl">Cost basis</span><span class="seg" id="segA"></span></div>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Inverter rating ladder — the scram that sizes it</h2>
+      <p class="small" style="margin:0 0 4px">S7a reactor scram, islanded, with the 20&nbsp;ms transfer-trip load shed. Each point is one simulation at one inverter rating (MW): how far the lowest frequency stayed above the 59.3&nbsp;Hz first shedding setting, in mHz. A rating <b>passes</b> only if that margin exceeds the measured frequency ripple (grey band) and the inverter current stays within 1.2&nbsp;pu of its rating. <b>Uncallable</b> = the margin is inside the ripple, too close to call.</p>
+      <div class="legend" id="legL"></div>
+      <div id="chartL"></div>
+      <p class="small muted" id="noteL" style="margin:4px 0 0"></p>
+    </div>
+    <div class="card">
+      <h2>Minimum inverter against campus size — all three reactors</h2>
+      <p class="small" style="margin:0 0 4px">The smallest passing grid-forming inverter at each campus size, as a share of the reactor&rsquo;s rating. Ring = the selection. Dashed line = reactor rating.</p>
+      <div class="legend" id="legM"></div>
+      <div id="chartM"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>All-in cost of power against campus size</h2>
+    <p class="small" style="margin:0 0 4px">Energy cost plus lost GPU time, per MWh of campus demand (Track&nbsp;D&rsquo;s D2 definition), with G2&rsquo;s minimum storage at every point. Line = mid; band = P10&ndash;P90 Monte Carlo. Grey strip = grid supply + a firm nuclear PPA in ERCOT ($88&ndash;144/MWh, D2-b).</p>
+    <div class="legend" id="legC"></div>
+    <div id="chartC"></div>
+    <p class="note" id="noteC"></p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Fast layer — training surge and training-to-inference drop</h2>
+      <p class="small" style="margin:0 0 6px">S1 and S6 with the protection loop live. Any protection operation &mdash; UFLS or over-frequency &mdash; fails the run. Listed in the order the ladder ran; it stopped at the first pass.</p>
+      <div class="tablewrap"><table id="tblF"></table></div>
+    </div>
+    <div class="card">
+      <h2>Battery energy at this point</h2>
+      <div id="energy"></div>
+    </div>
+  </div>
+
+  <div class="card" id="g5card">
+    <h2>Scenario of record — the full sweep (G5)</h2>
+    <p class="small" style="margin:0 0 6px">All eight scenarios (seven in B, which has no grid to lose) through the full pipeline, at every size, for the selected reactor and architecture. The inverter ladders above use a fixed load; the sweep takes S7a&rsquo;s load from the dispatch at the scram minute, which is heavier. <b>Rows with no failed scenario are highlighted.</b> Scores are points of 100, the weighted mean over the scenarios (O-7). &ldquo;fails&rdquo; lists the scenarios scoring below 45. Cost = the grid-forming design (minimum inverter + the fast layer that scored best), mid $/MWh.</p>
+    <div class="tablewrap"><table id="tblG5"></table></div>
+    <p class="note" id="noteG5"></p>
+  </div>
+
+  <div class="card" id="opcard">
+    <h2>Operator view &mdash; interruptions a year (R-11)</h2>
+    <p class="small" style="margin:0 0 6px">The score rewards a design that copes gracefully; an operator counts how often the computers stop. Each stored run is weighted by how often its event happens, and any load shed, trip or collapse counts as one interruption &mdash; in synchronous training any shed stops the whole job. Computed from the stored runs, nothing re-simulated. <b>Fewest</b> = the configuration with the fewest interruptions at that size, among the catalogue and grid-forming designs; <b>launches staged</b> = the same with the job-launch scenario (S1) removed; <b>gate</b> = configurations with no shedding, no over-frequency trip and no collapse in any scenario.</p>
+    <div class="tablewrap"><table id="tblOp"></table></div>
+    <h2 style="margin-top:14px"><span id="opH"></span> &mdash; all three reactors</h2>
+    <div class="tablewrap"><table id="tblOpR"></table></div>
+    <p class="note" id="noteOp"></p>
+  </div>
+
+  <div class="card">
+    <h2>Every point &mdash; table view</h2>
+    <p class="small" style="margin:0 0 6px">Click a row to select it. Cost columns are P10&ndash;P90 $/MWh (mid in brackets).</p>
+    <div class="tablewrap"><table id="tblAll"></table></div>
+  </div>
+
+  <div class="card small">
+    <b>Read with the records.</b> <code>Track G/G2_size_ladders.md</code> (minimum storage), <code>G3_catalogue_by_size.md</code> (the 81 products by size), <code>G4_economics_by_size.md</code> (cost), <code>G5_results.md</code> (the full sweep, 6&ndash;11 halls, both architectures), <code>G_report_section.md</code>.
+    <b>Limits:</b> the transient layer runs islanded in both architectures (A4-a), so the inverter and fast-layer minima are the same in A and B &mdash; they differ in energy, adequacy and cost. Resolution is the 25&nbsp;MW ladder step. Costs carry Track&nbsp;D&rsquo;s input ranges (8&nbsp;% discount, 60-yr reactor life, assumed overnight reactor cost); the campus is priced linearly per MW of IT. No reactor has operating history.
+    <span class="muted">Anchor: the Track&nbsp;D model returns <span id="anchor"></span>&nbsp;$/MWh (mid) at the 8-hall record configuration, as published in D2.</span>
+  </div>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script>
+const D = /*__DATA__*/null;
+const RX = ["NuScale","BWRX-300","Natrium"];
+const COL = {"NuScale":"var(--s1)","BWRX-300":"var(--s2)","Natrium":"var(--s3)"};
+const STATUS = {pass:["var(--good)","✔","pass"], uncallable:["var(--warn)","▲","uncallable"],
+                fail:["var(--serious)","▼","fail"], collapse:["var(--crit)","✖","collapse"],
+                error:["var(--muted)","?","error"], infeasible:["var(--muted)","–","infeasible"]};
+const RECO = {"NuScale":9};
+let S = {r:"NuScale", h:9, a:"A"};
+try{ const q=JSON.parse(localStorage.getItem("trackG_dash_sel")||"null"); if(q&&D.points[q.r+"|"+q.h]) S=q; }catch(e){}
+const NS="http://www.w3.org/2000/svg";
+const $=id=>document.getElementById(id);
+const fmt=(v,d=0)=>v==null?"—":Number(v).toLocaleString("en-US",{maximumFractionDigits:d,minimumFractionDigits:d});
+const rng=a=>`$${fmt(a[0])}–${fmt(a[2])}`;
+const halls=r=>Object.values(D.points).filter(p=>p.reactor===r).map(p=>p.halls).sort((a,b)=>a-b);
+const P=()=>D.points[S.r+"|"+S.h];
+function save(){try{localStorage.setItem("trackG_dash_sel",JSON.stringify(S))}catch(e){}}
+
+/* ---------- tooltip ---------- */
+const tip=$("tip");
+function showTip(e,html){tip.innerHTML=html;tip.style.display="block";
+  const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8),y=Math.min(e.clientY+14,innerHeight-tip.offsetHeight-8);
+  tip.style.left=x+"px";tip.style.top=y+"px";}
+function hideTip(){tip.style.display="none"}
+
+/* ---------- svg helpers ---------- */
+function el(p,tag,a,txt){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p.appendChild(e);return e}
+function frame(host,W,H){host.innerHTML="";const s=document.createElementNS(NS,"svg");s.setAttribute("viewBox",`0 0 ${W} ${H}`);s.setAttribute("role","img");host.appendChild(s);return s}
+function axes(s,o){ // o: W,H,L,R,T,B,x0,x1,y0,y1,xt,yt,xl,yl,xf,yf
+  const X=v=>o.L+(v-o.x0)/(o.x1-o.x0)*(o.W-o.L-o.R), Y=v=>o.H-o.B-(v-o.y0)/(o.y1-o.y0)*(o.H-o.T-o.B);
+  o.yt.forEach(v=>{el(s,"line",{x1:o.L,x2:o.W-o.R,y1:Y(v),y2:Y(v),stroke:"var(--grid)","stroke-width":1});
+    el(s,"text",{x:o.L-6,y:Y(v)+3.5,"text-anchor":"end"},o.yf?o.yf(v):v)});
+  o.xt.forEach(v=>el(s,"text",{x:X(v),y:o.H-o.B+15,"text-anchor":"middle"},o.xf?o.xf(v):v));
+  el(s,"line",{x1:o.L,x2:o.W-o.R,y1:o.H-o.B,y2:o.H-o.B,stroke:"var(--axis)","stroke-width":1});
+  el(s,"text",{x:(o.L+o.W-o.R)/2,y:o.H-4,"text-anchor":"middle",class:"lab"},o.xl);
+  el(s,"text",{x:12,y:(o.T+o.H-o.B)/2,"text-anchor":"middle",class:"lab",transform:`rotate(-90 12 ${(o.T+o.H-o.B)/2})`},o.yl);
+  return [X,Y];
+}
+
+/* ---------- controls ---------- */
+function seg(host,items,cur,onpick,swatch){host.innerHTML="";items.forEach(([v,lab])=>{
+  const b=document.createElement("button");b.type="button";b.setAttribute("aria-pressed",String(v===cur));
+  b.innerHTML=(swatch?`<span class="sw" style="background:${COL[v]}"></span>`:"")+lab;b.onclick=()=>onpick(v);host.appendChild(b)})}
+function controls(){
+  seg($("segR"),RX.map(r=>[r,`${r} <span class="muted">${D.rating[r]}</span>`]),S.r,v=>{S.r=v;const hs=halls(v);if(!hs.includes(S.h))S.h=hs.includes(9)?9:hs[0];render()},true);
+  seg($("segH"),halls(S.r).map(h=>{const p=D.points[S.r+"|"+h];return [h,`${h} halls <span class="muted">${Math.round(p.frac*100)}%</span>`]}),S.h,v=>{S.h=v;render()});
+  seg($("segA"),[["A","A grid-parallel (ERCOT)"],["B","B islanded"]],S.a,v=>{S.a=v;render()});
+}
+
+/* ---------- tiles ---------- */
+function tiles(){
+  const p=P(), r=D.rating[S.r], rec=D.points[S.r+"|8"];
+  const cost=S.a==="A"?p.A:p.B, recCost=rec?(S.a==="A"?rec.A:rec.B):null;
+  const reco="";
+  const cat=p.catalogue?`<a href="${p.catalogue}">open the ${S.h}-hall dashboard (catalogue + grid-forming) →</a>`:"";
+  const g=G5(S.r,S.h,S.a);
+  const T=[
+    ["Campus",`${fmt(p.campus_mw,1)} MW`,`${S.h} halls · ${Math.round(p.frac*100)}% of ${r} MWe${p.frac>1?" — <b>above rating</b>":""}${reco}<br>${cat}`],
+    ["Minimum grid-forming inverter",`${p.inv} MW`,`${Math.round(p.inv/r*100)}% of the reactor rating. ${p.governs}`],
+    ["Battery energy",`${fmt(p.mwh)} MWh`,`set by the shortest standard product, 2 h × the inverter rating (0.5 C); the largest energy the transient actually used is ${p.energy?fmt(Math.max(p.energy.B,p.energy.A50),1):"—"} MWh`],
+    ["Fast layer (full sweep)",g?`${fmt(g.fast_mw,1)} MW`:"—",g?`${g.fast==="None"?"none":g.fast} scored best in the full sweep: ${fmt(g.score,1)} points${g.fails.length?", fails "+g.fails.join(", "):", <b style=\"color:var(--good)\">no failed scenario</b>"}. With no fast layer the sweep gives ${fmt(g.nf_score,1)} points${g.nf_fails.length?", fails "+g.nf_fails.join(", "):""}.`:""],
+    [`All-in $/MWh · ${S.a==="A"?"A, ERCOT":"B, islanded"}`,`$${fmt(cost[1])}`,`P10–P90 ${rng(cost)}${recCost&&S.h!==8?` · 8 halls: $${fmt(recCost[1])}`:""}`],
+    ["Storage capital cost",`$${fmt(p.storage/1e6)} M`,`inverter + battery cells + load-shed equipment (mid estimate) · the catalogue storage of record at 8 halls: $${fmt(D.record[S.r].storage/1e6)} M`],
+  ];
+  $("tiles").innerHTML=T.map(([k,v,d])=>`<div class="tile"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${d}</div></div>`).join("");
+}
+
+/* ---------- ladder chart ---------- */
+function chartLadder(){
+  const p=P(), s=frame($("chartL"),560,300), CL=400;
+  const L=p.ladder.filter(x=>x.mw<=400);
+  const o={W:560,H:300,L:58,R:14,T:22,B:38,x0:-10,x1:410,y0:-CL-40,y1:CL,xt:[0,100,200,300,400],yt:[-400,-200,0,200,400],
+    xl:"grid-forming inverter rating, MW",yl:"margin above 59.3 Hz pickup, mHz",yf:v=>(v>0?"+":"")+v};
+  const [X,Y]=axes(s,o);
+  // ripple band: use the median ripple of measured rungs
+  const rips=L.filter(x=>x.rip!=null&&x.rip<200).map(x=>x.rip).sort((a,b)=>a-b);
+  const rip=rips.length?rips[Math.floor(rips.length/2)]:0;
+  el(s,"rect",{x:o.L,width:o.W-o.L-o.R,y:Y(rip),height:Y(-rip)-Y(rip),fill:"var(--band)"});
+  el(s,"line",{x1:o.L,x2:o.W-o.R,y1:Y(0),y2:Y(0),stroke:"var(--axis)","stroke-width":1.5});
+  el(s,"text",{x:o.W-o.R-4,y:Y(rip)-4,"text-anchor":"end"},`±${fmt(rip,1)} mHz typical ripple`);
+  // min marker
+  el(s,"line",{x1:X(p.inv),x2:X(p.inv),y1:o.T,y2:o.H-o.B,stroke:"var(--ink2)","stroke-dasharray":"4 3","stroke-width":1});
+  el(s,"text",{x:X(p.inv)+4,y:Y(-rip)+16,class:"lab"},`minimum ${p.inv} MW`);
+  // line through measured margins
+  const meas=L.filter(x=>x.m!=null);
+  if(meas.length>1) el(s,"polyline",{points:meas.map(x=>`${X(x.mw)},${Y(Math.max(-CL-20,Math.min(CL,x.m)))}`).join(" "),fill:"none",stroke:COL[S.r],"stroke-width":2});
+  L.forEach(x=>{
+    const st=STATUS[x.out]||STATUS.error;
+    let yv=x.m==null?-CL-30:Math.max(-CL-20,Math.min(CL,x.m)); const clipped=x.m!=null&&(x.m<-CL-20||x.m>CL);
+    const g=el(s,"g",{});
+    el(g,"circle",{cx:X(x.mw),cy:Y(yv),r:5.5,fill:st[0],stroke:"var(--surface)","stroke-width":2});
+    if(clipped) el(g,"text",{x:X(x.mw),y:x.m>0?Y(yv)-9:Y(yv)+16,"text-anchor":"middle"},x.m>0?"▲":"▼");
+    el(g,"rect",{x:X(x.mw)-10,y:o.T,width:20,height:o.H-o.T-o.B,fill:"transparent"});
+    g.addEventListener("mousemove",e=>showTip(e,`<b>${x.mw} MW inverter</b><br><span class="st" style="color:${st[0]}">${st[1]} ${st[2]}</span>`+
+      (x.m!=null?`<br>margin ${x.m>0?"+":""}${fmt(x.m,1)} mHz vs ripple ±${fmt(x.rip,1)}`:"<br>the island did not survive (TDS diverged)")+
+      (x.nadir?`<br>nadir ${fmt(x.nadir,4)} Hz`:"")+(x.pu?`<br>peak current ${fmt(x.pu,3)} pu`:"")+(x.on?`<br>fails on ${x.on}`:"")));
+    g.addEventListener("mouseleave",hideTip);
+  });
+  el(s,"text",{x:o.L+4,y:Y(-CL-30)-8},"collapsed ↓");
+  $("legL").innerHTML=["pass","uncallable","fail","collapse"].map(k=>`<span class="st" style="color:${STATUS[k][0]}">${STATUS[k][1]} <span style="color:var(--ink2);font-weight:400">${STATUS[k][2]}</span></span>`).join("");
+  const note={"NuScale":"NuScale keeps three of its four modules through a scram, so the 20 ms shed carries most of the loss and the inverter needed is small. Read the rungs in order: a small inverter can fail where none passes.",
+    "BWRX-300":"Single unit: the turbine trips with the reactor, so the inverter carries the whole transfer and the minimum is large.",
+    "Natrium":"The 20 ms shed removes everything above the 172.5 MW the salt-storage turbine keeps, so the gap left for the inverter shrinks as the campus grows."}[S.r];
+  $("noteL").innerHTML=note+" Points beyond ±400 mHz are drawn at the edge (▲ / ▼).";
+}
+
+/* ---------- minimum vs size ---------- */
+function chartMin(){
+  const s=frame($("chartM"),560,300);
+  const o={W:560,H:300,L:58,R:20,T:12,B:38,x0:50,x1:122,y0:0,y1:400,xt:[50,60,70,80,90,100,110,120],yt:[0,100,200,300,400],
+    xl:"campus peak / reactor rating, %",yl:"minimum inverter, MW",xf:v=>v+"%"};
+  const [X,Y]=axes(s,o);
+  el(s,"line",{x1:X(100),x2:X(100),y1:o.T,y2:o.H-o.B,stroke:"var(--muted)","stroke-dasharray":"4 4"});
+  el(s,"text",{x:X(100)+4,y:o.T+10},"rating");
+  RX.forEach(r=>{
+    const pts=halls(r).map(h=>D.points[r+"|"+h]);
+    el(s,"polyline",{points:pts.map(p=>`${X(p.frac*100)},${Y(p.inv)}`).join(" "),fill:"none",stroke:COL[r],"stroke-width":2});
+    pts.forEach(p=>{const sel=p.reactor===S.r&&p.halls===S.h;
+      const g=el(s,"g",{style:"cursor:pointer"});
+      if(sel) el(g,"circle",{cx:X(p.frac*100),cy:Y(p.inv),r:10,fill:"none",stroke:"var(--ink)","stroke-width":2});
+      el(g,"circle",{cx:X(p.frac*100),cy:Y(p.inv),r:5,fill:COL[r],stroke:"var(--surface)","stroke-width":2});
+      el(g,"circle",{cx:X(p.frac*100),cy:Y(p.inv),r:12,fill:"transparent"});
+      g.addEventListener("mousemove",e=>showTip(e,`<b>${r}, ${p.halls} halls</b> (${Math.round(p.frac*100)}%)<br>minimum inverter <b>${p.inv} MW</b><br>${p.governs}`));
+      g.addEventListener("mouseleave",hideTip);
+      g.addEventListener("click",()=>{S.r=r;S.h=p.halls;render()});
+    });
+    const last=pts[pts.length-1]; el(s,"text",{x:X(last.frac*100)+8,y:Y(last.inv)+(r==="NuScale"?-8:4),class:"lab"},r);
+  });
+  $("legM").innerHTML=RX.map(r=>`<span><span class="sw" style="background:${COL[r]}"></span>${r} (${D.rating[r]} MWe)</span>`).join("");
+}
+
+/* ---------- cost vs size ---------- */
+function chartCost(){
+  const s=frame($("chartC"),1160,330), k=S.a;
+  const o={W:1160,H:330,L:62,R:110,T:14,B:38,x0:50,x1:122,y0:80,y1:600,xt:[50,60,70,80,90,100,110,120],yt:[100,200,300,400,500,600],
+    xl:"campus peak / reactor rating, %",yl:"all-in $/MWh",xf:v=>v+"%",yf:v=>"$"+v};
+  const [X,Y]=axes(s,o);
+  el(s,"rect",{x:o.L,width:o.W-o.L-o.R,y:Y(144),height:Y(88)-Y(144),fill:"var(--band)"});
+  el(s,"text",{x:o.L+6,y:Y(116)+4},"grid + nuclear PPA, ERCOT $88–144");
+  el(s,"line",{x1:X(100),x2:X(100),y1:o.T,y2:o.H-o.B,stroke:"var(--muted)","stroke-dasharray":"4 4"});
+  el(s,"text",{x:X(100)+4,y:o.T+10},"rating");
+  RX.forEach(r=>{
+    const pts=halls(r).map(h=>D.points[r+"|"+h]);
+    const up=pts.map(p=>`${X(p.frac*100)},${Y(p[k][2])}`), dn=pts.slice().reverse().map(p=>`${X(p.frac*100)},${Y(p[k][0])}`);
+    el(s,"polygon",{points:up.concat(dn).join(" "),fill:COL[r],opacity:r===S.r?.16:.07});
+  });
+  RX.forEach(r=>{
+    const pts=halls(r).map(h=>D.points[r+"|"+h]);
+    el(s,"polyline",{points:pts.map(p=>`${X(p.frac*100)},${Y(p[k][1])}`).join(" "),fill:"none",stroke:COL[r],"stroke-width":r===S.r?2.5:1.5,opacity:r===S.r?1:.55});
+    pts.forEach(p=>{const sel=p.reactor===S.r&&p.halls===S.h;
+      const g=el(s,"g",{style:"cursor:pointer"});
+      if(sel) el(g,"circle",{cx:X(p.frac*100),cy:Y(p[k][1]),r:10,fill:"none",stroke:"var(--ink)","stroke-width":2});
+      if(p.halls===8) el(g,"rect",{x:X(p.frac*100)-5,y:Y(p[k][1])-5,width:10,height:10,fill:"var(--surface)",stroke:COL[r],"stroke-width":2});
+      else el(g,"circle",{cx:X(p.frac*100),cy:Y(p[k][1]),r:4.5,fill:COL[r],stroke:"var(--surface)","stroke-width":2});
+      el(g,"circle",{cx:X(p.frac*100),cy:Y(p[k][1]),r:12,fill:"transparent"});
+      g.addEventListener("mousemove",e=>showTip(e,`<b>${r}, ${p.halls} halls</b> (${Math.round(p.frac*100)}%)${p.halls===8?" — the 8-hall record":""}<br>A, ERCOT ${rng(p.A)} (mid $${fmt(p.A[1])})<br>A, PJM ${rng(p.PJM)} (mid $${fmt(p.PJM[1])})<br>B, islanded ${rng(p.B)} (mid $${fmt(p.B[1])})<br>CAPEX $${fmt(p.capex[0]/1e9,1)}–${fmt(p.capex[2]/1e9,1)} B · $${fmt(p.per_mw_it/1e6,1)} M/MW IT`));
+      g.addEventListener("mouseleave",hideTip);
+      g.addEventListener("click",()=>{S.r=r;S.h=p.halls;render()});
+    });
+    const last=pts[pts.length-1]; el(s,"text",{x:X(last.frac*100)+10,y:Y(last[k][1])+4,class:"lab"},`${r} $${fmt(last[k][1])}`);
+  });
+  $("legC").innerHTML=RX.map(r=>`<span><span class="sw" style="background:${COL[r]}"></span>${r}</span>`).join("")+`<span>□ = 8 halls, the record</span><span>○ ring = selection</span>`;
+  const p=P(), r8=D.points[S.r+"|8"];
+  // per-hall saving and the filled-campus ratio, computed from the data shown (they were hand-written)
+  const steps=RX.flatMap(rr=>{const hs=halls(rr);return hs.slice(1).map((h,i)=>D.points[rr+"|"+hs[i]][k][1]-D.points[rr+"|"+h][k][1])});
+  const cheapest=RX.map(rr=>halls(rr).map(h=>D.points[rr+"|"+h]).reduce((a,b)=>b[k][1]<a[k][1]?b:a));
+  const lo=Math.min(...cheapest.map(c=>c[k][0]))/144, hi=Math.max(...cheapest.map(c=>c[k][2]))/88;
+  const ctxt = S.a==="A"
+   ? `Reactor capital is fixed and is about three quarters of the cost, so every hall added spreads it further: each added hall cuts the mid all-in cost by $${fmt(Math.min(...steps))}–${fmt(Math.max(...steps))}/MWh on this chart. <b>The cheapest campus fills the reactor.</b> Filled, it still costs ${fmt(lo,1)}–${fmt(hi,1)}× grid supply + a firm nuclear PPA ($88–144/MWh; each reactor&rsquo;s cheapest point, P10–P90).`
+   : `Islanded, outage hours are lost GPU time. Single-unit reactors are dark ~465 h/yr; NuScale sheds whole halls only while a module refuels, which is why its curve flattens above 8 halls. The cheapest size is still the largest.`;
+  $("noteC").innerHTML=ctxt+(r8&&S.h!==8?` <b>${S.r} at ${S.h} halls: $${fmt(p[S.a][1])} vs $${fmt(r8[S.a][1])} at 8 halls</b> (mid).`:"");
+}
+
+/* ---------- fast layer + energy ---------- */
+function fastTable(){
+  const p=P();
+  const rows=p.fast.map(f=>{const st=STATUS[f.out]||STATUS.error;
+    return `<tr><td>${f.scen}</td><td>${f.gfm}</td><td>${f.fast}</td><td><span class="st" style="color:${st[0]}">${st[1]} ${st[2]}</span></td><td>${f.m==null?"—":(f.m>0?"+":"")+fmt(f.m,1)}</td><td>${f.relays.length?f.relays.join(", "):"none"}</td></tr>`}).join("");
+  $("tblF").innerHTML=`<thead><tr><th>Scen.</th><th>Inverter MW</th><th>Fast MW</th><th>Result</th><th>UFLS margin mHz</th><th>Protection ops</th></tr></thead><tbody>${rows||'<tr><td colspan="6" class="muted">no runs stored</td></tr>'}</tbody>`;
+  const e=p.energy;
+  $("energy").innerHTML=e?`<table><tbody>
+    <tr><td>Islanded duty (B)</td><td><b>${fmt(e.B,2)} MWh</b><br><span class="muted">${e.Bbasis}</span></td></tr>
+    <tr><td>Grid-parallel duty (A)</td><td><b>${fmt(e.A50,2)}–${fmt(e.A25,2)} MWh</b><br><span class="muted">bridge to import at 50 → 25 MW/min</span></td></tr>
+    <tr><td>Cells that come with the inverter</td><td><b>${fmt(p.mwh)} MWh</b><br><span class="muted">${p.inv} MW at 0.5 C — the shortest standard product is 2 h</span></td></tr>
+    <tr><td>Governs</td><td><b>the C-rate floor</b>, in both architectures. The energy decision is the inverter decision.</td></tr></tbody></table>`:`<p class="small">No energy-duty run at this point (a G5 ladder point). The battery is the same 2&nbsp;h &times; inverter floor as every G2 point: <b>${fmt(p.mwh)} MWh</b>.${p.frac>1?" <b>Above the rating, the full sweep shows this floor is too small</b> &mdash; see the scenario-of-record table.":""}</p>`;
+}
+function allTable(){
+  const rows=RX.flatMap(r=>halls(r).map(h=>D.points[r+"|"+h])).map(p=>
+    `<tr data-k="${p.reactor}|${p.halls}" class="${p.reactor===S.r&&p.halls===S.h?"sel":""}"><td><span class="sw" style="background:${COL[p.reactor]}"></span>${p.reactor}</td><td>${p.halls}</td><td>${fmt(p.campus_mw,1)}</td><td>${Math.round(p.frac*100)}%</td><td>${p.inv}</td><td>${fmt(p.mwh)}</td><td>$${fmt(p.storage/1e6)} M</td><td>${rng(p.A)} (${fmt(p.A[1])})</td><td>${rng(p.PJM)} (${fmt(p.PJM[1])})</td><td>${rng(p.B)} (${fmt(p.B[1])})</td></tr>`).join("");
+  $("tblAll").innerHTML=`<thead><tr><th>Reactor</th><th>Halls</th><th>Campus MW</th><th>% rating</th><th>Inverter MW</th><th>MWh</th><th>Storage CAPEX</th><th>A, ERCOT</th><th>A, PJM</th><th>B, islanded</th></tr></thead><tbody>${rows}</tbody>`;
+  $("tblAll").querySelectorAll("tbody tr").forEach(tr=>tr.onclick=()=>{const [r,h]=tr.dataset.k.split("|");S.r=r;S.h=+h;render()});
+}
+const G5=(r,h,a)=>D.g5.find(x=>x.r===r&&x.h===h&&x.a===a);
+function g5Table(){
+  const fl=f=>f.length?`<span style="color:var(--serious)">${f.join(", ")}</span>`:`<b style="color:var(--good)">0</b>`;
+  const rows=[6,7,8,9,10,11].map(h=>{const g=G5(S.r,h,S.a); if(!g) return "";
+    const z=!g.fails.length, pt=D.points[S.r+"|"+h];
+    return `<tr data-h="${h}" class="${h===S.h?"sel":""}" style="${z?"background:color-mix(in srgb,var(--good) 14%,transparent)":""}"><td>${h}</td><td>${pt?Math.round(pt.frac*100)+"%":"—"}</td>
+      <td>${fmt(g.cat.score,1)}</td><td>${fl(g.cat.fails)}</td>
+      <td>${g.inv}</td><td>${fmt(g.nf_score,1)}</td><td>${fl(g.nf_fails)}</td>
+      <td>${g.fast==="None"?"none":g.fast}</td><td><b>${fmt(g.score,1)}</b></td><td>${fl(g.fails)}</td><td>$${fmt(g.allin[1])}</td></tr>`}).join("");
+  $("tblG5").innerHTML=`<thead><tr><th>Halls</th><th>% rating</th><th>Best catalogue score, points</th><th>fails</th><th>Min. inverter MW</th><th>Inverter alone, points</th><th>fails</th><th>Best fast layer</th><th>Inverter + that fast layer, points</th><th>fails</th><th>All-in $/MWh (mid)</th></tr></thead><tbody>${rows}</tbody>`;
+  $("tblG5").querySelectorAll("tbody tr").forEach(tr=>tr.onclick=()=>{S.h=+tr.dataset.h;if(D.points[S.r+"|"+S.h])render()});
+  // what the table shows, written from the rows (the hand-written notes went stale on re-runs)
+  const zero=[6,7,8,9,10,11].filter(h=>{const g=G5(S.r,h,S.a);return g&&(!g.fails.length||!g.cat.fails.length)});
+  const fc={};[6,7,8,9,10,11].forEach(h=>{const g=G5(S.r,h,S.a);if(g)g.fails.forEach(f=>(fc[f]=fc[f]||[]).push(h))});
+  const WHY={"NuScale":"Black start (S4) is NuScale&rsquo;s limit: its small inverter cannot absorb the power-on surge on a larger campus.",
+    "BWRX-300":"A single unit islanded for two hours with no generation drains the battery, so the scram fails on energy, not on the first second.",
+    "Natrium":"Grid-parallel, the tie carries Natrium&rsquo;s long outage; islanded, it does not."};
+  $("noteG5").innerHTML=`<b>${S.r}, ${S.a==="A"?"grid-parallel":"islanded"}:</b> `+(zero.length?`no failed scenario at ${zero.join(", ")} halls (catalogue or grid-forming design). `:"every size fails at least one scenario. ")+
+    (Object.keys(fc).length?"Grid-forming design fails "+Object.entries(fc).map(([f,hs])=>`${f} at ${hs.join(", ")} halls`).join("; ")+". ":"")+WHY[S.r];
+}
+function opTables(){
+  const O=D.op; if(!O){$("opcard").style.display="none";return}
+  const f1=v=>v==null?"—":(v===0?"0":fmt(v,v>=10?0:(v>=1?1:2)));
+  const rows=[6,7,8,9,10,11].map(h=>{const a=O.av[S.a+"|"+h+"|"+S.r]; if(!a) return "";
+    const pt=D.points[S.r+"|"+h];
+    return `<tr data-h="${h}" class="${h===S.h?"sel":""}" style="${a.min_interruptions===0?"background:color-mix(in srgb,var(--good) 14%,transparent)":""}"><td>${h}</td><td>${pt?Math.round(pt.frac*100)+"%":"—"}</td>
+      <td><b>${f1(a.min_interruptions)}</b></td><td>${f1(a.min_int_no_s1)}</td><td>${f1(a.min_unserved_mwh)}</td><td>${f1(a.best_score_config_interruptions)}</td><td>${f1(a.median_interruptions)}</td>
+      <td>${a.gate_pass} / ${a.n}</td><td class="small">${a.min_int_config}</td></tr>`}).join("");
+  $("tblOp").innerHTML=`<thead><tr><th>Halls</th><th>% rating</th><th>Fewest interruptions / yr</th><th>launches staged</th><th>Unserved IT MWh / yr</th><th>Best-by-score design, / yr</th><th>Median design, / yr</th><th>Gate</th><th>Configuration with the fewest</th></tr></thead><tbody>${rows}</tbody>`;
+  $("tblOp").querySelectorAll("tbody tr").forEach(tr=>tr.onclick=()=>{S.h=+tr.dataset.h;if(D.points[S.r+"|"+S.h])render()});
+  $("opH").textContent="At "+S.h+" halls, "+(S.a==="A"?"grid-parallel":"islanded");
+  const best=Math.min(...RX.map(r=>{const a=O.av[S.a+"|"+S.h+"|"+r];return a?a.min_interruptions:1e9}));
+  const rr=RX.map(r=>{const a=O.av[S.a+"|"+S.h+"|"+r]; if(!a) return "";
+    return `<tr class="${r===S.r?"sel":""}"><td><span class="sw" style="background:${COL[r]}"></span>${r}</td><td>${a.min_interruptions===best?"<b>"+f1(a.min_interruptions)+"</b> &larr; fewest":f1(a.min_interruptions)}</td><td>${f1(a.min_int_no_s1)}</td><td>${f1(a.min_unserved_mwh)}</td><td>${a.gate_pass} / ${a.n}</td><td class="small">${Object.entries(a.min_int_drivers||{}).filter(([k,v])=>v>=0.005).map(([k,v])=>k+" "+f1(v)).join(", ")||"none"}</td></tr>`}).join("");
+  $("tblOpR").innerHTML=`<thead><tr><th>Reactor</th><th>Fewest interruptions / yr</th><th>launches staged</th><th>Unserved IT MWh / yr</th><th>Gate</th><th>Where they come from (/ yr)</th></tr></thead><tbody>${rr}</tbody>`;
+  const I=O.inputs, R=I.rates;
+  $("noteOp").innerHTML=`<b>Event rates are assumed</b> except the reactor trip: job launch (S1) ${R.S1}/yr, islanding (S2) ${R.S2}, cooling failure (S3) ${R.S3}, black start (S4) ${R.S4}, inference swings (S5) daily, training&rarr;inference drop (S6) ${R.S6}; reactor trip ${I.trip_rate} per unit-year (large US light-water reactors, applied per module for NuScale&rsquo;s four), ${Math.round(I.s7a_share*100)}&nbsp;% of trips restarting promptly (S7a) and the rest extended (S7b, ${I.s7b_horizon}). Unserved energy assumes ${I.restore_h_shed}&nbsp;h to restore a shed and ${I.restore_h_collapse}&nbsp;h after a collapse. Weekly job launches dominate wherever S1 fails; staging launches removes them. Source: <code>Track R/r_rescore.json</code> (<code>r_rescore.py</code>).`;
+}
+function render(){controls();tiles();chartLadder();chartMin();chartCost();fastTable();g5Table();opTables();allTable();save();}
+$("anchor").textContent="$"+fmt(D.anchor,2);
+render();
+</script>
+</body></html>

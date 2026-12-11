@@ -1,0 +1,230 @@
+# Current V13 — File Index
+
+_SMR + BESS microgrid for a 250 MW AI data center — ANDES dynamic model._
+
+
+> **Architecture: GRID-PARALLEL.** Every result in this document is for the
+> grid-parallel architecture — behind-the-meter with islanding capability
+> (decision 2026-09-03). The off-grid / islanded comparison is **Track F** and
+> is reported separately. Labelled 2026-09-24 under Track F sub-step F-lbl.
+
+**Created 2026-09-23** as a clean consolidation of `Current V12/`. Self-contained:
+every module a script imports is present here, and nothing depends on `../archives/`
+or on `Current V12/`.
+
+> **Files were copied, not moved.** `Current V12/`, `Track A/` and
+> `Pipelines and Planning/matlab_anchor/` are untouched. **Run `run_v13_regression.py`
+> on a machine with ANDES + pandapower before archiving them** — see §8.
+
+---
+
+## 1. Core model — import these, do not run directly
+
+| File | Role |
+|---|---|
+| `andes_v13.py` | **Current physics model.** 9-bus microgrid builder, VMAX-capped SCRAM, REGCA1+REECA1+REPCA1 storage with real under-frequency droop, corrected machine bases, TDS convergence gating, UFLS/UV relays in-loop. Carries the C2-int patch (2026-09-17). |
+| `v13_full_pipeline.py` | Full 567-run pipeline: pandapower dispatch driven by per-run ANDES dynamics, `acache/` memoization, sub-second trace persistence. |
+| `andes_dyn.py` / `andes_of.py` | Dynamic-event routing path and the over-frequency element. These are what make S1/S3/S4/S5/S6 simulate a real disturbance instead of running flat. |
+| `andes_base_v13.py` | Base engine. SMR catalogue, load profiles, `extract_metrics`, `detect_events`, island/disturbance helpers. Reach it only through `andes_v13`. |
+| `smr_bess_sim_v13.py` | Slow/fast dispatch + pandapower power-flow layer. Holds the frozen Track A load constants. |
+| `generate_dashboard_v13.py` | HTML dashboard generator driven by `v13_full_pipeline`. |
+| `andes_v11_reference.py` | **Evidence only — deliberately still v11.** The v11 model as shipped, kept so `verify_findings.py` and `make_v13_plots.py` can reproduce the v11-broken-vs-v13-fixed comparison. Renaming it to v13 would make that comparison meaningless. |
+| `cooling_model.py` | Thermal/PUE side model. |
+
+## 2. Runnable scripts
+
+| Script | What it produces | Output |
+|---|---|---|
+| `run_v13_regression.py` | **Gate for any change.** 22 falsification checks. Last full run 2026-09-17: **22/22 PASS**, zero state leaks. | console + `regression_results.txt` |
+| `run_v13_full.py` | Full 567-run sweep, resume-capable, parallel (`WORKERS`, `T_BUDGET`) | `full/runs/`, `batch_v13_full_results.csv`, `batch_v13_full_rankings.csv` |
+| `gen_full_dash.py` | Renders the configuration explorer from `full/runs/` | `full/scenario_dashboard_v13.html` |
+| `rebuild_dashboard_v13.py` | **Re-render without re-running ANDES.** Default recovers from `dashboard_v13_full.html`; `--from-runs` loads `full/runs/*.json` and re-scores. Also `--rescore`, `--out`, `--emit-runs`. | new dashboard HTML |
+| `run_v13_batch.py` | 54-case sizing sweep (3 SMRs x 9 BESS combos x {S2, S7}) | `batch_v13_rankings.csv` |
+| `run_v13_cct.py` | S8 critical-clearing-time sweep, fault at bus 4, islanded vs grid-tied | `cct_results.csv` |
+| `run_v13_n1.py` | Bridge N-1: S7 SCRAM with one storage asset out at a time, relays in-loop | `n1_relay_results.csv`, `n1_results.csv` |
+| `validate_wscc9.py` | Validation anchor 1 — Anderson & Fouad WSCC 9-bus benchmark (~85 deg first swing) | `validation_wscc9.txt` |
+| `validate_sfr.py` | Validation anchor 2 — closed-form ROCOF / droop settling cross-check | `validation_sfr.csv` |
+| `verify_findings.py` | Null tests proving the v11 review findings on v11 as-is | `v11_null_test_evidence.txt` |
+| `make_v13_plots.py` | Figure: v11 (broken) vs v13 (fixed), Natrium S7 @150/75 | `V13_validation_natrium_s7.png`, `V13_s8_fault_cct.png` |
+| `make_validation_dashboard.py` | Credibility / design-cliff dashboard | `validation_dashboard_v13.html` |
+| `make_v13_report.py` | Rankings CSV + compact summary dashboard | `batch_v13_rankings.csv`, `dashboard_v13.html` |
+| `a26_protection_recheck.py` | A2.6 protection recheck against the dispatch layer | console |
+| `mkboundary.py` | C2.4 stability-boundary figure | `Track C/boundary_snippet.svg` |
+| `recover_regression_results.py` | Rebuilds `regression_results.txt` from the validation dashboard | `regression_results.txt` |
+
+**Typical order:** `run_v13_regression` → `run_v13_full` → `rebuild_dashboard_v13`
+→ targeted studies (`run_v13_cct`, `run_v13_n1`, `validate_*`) → `make_validation_dashboard`.
+
+### Track probe modules (flat at root by necessity)
+
+`c1_regf1.py`, `c2_*.py`, `c3_*.py`, `q13_step.py`.
+
+They import each other **and** `andes_v13` / `andes_base_v13` by bare module name after
+`sys.path.insert(0, dirname(__file__))`. Moving them into `Track C/` breaks every one
+of those imports, so the scripts stay at the root and only their **records**
+(`.md`, `.json`, `.svg`) live in the track subfolders.
+
+## 3. Deliverables
+
+| File | What it is |
+|---|---|
+| `dashboard_v13_full_STANDALONE.html` | **Send this one.** 567-run / 81-combo configuration explorer, ~42 MB, Plotly inlined — renders with no internet. |
+| `dashboard_v13_full.html` | Same content, CDN-linked Plotly (~37 MB). The working copy `rebuild_dashboard_v13.py` reads by default. |
+| `validation_dashboard_v13.html` | Credibility / design-cliff story: regression suite, WSCC + SFR anchors, S8/CCT, N-1, turbine trip, reconnection finding. Regenerated 2026-09-23 — it now shows the current 22-check suite; the copy in V12 still showed the retired 8-check version. |
+| `project_map_Rev41.html` | Current project map (2026-09-17). |
+| `gate_C_RevR.html` | Current Track C ride-through gate (2026-09-17). |
+| `Track A/A2_7_oneline.html` | One-line diagram. |
+| `TRADE_STUDY_fast_layer.md` | Fast-layer decision write-up — flywheel-only 42.5 MW, plus the design-axis dominance result. |
+| `README_V13.md` | Model technical narrative (what changed vs v11 and why). |
+| `00_HISTORY_V12.md` | The V12-era index, kept for its change history (scoring defect, Windows filename bug, tile layout, ANDES badge bug). Its file list is superseded by this document and still uses the old names — see the map in §6. |
+
+## 4. Results data
+
+**Current sweep:** `batch_v13_full_results.csv`, `batch_v13_full_rankings.csv`,
+`full/runs/` (567 records with `andes_trace`). `regression_results.txt` — 22/22 PASS.
+
+**Targeted studies:** `cct_results.csv`, `n1_results.csv`, `n1_relay_results.csv`,
+`s7t_turbine_trip.csv`, `validation_sfr.csv`, `validation_wscc9.txt`,
+`v11_null_test_evidence.txt` (deliberately still v11 — it is v11 evidence).
+
+`V13_validation_natrium_s7.png`, `V13_s8_fault_cct.png` — figures embedded by the
+validation dashboard.
+
+## 5. Folder layout
+
+```
+Current V13/
+  *.py                 all live modules and scripts, flat (bare-name imports)
+  *.csv *.txt *.png    current results + validation-dashboard inputs
+  dashboard_v13_full.html / _STANDALONE.html
+  validation_dashboard_v13.html, project_map_Rev41.html, gate_C_RevR.html
+  full/
+    runs/              567 run records — needed for --from-runs re-score
+    runs_v13_567_windows_safe.zip
+    plotly-2.35.2.min.js   the exact build the dashboard targets (2.35.2)
+  Track A/             A1-A6 derivation memos, model outputs, regression logs,
+                       decision register, W5 freeze memo, one-line, Q13, A5.1a study
+  Track C/             C1-C4 notes and every c2_*/c3_* .json result record
+  Track F/             kickoff + scope/S7 split
+  matlab_anchor/       Track E MATLAB/Octave SFR anchor (3/3 PASS)
+  logs/                regression and sweep logs
+```
+
+## 6. Rename map (2026-09-23)
+
+| Was | Is now |
+|---|---|
+| `andes_v12.py` | `andes_v13.py` |
+| `andes_v10.py` | `andes_base_v13.py` |
+| `andes_v11.py` | `andes_v11_reference.py` *(stays v11 on purpose)* |
+| `smr_bess_sim_v10.py` | `smr_bess_sim_v13.py` |
+| `generate_dashboard_v10.py` | `generate_dashboard_v13.py` |
+| `v12_full_pipeline.py` | `v13_full_pipeline.py` |
+| `run_v12_{batch,cct,full,n1,regression}.py` | `run_v13_{…}.py` |
+| `make_v12_plots.py`, `make_v12_report.py` | `make_v13_plots.py`, `make_v13_report.py` |
+| `rebuild_dashboard_v12.py` | `rebuild_dashboard_v13.py` |
+| `batch_v12_*.csv` | `batch_v13_*.csv` |
+| `dashboard_v12_full*.html` | `dashboard_v13_full*.html` |
+| `validation_dashboard_v12.html` | `validation_dashboard_v13.html` |
+| `V12_*.png` | `V13_*.png` |
+| `README_V12.md` | `README_V13.md` |
+| `00_INDEX_V12.md` | `00_HISTORY_V12.md` |
+| `full/runs_v12_567_windows_safe.zip` | `full/runs_v13_567_windows_safe.zip` |
+
+263 references were rewritten across 60 files (root + `Track A/*.py`).
+
+**Not renamed, on purpose:**
+
+- `andes_v11_reference.py` and `v11_null_test_evidence.txt` — v11 evidence.
+- `batch_v12_results.csv` where it appears in a dated NOTE comment — that archived
+  pre-relay sweep really is named `batch_v12_results.csv`.
+- The `Track A/`, `Track C/`, `Track F/` **notes** (`.md`, `.json`). They are dated
+  engineering records describing what was run against `andes_v12.py` on a given day.
+  Use the table above when reading them. Their **`.py` scripts** were updated, because
+  a script that names a module that no longer exists is simply broken.
+- The **local aliases** inside the code (`import andes_v13 as v12`,
+  `import andes_base_v13 as v10`). Those are shorthand for the model generation each
+  module descends from, they appear ~230 times mixed into technical prose, and they
+  are invisible outside the source. Renaming them is a safe follow-up **after** the
+  regression suite has been run on a machine with ANDES.
+
+## 7. Provenance — read before quoting the dashboard
+
+`dashboard_v13_full*.html`, `batch_v13_full_*.csv` and the 567 records in `full/runs/`
+were produced by the **2026-09-17 sweep, run under the model then named v12**. The file
+names were changed on 2026-09-23; the data was not re-generated. The rendered HTML still
+carries a `v12` label in its title and footer, and that is deliberate — editing a
+rendered result's own description of what produced it would be falsifying provenance.
+
+The version label constants in `gen_full_dash.py`, `rebuild_dashboard_v13.py` and
+`generate_dashboard_v13.py` are now `v13`, so **the next render will say v13.**
+
+## 8. Verification status
+
+**22/22 PASS, twice, on two independent platforms.** The caveat that stood here
+from 23-24 September is retired.
+
+| | Linux run | Windows run |
+|---|---|---|
+| Date | 2026-09-23 | **2026-09-24** |
+| Platform | Linux (sandbox VM) | **Windows 11, native** |
+| Python | 3.10.12 | **3.14.2** |
+| andes / pandapower | 1.10.1 / 3.5.5 | **1.10.1 / 3.5.5** |
+| numpy / scipy / matplotlib | 2.2.6 / 1.15.3 / 3.10.9 | **2.4.6 / 1.16.3 / 3.11.2** |
+| kvxopt / numba | 1.3.3.2 / 0.67.0 | **1.3.3.3 / 0.67.0** |
+| How it ran | checks 1-14 one process, 15-22 individually (180 s cap) | **all 22 in ONE process** |
+| Result | 22/22 PASS | **22/22 PASS, 0 FAIL, 0 LEAK** |
+
+Log: `logs/regression_v13_20260923.log` and `logs/regression_v13_20260924_windows.log`.
+
+**The Windows run is what closes this.** It was a single process with the
+suite-level state-leak detector live across all twenty-two checks, so the ordering
+concern behind the old 14+8 caveat — that a check passing alone can fail in-suite,
+as `load_model_zip` once did — no longer applies. No leak was reported.
+
+### Cross-platform agreement — the part worth quoting in a review
+
+The two runs are not the same environment repeated. They differ in operating
+system, Python minor version, and every compiled numeric library. Comparing every
+figure both runs print:
+
+| Check | 2026-09-17/23 | 2026-09-24 Windows |
+|---|---|---|
+| `wscc_anchor` gen-2 first swing | 83.4 deg | 83.4 deg |
+| `sfr_anchor` ROCOF / settle error | 0.7% / 1.9% | 0.7% / 1.9% |
+| `storage_null` nadir with / without droop | 57.953 / 47.332 Hz | 57.953 / 47.332 Hz |
+| `storage_bidirectional` f_max | 61.0712 Hz | 61.0712 Hz |
+| `scram_cap` mech power @45 s | 17.4 MW | 17.4 MW |
+| `load_model_zip` Z / I / P nadirs | 55.1512 / 55.2390 / 55.3238 | 55.1512 / 55.2390 / 55.3238 |
+| `collapse_recorded` natrium score | 57.3 | 57.3 |
+| `shed_effective` A4-c-3 natrium nadir | 58.6632 Hz | 58.6632 Hz |
+| `shed_effective` A4-c-3 nuscale nadir | 59.6635 Hz | **59.6634 Hz** |
+| `metric_budgets` | 567 runs, 24 terms in budget | 567 runs, 24 terms in budget |
+
+**One figure moved, by 0.1 mHz**, and it is the only one. Everything else is
+identical to the last digit printed. A 0.1 mHz shift on a 59.66 Hz nadir is
+floating-point accumulation across different BLAS and numpy builds, not a physics
+difference — and it is four orders of magnitude inside the 59.3 Hz UFLS pickup that
+the check is actually asserting about.
+
+That is a reproducibility claim worth making in a design review: **the model's
+conclusions do not depend on the machine it runs on.**
+
+### Everything else verified
+
+- All 80 `.py` files compile; import graph resolves.
+- No residual references to any old module or artifact name in live code.
+- `make_validation_dashboard.py` and `Track A/a51a_duration_study.py` run end-to-end.
+- 567/567 run records, `andes_trace` present, no Windows-unsafe filenames.
+
+`Current V12/` can now be archived.
+
+## 9. Left behind in `Current V12/`
+
+- Every `*.bak*`, `*.prev`, `*.prefix` (23 files).
+- `gate_C_RevA` … `gate_C_RevQ`; `project_map_Rev39`, `Rev40`, `project_map_v12.html` + its four backups.
+- `dashboard_v12.html` (2026-08-30 subset run), the stale 2026-08-31 dashboards,
+  `dashboard_v12_full_A6_0.zip`, `dashboard_v12_full_STANDALONE.zip`.
+- `__pycache__/`, empty `acache/`.
+- From `Track A/`: the 24 project-map revisions, 3 gate revisions, one `.bak`, and the
+  older 2026-09-09 `a26_protection_recheck.py` (the 2026-09-10 copy is here instead).

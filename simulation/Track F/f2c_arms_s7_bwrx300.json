@@ -1,0 +1,36 @@
+{
+ "A_pre_rotor_nometers": {
+  "collapsed": true,
+  "err": "TDS did not converge"
+ },
+ "B_post_rotor_nometers": {
+  "collapsed": true,
+  "err": "TDS did not converge"
+ },
+ "C_post_rotor_meters": {
+  "collapsed": true,
+  "err": "TDS did not converge"
+ },
+ "D_post_island": {
+  "collapsed": true,
+  "err": "TDS did not converge"
+ },
+ "delta_A_to_B_code_change": {
+  "comparable": false,
+  "note": "A or B collapsed"
+ },
+ "delta_B_to_C_meter_effect": {
+  "comparable": false,
+  "note": "B or C collapsed"
+ },
+ "delta_C_to_D_signal_change": {
+  "comparable": false,
+  "note": "C or D collapsed"
+ },
+ "delta_A_to_D_total": {
+  "comparable": false,
+  "note": "A or D collapsed"
+ },
+ "ufls_changed": false,
+ "elapsed_s": 5.2
+}

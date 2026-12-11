@@ -1,0 +1,23 @@
+{
+ "250/20 \u00b7 rf only": {
+  "nadir": 59.7042,
+  "peak_pu": 1.0161,
+  "ripple": 0.0137,
+  "settle": 59.9497
+ },
+ "250/20 \u00b7 Tr only": {
+  "nadir": 59.5492,
+  "peak_pu": 1.0187,
+  "ripple": 0.0137,
+  "settle": 59.9496
+ },
+ "150/60 \u00b7 Rev B retry": {
+  "fail": "TDS"
+ },
+ "150/60 \u00b7 quiet retry": {
+  "nadir": 58.6302,
+  "peak_pu": 1.6897,
+  "ripple": 0.0095,
+  "settle": 59.9693
+ }
+}

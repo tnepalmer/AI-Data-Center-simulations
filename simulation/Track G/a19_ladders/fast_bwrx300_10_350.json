@@ -1,0 +1,40 @@
+{
+ "bwrx300|10|S1|350|0": {
+  "smr": "bwrx300",
+  "halls": 10,
+  "scen": "S1",
+  "gfm_mw": 350.0,
+  "fast_mw": 0.0,
+  "load_mw": 133.53,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "pass",
+  "passed": true,
+  "relay_events": [],
+  "of_margin_hz": 0.4136,
+  "shed_mw": 0,
+  "f_min_island": 59.6942,
+  "margin_mhz": 394.2,
+  "f_max_rotor": 60.1864,
+  "vmin": 0.9658,
+  "secs": 85.0
+ },
+ "bwrx300|10|S6|350|0": {
+  "smr": "bwrx300",
+  "halls": 10,
+  "scen": "S6",
+  "gfm_mw": 350.0,
+  "fast_mw": 0.0,
+  "load_mw": 296.61,
+  "pre_trip_former_mw": 0.0,
+  "outcome": "pass",
+  "passed": true,
+  "relay_events": [],
+  "of_margin_hz": 0.2018,
+  "shed_mw": 0,
+  "f_min_island": 59.9642,
+  "margin_mhz": 664.2,
+  "f_max_rotor": 60.3982,
+  "vmin": 0.9574,
+  "secs": 57.0
+ }
+}

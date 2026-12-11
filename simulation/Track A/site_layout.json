@@ -1,0 +1,502 @@
+{
+  "derived": {
+    "pods_per_hall": 22,
+    "rows_per_hall": 11,
+    "pod_row_length_m": 5.7,
+    "row_pitch_m": 3.6,
+    "white_space_hall_m2": 708.4,
+    "white_space_hall_m": [
+      15.4,
+      46.0
+    ],
+    "ws_per_rack_derived": 4.02,
+    "ws_per_rack_a14": 4.0,
+    "white_space_campus_m2": 5667.2,
+    "hall_envelope_m": [
+      27.7,
+      46.0
+    ],
+    "hall_area_m2": 1275.2,
+    "conditioned_campus_m2": 12201.4,
+    "conditioned_a14_m2": 12138.0,
+    "pad_strip_depth_m": 6.0,
+    "pads_per_face": 6,
+    "pad_face_len_m": 45.0,
+    "hall_plot_m": [
+      39.7,
+      46.0
+    ],
+    "hall_block_m": [
+      103.4,
+      224.0
+    ],
+    "hall_block_m2": 23171.0,
+    "q_datacenter_mwt": 232.9,
+    "drycoolers": 156,
+    "drycooler_rows": 10,
+    "dry_field_m": [
+      65.8,
+      200.0
+    ],
+    "dry_field_m2": 13160.0,
+    "megapacks": 156,
+    "megapack_mwh_total": 601.2,
+    "megapack_rows": 16,
+    "bess_yard_m": [
+      74.4,
+      94.0
+    ],
+    "bess_yard_m2": 6993.6,
+    "smr_mwt": 1000.0,
+    "smr_reject_mwt": 692.0,
+    "smr_reject_ratio": 2.97,
+    "smr_drycoolers_equiv": 462,
+    "smr_island_m2": 25520.0,
+    "switchyard_m2": 10800.0,
+    "built_m2": 82244.7,
+    "equipment_driven_m2": 111030.3,
+    "equipment_driven_acres": 27.4,
+    "epz_circle_m2": 282743.3,
+    "epz_circle_acres": 69.9,
+    "epz_parcel_m": [
+      600.0,
+      600.0
+    ],
+    "site_binding_constraint": "EPZ",
+    "site_m2": 360000.0,
+    "site_acres": 89.0,
+    "site_side_m": 600.0,
+    "built_coverage": 0.228,
+    "mw_it_per_acre": 2.25,
+    "kw_per_m2_white": 35.3,
+    "catalogue_check_megapack": "ESS catalogue in smr_bess_sim_v13.py carries Megapack 2XL at 3.9 MW / 15.6 MWh per unit; the Tesla datasheet is 1.927 MW / 3.854 MWh (2 h). 2.0x on power, 4.0x on energy -- RAISE AS A DEFECT."
+  },
+  "provenance": {
+    "racks_total": {
+      "value": 1408,
+      "unit": "racks",
+      "cls": "PROJECT",
+      "source": "A1.2 -- 8 halls x 176"
+    },
+    "racks_per_hall": {
+      "value": 176,
+      "unit": "racks",
+      "cls": "PROJECT",
+      "source": "A1.2"
+    },
+    "racks_per_pod": {
+      "value": 8,
+      "unit": "racks",
+      "cls": "PROJECT",
+      "source": "A1.2 -- one 1.3 MW in-row CDU per pod"
+    },
+    "halls": {
+      "value": 8,
+      "unit": "halls",
+      "cls": "PROJECT",
+      "source": "A1.2"
+    },
+    "rack_kw_pdu": {
+      "value": 142.0,
+      "unit": "kW",
+      "cls": "PROJECT",
+      "source": "A1.1-a -- GB300 NVL72 at the rack PDU"
+    },
+    "rack_kw_peak": {
+      "value": 155.0,
+      "unit": "kW",
+      "cls": "SOURCED",
+      "source": "HPE/Lenovo QuickSpecs -- 135 kW TDP, 155 kW peak"
+    },
+    "it_mw": {
+      "value": 199.9,
+      "unit": "MW",
+      "cls": "PROJECT",
+      "source": "A1.2"
+    },
+    "hall_mw": {
+      "value": 24.99,
+      "unit": "MW",
+      "cls": "PROJECT",
+      "source": "A1.2 -- one electrical block"
+    },
+    "network_mw": {
+      "value": 16.5,
+      "unit": "MW",
+      "cls": "PROJECT",
+      "source": "A1.4 -- NETWORK_BASE_MW, air-cooled in the halls"
+    },
+    "bop_mw": {
+      "value": 0.3,
+      "unit": "MW",
+      "cls": "PROJECT",
+      "source": "A1.4 -- FACILITY_BOP_MW"
+    },
+    "loss_mw": {
+      "value": 3.6,
+      "unit": "MW",
+      "cls": "PROJECT",
+      "source": "A1.4 -- distribution losses, T5"
+    },
+    "cooling_mw": {
+      "value": 21.6,
+      "unit": "MW",
+      "cls": "PROJECT",
+      "source": "A1.3 / A1.7 -- cooling tier at design day"
+    },
+    "chiller_fraction": {
+      "value": 0.3,
+      "unit": "-",
+      "cls": "PROJECT",
+      "source": "A1.3 case B (recommended)"
+    },
+    "a14_ws_per_rack": {
+      "value": 4.0,
+      "unit": "m2/rack",
+      "cls": "PROJECT",
+      "source": "A1.4 -- white space basis"
+    },
+    "a14_white_space": {
+      "value": 5632.0,
+      "unit": "m2",
+      "cls": "PROJECT",
+      "source": "A1.4 -- 1,408 x 4.0"
+    },
+    "a14_support": {
+      "value": 4506.0,
+      "unit": "m2",
+      "cls": "PROJECT",
+      "source": "A1.4 -- CDU galleries, electrical, network (80%)"
+    },
+    "a14_admin": {
+      "value": 2000.0,
+      "unit": "m2",
+      "cls": "PROJECT",
+      "source": "A1.4 -- admin / NOC / security"
+    },
+    "a14_conditioned": {
+      "value": 12138.0,
+      "unit": "m2",
+      "cls": "PROJECT",
+      "source": "A1.4 -- 130,648 sq ft"
+    },
+    "tray_w": {
+      "value": 0.438,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "Lenovo GB300 NVL72 guide -- 438 mm compute tray"
+    },
+    "tray_d": {
+      "value": 0.766,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "Lenovo GB300 NVL72 guide -- 766 mm compute tray"
+    },
+    "rack_w": {
+      "value": 0.6,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "Standard 600 mm cabinet envelope; the 438 mm tray fits"
+    },
+    "rack_d": {
+      "value": 1.2,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "Standard 1200 mm deep cabinet; the 766 mm tray fits"
+    },
+    "cdu_w": {
+      "value": 0.9,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "In-row 1.3 MW CDU, one per 8-rack pod (A1.2 cites an HPE reference)"
+    },
+    "service_aisle": {
+      "value": 1.2,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "Front and rear service access; liquid cooling needs no hot-aisle containment"
+    },
+    "cross_aisle": {
+      "value": 2.4,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "Central cross aisle, equipment transport"
+    },
+    "hall_perimeter": {
+      "value": 2.0,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "Wall clearance inside white space"
+    },
+    "pods_per_row": {
+      "value": 2,
+      "unit": "pods",
+      "cls": "ASSUMED",
+      "source": "2 pods per row -> 11 rows of 16 racks per hall"
+    },
+    "subs_per_hall": {
+      "value": 12,
+      "unit": "units",
+      "cls": "PROJECT",
+      "source": "A2.2 -- 11 working + 1 standby, one per 2 pods"
+    },
+    "subs_total": {
+      "value": 96,
+      "unit": "units",
+      "cls": "PROJECT",
+      "source": "A2.2 -- campus-wide"
+    },
+    "pad_l": {
+      "value": 6.0,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "3000 kVA pad-mount unit substation incl. LV section (IEEE C57.12.26 class)"
+    },
+    "pad_w": {
+      "value": 3.0,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "as above"
+    },
+    "pad_working_clearance": {
+      "value": 3.0,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "NEC Table 110.34(A), 25.1-75 kV, Condition 3 -- 3.0 m at 34.5 kV"
+    },
+    "pad_gap": {
+      "value": 1.5,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "Side clearance between adjacent pads"
+    },
+    "road_width": {
+      "value": 8.0,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "Two-way service road, fire apparatus access"
+    },
+    "halls_x": {
+      "value": 4,
+      "unit": "halls",
+      "cls": "ASSUMED",
+      "source": "4 x 2 hall grid"
+    },
+    "drycooler_l": {
+      "value": 12.5,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "DCX 2 MW optimized dry cooler -- 12500 x 2580 x 2390 mm"
+    },
+    "drycooler_w": {
+      "value": 2.58,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "as above"
+    },
+    "drycooler_kw_rated": {
+      "value": 2000.0,
+      "unit": "kW",
+      "cls": "SOURCED",
+      "source": "DCX -- 2000 kW at 35 C ambient, fluid 60/40 C"
+    },
+    "drycooler_kw_derated": {
+      "value": 1500.0,
+      "unit": "kW",
+      "cls": "ASSUMED",
+      "source": "Derated 25% for W45 supply against a hot-dry design ambient (A1.3 A12, Phoenix class)"
+    },
+    "drycooler_row_gap": {
+      "value": 4.0,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "Service aisle and air path between rows"
+    },
+    "drycoolers_per_row": {
+      "value": 16,
+      "unit": "units",
+      "cls": "ASSUMED",
+      "source": "Row length ~200 m"
+    },
+    "cdu_to_field": {
+      "value": 200.0,
+      "unit": "m",
+      "cls": "PROJECT",
+      "source": "A1.3 assumption A13 -- dry-cooler field ~200 m from each CDU gallery"
+    },
+    "gfm_inverter_mw": {
+      "value": 300.0,
+      "unit": "MW",
+      "cls": "PROJECT",
+      "source": "C2.4-a -- 212 MW hard floor, 275 MW for the checkpoint, 300 MW margin policy"
+    },
+    "megapack_mw": {
+      "value": 1.927,
+      "unit": "MW",
+      "cls": "SOURCED",
+      "source": "Tesla Megapack 2 XL datasheet -- 2-hour configuration"
+    },
+    "megapack_mwh": {
+      "value": 3.854,
+      "unit": "MWh",
+      "cls": "SOURCED",
+      "source": "as above"
+    },
+    "megapack_l": {
+      "value": 8.8,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "Tesla Megapack 2 XL -- 8800 x 1650 x 2785 mm, 38,100 kg"
+    },
+    "megapack_w": {
+      "value": 1.65,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "as above"
+    },
+    "megapack_row_gap": {
+      "value": 3.0,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "Row separation; NFPA 855 siting to be confirmed"
+    },
+    "megapack_end_gap": {
+      "value": 0.6,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "End-to-end gap within a row"
+    },
+    "megapacks_per_row": {
+      "value": 10,
+      "unit": "units",
+      "cls": "ASSUMED",
+      "source": "Row length ~94 m"
+    },
+    "flywheel_mw": {
+      "value": 42.5,
+      "unit": "MW",
+      "cls": "PROJECT",
+      "source": "A6.0 / trade study -- Active Power CleanSource HD, fast layer"
+    },
+    "flywheel_building": {
+      "value": 600.0,
+      "unit": "m2",
+      "cls": "ASSUMED",
+      "source": "Conditioned building, 30 x 20 m"
+    },
+    "smr_modules": {
+      "value": 4,
+      "unit": "modules",
+      "cls": "PROJECT",
+      "source": "A6.0-a -- NuScale VOYGR-4, 4 x 77 MWe"
+    },
+    "smr_mwe": {
+      "value": 308.0,
+      "unit": "MWe",
+      "cls": "PROJECT",
+      "source": "Published rating, 4 x 77"
+    },
+    "npm_mwt": {
+      "value": 250.0,
+      "unit": "MWt",
+      "cls": "SOURCED",
+      "source": "NuScale Power Module -- 250 MWt / 77 MWe class"
+    },
+    "module_bay": {
+      "value": 6.096,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "Frontiers 2023 -- module bay ~20 ft square x 53 ft deep"
+    },
+    "module_bay_depth": {
+      "value": 16.154400000000003,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "as above"
+    },
+    "containment_h": {
+      "value": 23.1648,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "Frontiers 2023 -- containment nominally 76 ft tall"
+    },
+    "containment_d": {
+      "value": 5.7912,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "Frontiers 2023 -- 19 ft diameter"
+    },
+    "epz": {
+      "value": 300.0,
+      "unit": "m",
+      "cls": "SOURCED",
+      "source": "NuScale site-boundary EPZ; Frontiers 2023 references ~1,000 ft / 300 m"
+    },
+    "reactor_building_l": {
+      "value": 60.0,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "4 bays at 6.1 m plus refuelling, handling and pool margin"
+    },
+    "reactor_building_w": {
+      "value": 40.0,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "as above"
+    },
+    "turbine_building_l": {
+      "value": 80.0,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "4 skid-mounted turbine generators"
+    },
+    "turbine_building_w": {
+      "value": 40.0,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "as above"
+    },
+    "smr_cooling_area": {
+      "value": 6000.0,
+      "unit": "m2",
+      "cls": "ASSUMED",
+      "source": "Multi-cell mechanical-draft cooling tower and basin; a dry-cooled alternative would need ~462 of the same 1.5 MW units"
+    },
+    "smr_island_grossup": {
+      "value": 2.2,
+      "unit": "-",
+      "cls": "ASSUMED",
+      "source": "Roads, security perimeter, aux buildings, laydown"
+    },
+    "collector_kv": {
+      "value": 138.0,
+      "unit": "kV",
+      "cls": "PROJECT",
+      "source": "A2.1 -- 138 kV collector"
+    },
+    "mv_kv": {
+      "value": 34.5,
+      "unit": "kV",
+      "cls": "PROJECT",
+      "source": "A2.8-c -- campus MV, one MV_KV constant in both layers"
+    },
+    "switchyard": {
+      "value": 10800.0,
+      "unit": "m2",
+      "cls": "ASSUMED",
+      "source": "138 kV / 34.5 kV yard, 5 MV feeders off bus 4"
+    },
+    "perimeter_setback": {
+      "value": 30.0,
+      "unit": "m",
+      "cls": "ASSUMED",
+      "source": "Security standoff and perimeter road"
+    },
+    "circulation_grossup": {
+      "value": 1.35,
+      "unit": "-",
+      "cls": "ASSUMED",
+      "source": "Roads, stormwater, laydown, construction access and the 200 m CDU-to-field run"
+    }
+  }
+}

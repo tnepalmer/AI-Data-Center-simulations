@@ -1,0 +1,1334 @@
+{
+  "scope": "Stored JSON inspection only; no physics simulation",
+  "stores": {
+    "runs": {
+      "records": 648,
+      "combos": 81,
+      "verdicts": {
+        "FAIL": 157,
+        "PASS": 414,
+        "DEGRADED": 77
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 648
+      },
+      "andes_versions": {
+        "<missing>": 648
+      },
+      "missing_solver_version": 648,
+      "issues": []
+    },
+    "runs_A": {
+      "records": 648,
+      "combos": 81,
+      "verdicts": {
+        "FAIL": 157,
+        "PASS": 414,
+        "DEGRADED": 77
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 648
+      },
+      "andes_versions": {
+        "<missing>": 648
+      },
+      "missing_solver_version": 648,
+      "issues": []
+    },
+    "runs_A_h10": {
+      "records": 648,
+      "combos": 81,
+      "verdicts": {
+        "FAIL": 192,
+        "PASS": 315,
+        "DEGRADED": 141
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 648
+      },
+      "andes_versions": {
+        "<missing>": 648
+      },
+      "missing_solver_version": 648,
+      "issues": []
+    },
+    "runs_A_h10_gfm": {
+      "records": 96,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 12,
+        "PASS": 65,
+        "DEGRADED": 19
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 96
+      },
+      "andes_versions": {
+        "<missing>": 96
+      },
+      "missing_solver_version": 96,
+      "issues": []
+    },
+    "runs_A_h11": {
+      "records": 648,
+      "combos": 81,
+      "verdicts": {
+        "FAIL": 256,
+        "DEGRADED": 110,
+        "PASS": 282
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 648
+      },
+      "andes_versions": {
+        "<missing>": 648
+      },
+      "missing_solver_version": 648,
+      "issues": []
+    },
+    "runs_A_h11_gfm": {
+      "records": 96,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 12,
+        "PASS": 56,
+        "DEGRADED": 28
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 96
+      },
+      "andes_versions": {
+        "<missing>": 96
+      },
+      "missing_solver_version": 96,
+      "issues": []
+    },
+    "runs_A_h6": {
+      "records": 648,
+      "combos": 81,
+      "verdicts": {
+        "DEGRADED": 83,
+        "PASS": 484,
+        "FAIL": 81
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 648
+      },
+      "andes_versions": {
+        "<missing>": 648
+      },
+      "missing_solver_version": 648,
+      "issues": []
+    },
+    "runs_A_h6_gfm": {
+      "records": 96,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 12,
+        "PASS": 75,
+        "DEGRADED": 9
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 96
+      },
+      "andes_versions": {
+        "<missing>": 96
+      },
+      "missing_solver_version": 96,
+      "issues": []
+    },
+    "runs_A_h7": {
+      "records": 648,
+      "combos": 81,
+      "verdicts": {
+        "DEGRADED": 72,
+        "PASS": 459,
+        "FAIL": 117
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 648
+      },
+      "andes_versions": {
+        "<missing>": 648
+      },
+      "missing_solver_version": 648,
+      "issues": []
+    },
+    "runs_A_h7_gfm": {
+      "records": 96,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 12,
+        "PASS": 72,
+        "DEGRADED": 12
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 96
+      },
+      "andes_versions": {
+        "<missing>": 96
+      },
+      "missing_solver_version": 96,
+      "issues": []
+    },
+    "runs_A_h8_gfm": {
+      "records": 96,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 15,
+        "PASS": 70,
+        "DEGRADED": 11
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 96
+      },
+      "andes_versions": {
+        "<missing>": 96
+      },
+      "missing_solver_version": 96,
+      "issues": []
+    },
+    "runs_A_h9": {
+      "records": 648,
+      "combos": 81,
+      "verdicts": {
+        "FAIL": 150,
+        "PASS": 364,
+        "DEGRADED": 134
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 648
+      },
+      "andes_versions": {
+        "<missing>": 648
+      },
+      "missing_solver_version": 648,
+      "issues": []
+    },
+    "runs_A_h9_gfm": {
+      "records": 96,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 12,
+        "PASS": 66,
+        "DEGRADED": 18
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 96
+      },
+      "andes_versions": {
+        "<missing>": 96
+      },
+      "missing_solver_version": 96,
+      "issues": []
+    },
+    "runs_B": {
+      "records": 567,
+      "combos": 81,
+      "verdicts": {
+        "FAIL": 184,
+        "PASS": 303,
+        "DEGRADED": 80
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 567
+      },
+      "andes_versions": {
+        "<missing>": 567
+      },
+      "missing_solver_version": 567,
+      "issues": []
+    },
+    "runs_B_h10": {
+      "records": 567,
+      "combos": 81,
+      "verdicts": {
+        "FAIL": 219,
+        "PASS": 234,
+        "DEGRADED": 114
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 567
+      },
+      "andes_versions": {
+        "<missing>": 567
+      },
+      "missing_solver_version": 567,
+      "issues": []
+    },
+    "runs_B_h10_gfm": {
+      "records": 84,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 20,
+        "PASS": 46,
+        "DEGRADED": 18
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 84
+      },
+      "andes_versions": {
+        "<missing>": 84
+      },
+      "missing_solver_version": 84,
+      "issues": []
+    },
+    "runs_B_h11": {
+      "records": 567,
+      "combos": 81,
+      "verdicts": {
+        "FAIL": 285,
+        "PASS": 198,
+        "DEGRADED": 84
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 567
+      },
+      "andes_versions": {
+        "<missing>": 567
+      },
+      "missing_solver_version": 567,
+      "issues": []
+    },
+    "runs_B_h11_gfm": {
+      "records": 84,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 24,
+        "PASS": 32,
+        "DEGRADED": 28
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 84
+      },
+      "andes_versions": {
+        "<missing>": 84
+      },
+      "missing_solver_version": 84,
+      "issues": []
+    },
+    "runs_B_h6": {
+      "records": 567,
+      "combos": 81,
+      "verdicts": {
+        "DEGRADED": 94,
+        "PASS": 365,
+        "FAIL": 108
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 567
+      },
+      "andes_versions": {
+        "<missing>": 567
+      },
+      "missing_solver_version": 567,
+      "issues": []
+    },
+    "runs_B_h6_gfm": {
+      "records": 84,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 20,
+        "PASS": 53,
+        "DEGRADED": 11
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 84
+      },
+      "andes_versions": {
+        "<missing>": 84
+      },
+      "missing_solver_version": 84,
+      "issues": []
+    },
+    "runs_B_h7": {
+      "records": 567,
+      "combos": 81,
+      "verdicts": {
+        "DEGRADED": 80,
+        "PASS": 343,
+        "FAIL": 144
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 567
+      },
+      "andes_versions": {
+        "<missing>": 567
+      },
+      "missing_solver_version": 567,
+      "issues": []
+    },
+    "runs_B_h7_gfm": {
+      "records": 84,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 20,
+        "PASS": 54,
+        "DEGRADED": 10
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 84
+      },
+      "andes_versions": {
+        "<missing>": 84
+      },
+      "missing_solver_version": 84,
+      "issues": []
+    },
+    "runs_B_h8_gfm": {
+      "records": 84,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 23,
+        "PASS": 50,
+        "DEGRADED": 11
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 84
+      },
+      "andes_versions": {
+        "<missing>": 84
+      },
+      "missing_solver_version": 84,
+      "issues": []
+    },
+    "runs_B_h9": {
+      "records": 567,
+      "combos": 81,
+      "verdicts": {
+        "FAIL": 177,
+        "PASS": 243,
+        "DEGRADED": 147
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 567
+      },
+      "andes_versions": {
+        "<missing>": 567
+      },
+      "missing_solver_version": 567,
+      "issues": []
+    },
+    "runs_B_h9_gfm": {
+      "records": 84,
+      "combos": 12,
+      "verdicts": {
+        "FAIL": 20,
+        "PASS": 44,
+        "DEGRADED": 20
+      },
+      "physics_fingerprints": {
+        "aee83053b6": 84
+      },
+      "andes_versions": {
+        "<missing>": 84
+      },
+      "missing_solver_version": 84,
+      "issues": []
+    }
+  },
+  "A_control": {
+    "same_filenames": true,
+    "byte_differences": [
+      "001__S1_AI_Training_Surge.json",
+      "001__S2_Grid_Islanding.json",
+      "001__S3_Cooling_Failure.json",
+      "001__S4_Black_Start.json",
+      "001__S5_Inference_Marathon.json",
+      "001__S6_Training_to_Inference.json",
+      "001__S7a_Prompt_Restart_(cause_known).json",
+      "001__S7b_Extended_Outage_(cause_unknown).json",
+      "002__S1_AI_Training_Surge.json",
+      "002__S2_Grid_Islanding.json",
+      "002__S3_Cooling_Failure.json",
+      "002__S4_Black_Start.json",
+      "002__S5_Inference_Marathon.json",
+      "002__S6_Training_to_Inference.json",
+      "002__S7a_Prompt_Restart_(cause_known).json",
+      "002__S7b_Extended_Outage_(cause_unknown).json",
+      "003__S1_AI_Training_Surge.json",
+      "003__S2_Grid_Islanding.json",
+      "003__S3_Cooling_Failure.json",
+      "003__S4_Black_Start.json",
+      "003__S5_Inference_Marathon.json",
+      "003__S6_Training_to_Inference.json",
+      "003__S7a_Prompt_Restart_(cause_known).json",
+      "003__S7b_Extended_Outage_(cause_unknown).json",
+      "004__S1_AI_Training_Surge.json",
+      "004__S2_Grid_Islanding.json",
+      "004__S3_Cooling_Failure.json",
+      "004__S4_Black_Start.json",
+      "004__S5_Inference_Marathon.json",
+      "004__S6_Training_to_Inference.json",
+      "004__S7a_Prompt_Restart_(cause_known).json",
+      "004__S7b_Extended_Outage_(cause_unknown).json",
+      "005__S1_AI_Training_Surge.json",
+      "005__S2_Grid_Islanding.json",
+      "005__S3_Cooling_Failure.json",
+      "005__S4_Black_Start.json",
+      "005__S5_Inference_Marathon.json",
+      "005__S6_Training_to_Inference.json",
+      "005__S7a_Prompt_Restart_(cause_known).json",
+      "005__S7b_Extended_Outage_(cause_unknown).json",
+      "006__S1_AI_Training_Surge.json",
+      "006__S2_Grid_Islanding.json",
+      "006__S3_Cooling_Failure.json",
+      "006__S4_Black_Start.json",
+      "006__S5_Inference_Marathon.json",
+      "006__S6_Training_to_Inference.json",
+      "006__S7a_Prompt_Restart_(cause_known).json",
+      "006__S7b_Extended_Outage_(cause_unknown).json",
+      "007__S1_AI_Training_Surge.json",
+      "007__S2_Grid_Islanding.json",
+      "007__S3_Cooling_Failure.json",
+      "007__S4_Black_Start.json",
+      "007__S5_Inference_Marathon.json",
+      "007__S7a_Prompt_Restart_(cause_known).json",
+      "007__S7b_Extended_Outage_(cause_unknown).json",
+      "008__S1_AI_Training_Surge.json",
+      "008__S2_Grid_Islanding.json",
+      "008__S3_Cooling_Failure.json",
+      "008__S4_Black_Start.json",
+      "008__S5_Inference_Marathon.json",
+      "008__S6_Training_to_Inference.json",
+      "008__S7a_Prompt_Restart_(cause_known).json",
+      "008__S7b_Extended_Outage_(cause_unknown).json",
+      "009__S1_AI_Training_Surge.json",
+      "009__S2_Grid_Islanding.json",
+      "009__S3_Cooling_Failure.json",
+      "009__S4_Black_Start.json",
+      "009__S5_Inference_Marathon.json",
+      "009__S6_Training_to_Inference.json",
+      "009__S7a_Prompt_Restart_(cause_known).json",
+      "009__S7b_Extended_Outage_(cause_unknown).json",
+      "010__S1_AI_Training_Surge.json",
+      "010__S2_Grid_Islanding.json",
+      "010__S3_Cooling_Failure.json",
+      "010__S4_Black_Start.json",
+      "010__S5_Inference_Marathon.json",
+      "010__S6_Training_to_Inference.json",
+      "010__S7a_Prompt_Restart_(cause_known).json",
+      "010__S7b_Extended_Outage_(cause_unknown).json",
+      "011__S1_AI_Training_Surge.json",
+      "011__S2_Grid_Islanding.json",
+      "011__S3_Cooling_Failure.json",
+      "011__S4_Black_Start.json",
+      "011__S5_Inference_Marathon.json",
+      "011__S6_Training_to_Inference.json",
+      "011__S7a_Prompt_Restart_(cause_known).json",
+      "011__S7b_Extended_Outage_(cause_unknown).json",
+      "012__S1_AI_Training_Surge.json",
+      "012__S2_Grid_Islanding.json",
+      "012__S3_Cooling_Failure.json",
+      "012__S4_Black_Start.json",
+      "012__S5_Inference_Marathon.json",
+      "012__S6_Training_to_Inference.json",
+      "012__S7a_Prompt_Restart_(cause_known).json",
+      "012__S7b_Extended_Outage_(cause_unknown).json",
+      "013__S1_AI_Training_Surge.json",
+      "013__S2_Grid_Islanding.json",
+      "013__S3_Cooling_Failure.json",
+      "013__S4_Black_Start.json",
+      "013__S5_Inference_Marathon.json",
+      "013__S6_Training_to_Inference.json",
+      "013__S7a_Prompt_Restart_(cause_known).json",
+      "013__S7b_Extended_Outage_(cause_unknown).json",
+      "014__S1_AI_Training_Surge.json",
+      "014__S2_Grid_Islanding.json",
+      "014__S3_Cooling_Failure.json",
+      "014__S4_Black_Start.json",
+      "014__S5_Inference_Marathon.json",
+      "014__S6_Training_to_Inference.json",
+      "014__S7a_Prompt_Restart_(cause_known).json",
+      "014__S7b_Extended_Outage_(cause_unknown).json",
+      "015__S1_AI_Training_Surge.json",
+      "015__S2_Grid_Islanding.json",
+      "015__S3_Cooling_Failure.json",
+      "015__S4_Black_Start.json",
+      "015__S5_Inference_Marathon.json",
+      "015__S6_Training_to_Inference.json",
+      "015__S7a_Prompt_Restart_(cause_known).json",
+      "015__S7b_Extended_Outage_(cause_unknown).json",
+      "016__S1_AI_Training_Surge.json",
+      "016__S2_Grid_Islanding.json",
+      "016__S3_Cooling_Failure.json",
+      "016__S4_Black_Start.json",
+      "016__S5_Inference_Marathon.json",
+      "016__S6_Training_to_Inference.json",
+      "016__S7a_Prompt_Restart_(cause_known).json",
+      "016__S7b_Extended_Outage_(cause_unknown).json",
+      "017__S1_AI_Training_Surge.json",
+      "017__S2_Grid_Islanding.json",
+      "017__S3_Cooling_Failure.json",
+      "017__S4_Black_Start.json",
+      "017__S5_Inference_Marathon.json",
+      "017__S7a_Prompt_Restart_(cause_known).json",
+      "017__S7b_Extended_Outage_(cause_unknown).json",
+      "018__S1_AI_Training_Surge.json",
+      "018__S3_Cooling_Failure.json",
+      "018__S4_Black_Start.json",
+      "018__S5_Inference_Marathon.json",
+      "018__S6_Training_to_Inference.json",
+      "018__S7a_Prompt_Restart_(cause_known).json",
+      "018__S7b_Extended_Outage_(cause_unknown).json",
+      "019__S1_AI_Training_Surge.json",
+      "019__S2_Grid_Islanding.json",
+      "019__S3_Cooling_Failure.json",
+      "019__S4_Black_Start.json",
+      "019__S5_Inference_Marathon.json",
+      "019__S6_Training_to_Inference.json",
+      "019__S7a_Prompt_Restart_(cause_known).json",
+      "019__S7b_Extended_Outage_(cause_unknown).json",
+      "020__S1_AI_Training_Surge.json",
+      "020__S2_Grid_Islanding.json",
+      "020__S3_Cooling_Failure.json",
+      "020__S4_Black_Start.json",
+      "020__S5_Inference_Marathon.json",
+      "020__S6_Training_to_Inference.json",
+      "020__S7a_Prompt_Restart_(cause_known).json",
+      "020__S7b_Extended_Outage_(cause_unknown).json",
+      "021__S1_AI_Training_Surge.json",
+      "021__S2_Grid_Islanding.json",
+      "021__S3_Cooling_Failure.json",
+      "021__S4_Black_Start.json",
+      "021__S5_Inference_Marathon.json",
+      "021__S6_Training_to_Inference.json",
+      "021__S7a_Prompt_Restart_(cause_known).json",
+      "021__S7b_Extended_Outage_(cause_unknown).json",
+      "022__S1_AI_Training_Surge.json",
+      "022__S2_Grid_Islanding.json",
+      "022__S3_Cooling_Failure.json",
+      "022__S4_Black_Start.json",
+      "022__S5_Inference_Marathon.json",
+      "022__S6_Training_to_Inference.json",
+      "022__S7a_Prompt_Restart_(cause_known).json",
+      "022__S7b_Extended_Outage_(cause_unknown).json",
+      "023__S1_AI_Training_Surge.json",
+      "023__S2_Grid_Islanding.json",
+      "023__S3_Cooling_Failure.json",
+      "023__S4_Black_Start.json",
+      "023__S5_Inference_Marathon.json",
+      "023__S6_Training_to_Inference.json",
+      "023__S7a_Prompt_Restart_(cause_known).json",
+      "023__S7b_Extended_Outage_(cause_unknown).json",
+      "024__S1_AI_Training_Surge.json",
+      "024__S2_Grid_Islanding.json",
+      "024__S3_Cooling_Failure.json",
+      "024__S4_Black_Start.json",
+      "024__S5_Inference_Marathon.json",
+      "024__S6_Training_to_Inference.json",
+      "024__S7a_Prompt_Restart_(cause_known).json",
+      "024__S7b_Extended_Outage_(cause_unknown).json",
+      "025__S1_AI_Training_Surge.json",
+      "025__S2_Grid_Islanding.json",
+      "025__S3_Cooling_Failure.json",
+      "025__S4_Black_Start.json",
+      "025__S5_Inference_Marathon.json",
+      "025__S6_Training_to_Inference.json",
+      "025__S7a_Prompt_Restart_(cause_known).json",
+      "025__S7b_Extended_Outage_(cause_unknown).json",
+      "026__S1_AI_Training_Surge.json",
+      "026__S2_Grid_Islanding.json",
+      "026__S3_Cooling_Failure.json",
+      "026__S4_Black_Start.json",
+      "026__S5_Inference_Marathon.json",
+      "026__S6_Training_to_Inference.json",
+      "026__S7a_Prompt_Restart_(cause_known).json",
+      "026__S7b_Extended_Outage_(cause_unknown).json",
+      "027__S1_AI_Training_Surge.json",
+      "027__S2_Grid_Islanding.json",
+      "027__S3_Cooling_Failure.json",
+      "027__S4_Black_Start.json",
+      "027__S5_Inference_Marathon.json",
+      "027__S6_Training_to_Inference.json",
+      "027__S7a_Prompt_Restart_(cause_known).json",
+      "027__S7b_Extended_Outage_(cause_unknown).json",
+      "028__S1_AI_Training_Surge.json",
+      "028__S2_Grid_Islanding.json",
+      "028__S3_Cooling_Failure.json",
+      "028__S4_Black_Start.json",
+      "028__S5_Inference_Marathon.json",
+      "028__S6_Training_to_Inference.json",
+      "028__S7a_Prompt_Restart_(cause_known).json",
+      "028__S7b_Extended_Outage_(cause_unknown).json",
+      "029__S1_AI_Training_Surge.json",
+      "029__S2_Grid_Islanding.json",
+      "029__S3_Cooling_Failure.json",
+      "029__S4_Black_Start.json",
+      "029__S5_Inference_Marathon.json",
+      "029__S6_Training_to_Inference.json",
+      "029__S7a_Prompt_Restart_(cause_known).json",
+      "029__S7b_Extended_Outage_(cause_unknown).json",
+      "030__S1_AI_Training_Surge.json",
+      "030__S2_Grid_Islanding.json",
+      "030__S3_Cooling_Failure.json",
+      "030__S4_Black_Start.json",
+      "030__S5_Inference_Marathon.json",
+      "030__S6_Training_to_Inference.json",
+      "030__S7a_Prompt_Restart_(cause_known).json",
+      "030__S7b_Extended_Outage_(cause_unknown).json",
+      "031__S1_AI_Training_Surge.json",
+      "031__S2_Grid_Islanding.json",
+      "031__S3_Cooling_Failure.json",
+      "031__S4_Black_Start.json",
+      "031__S5_Inference_Marathon.json",
+      "031__S6_Training_to_Inference.json",
+      "031__S7a_Prompt_Restart_(cause_known).json",
+      "031__S7b_Extended_Outage_(cause_unknown).json",
+      "032__S1_AI_Training_Surge.json",
+      "032__S2_Grid_Islanding.json",
+      "032__S3_Cooling_Failure.json",
+      "032__S4_Black_Start.json",
+      "032__S5_Inference_Marathon.json",
+      "032__S6_Training_to_Inference.json",
+      "032__S7a_Prompt_Restart_(cause_known).json",
+      "032__S7b_Extended_Outage_(cause_unknown).json",
+      "033__S1_AI_Training_Surge.json",
+      "033__S2_Grid_Islanding.json",
+      "033__S3_Cooling_Failure.json",
+      "033__S4_Black_Start.json",
+      "033__S5_Inference_Marathon.json",
+      "033__S6_Training_to_Inference.json",
+      "033__S7a_Prompt_Restart_(cause_known).json",
+      "033__S7b_Extended_Outage_(cause_unknown).json",
+      "034__S1_AI_Training_Surge.json",
+      "034__S2_Grid_Islanding.json",
+      "034__S3_Cooling_Failure.json",
+      "034__S4_Black_Start.json",
+      "034__S5_Inference_Marathon.json",
+      "034__S6_Training_to_Inference.json",
+      "034__S7a_Prompt_Restart_(cause_known).json",
+      "034__S7b_Extended_Outage_(cause_unknown).json",
+      "035__S1_AI_Training_Surge.json",
+      "035__S2_Grid_Islanding.json",
+      "035__S3_Cooling_Failure.json",
+      "035__S4_Black_Start.json",
+      "035__S5_Inference_Marathon.json",
+      "035__S6_Training_to_Inference.json",
+      "035__S7a_Prompt_Restart_(cause_known).json",
+      "035__S7b_Extended_Outage_(cause_unknown).json",
+      "036__S1_AI_Training_Surge.json",
+      "036__S2_Grid_Islanding.json",
+      "036__S3_Cooling_Failure.json",
+      "036__S4_Black_Start.json",
+      "036__S5_Inference_Marathon.json",
+      "036__S6_Training_to_Inference.json",
+      "036__S7a_Prompt_Restart_(cause_known).json",
+      "036__S7b_Extended_Outage_(cause_unknown).json",
+      "037__S1_AI_Training_Surge.json",
+      "037__S2_Grid_Islanding.json",
+      "037__S3_Cooling_Failure.json",
+      "037__S4_Black_Start.json",
+      "037__S5_Inference_Marathon.json",
+      "037__S6_Training_to_Inference.json",
+      "037__S7a_Prompt_Restart_(cause_known).json",
+      "037__S7b_Extended_Outage_(cause_unknown).json",
+      "038__S1_AI_Training_Surge.json",
+      "038__S2_Grid_Islanding.json",
+      "038__S3_Cooling_Failure.json",
+      "038__S4_Black_Start.json",
+      "038__S5_Inference_Marathon.json",
+      "038__S6_Training_to_Inference.json",
+      "038__S7a_Prompt_Restart_(cause_known).json",
+      "038__S7b_Extended_Outage_(cause_unknown).json",
+      "039__S1_AI_Training_Surge.json",
+      "039__S2_Grid_Islanding.json",
+      "039__S3_Cooling_Failure.json",
+      "039__S4_Black_Start.json",
+      "039__S5_Inference_Marathon.json",
+      "039__S6_Training_to_Inference.json",
+      "039__S7a_Prompt_Restart_(cause_known).json",
+      "039__S7b_Extended_Outage_(cause_unknown).json",
+      "040__S1_AI_Training_Surge.json",
+      "040__S2_Grid_Islanding.json",
+      "040__S3_Cooling_Failure.json",
+      "040__S4_Black_Start.json",
+      "040__S5_Inference_Marathon.json",
+      "040__S6_Training_to_Inference.json",
+      "040__S7a_Prompt_Restart_(cause_known).json",
+      "040__S7b_Extended_Outage_(cause_unknown).json",
+      "041__S1_AI_Training_Surge.json",
+      "041__S2_Grid_Islanding.json",
+      "041__S3_Cooling_Failure.json",
+      "041__S4_Black_Start.json",
+      "041__S5_Inference_Marathon.json",
+      "041__S6_Training_to_Inference.json",
+      "041__S7a_Prompt_Restart_(cause_known).json",
+      "041__S7b_Extended_Outage_(cause_unknown).json",
+      "042__S1_AI_Training_Surge.json",
+      "042__S2_Grid_Islanding.json",
+      "042__S3_Cooling_Failure.json",
+      "042__S4_Black_Start.json",
+      "042__S5_Inference_Marathon.json",
+      "042__S6_Training_to_Inference.json",
+      "042__S7a_Prompt_Restart_(cause_known).json",
+      "042__S7b_Extended_Outage_(cause_unknown).json",
+      "043__S1_AI_Training_Surge.json",
+      "043__S2_Grid_Islanding.json",
+      "043__S4_Black_Start.json",
+      "043__S5_Inference_Marathon.json",
+      "043__S6_Training_to_Inference.json",
+      "043__S7a_Prompt_Restart_(cause_known).json",
+      "043__S7b_Extended_Outage_(cause_unknown).json",
+      "044__S1_AI_Training_Surge.json",
+      "044__S2_Grid_Islanding.json",
+      "044__S3_Cooling_Failure.json",
+      "044__S4_Black_Start.json",
+      "044__S5_Inference_Marathon.json",
+      "044__S6_Training_to_Inference.json",
+      "044__S7a_Prompt_Restart_(cause_known).json",
+      "044__S7b_Extended_Outage_(cause_unknown).json",
+      "045__S1_AI_Training_Surge.json",
+      "045__S2_Grid_Islanding.json",
+      "045__S3_Cooling_Failure.json",
+      "045__S4_Black_Start.json",
+      "045__S5_Inference_Marathon.json",
+      "045__S6_Training_to_Inference.json",
+      "045__S7a_Prompt_Restart_(cause_known).json",
+      "045__S7b_Extended_Outage_(cause_unknown).json",
+      "046__S1_AI_Training_Surge.json",
+      "046__S2_Grid_Islanding.json",
+      "046__S3_Cooling_Failure.json",
+      "046__S4_Black_Start.json",
+      "046__S5_Inference_Marathon.json",
+      "046__S6_Training_to_Inference.json",
+      "046__S7a_Prompt_Restart_(cause_known).json",
+      "046__S7b_Extended_Outage_(cause_unknown).json",
+      "047__S1_AI_Training_Surge.json",
+      "047__S2_Grid_Islanding.json",
+      "047__S3_Cooling_Failure.json",
+      "047__S4_Black_Start.json",
+      "047__S5_Inference_Marathon.json",
+      "047__S6_Training_to_Inference.json",
+      "047__S7a_Prompt_Restart_(cause_known).json",
+      "047__S7b_Extended_Outage_(cause_unknown).json",
+      "048__S1_AI_Training_Surge.json",
+      "048__S2_Grid_Islanding.json",
+      "048__S3_Cooling_Failure.json",
+      "048__S4_Black_Start.json",
+      "048__S5_Inference_Marathon.json",
+      "048__S6_Training_to_Inference.json",
+      "048__S7a_Prompt_Restart_(cause_known).json",
+      "048__S7b_Extended_Outage_(cause_unknown).json",
+      "049__S1_AI_Training_Surge.json",
+      "049__S2_Grid_Islanding.json",
+      "049__S3_Cooling_Failure.json",
+      "049__S4_Black_Start.json",
+      "049__S5_Inference_Marathon.json",
+      "049__S6_Training_to_Inference.json",
+      "049__S7a_Prompt_Restart_(cause_known).json",
+      "049__S7b_Extended_Outage_(cause_unknown).json",
+      "050__S1_AI_Training_Surge.json",
+      "050__S2_Grid_Islanding.json",
+      "050__S3_Cooling_Failure.json",
+      "050__S4_Black_Start.json",
+      "050__S5_Inference_Marathon.json",
+      "050__S6_Training_to_Inference.json",
+      "050__S7a_Prompt_Restart_(cause_known).json",
+      "050__S7b_Extended_Outage_(cause_unknown).json",
+      "051__S1_AI_Training_Surge.json",
+      "051__S2_Grid_Islanding.json",
+      "051__S3_Cooling_Failure.json",
+      "051__S4_Black_Start.json",
+      "051__S5_Inference_Marathon.json",
+      "051__S6_Training_to_Inference.json",
+      "051__S7a_Prompt_Restart_(cause_known).json",
+      "051__S7b_Extended_Outage_(cause_unknown).json",
+      "052__S1_AI_Training_Surge.json",
+      "052__S3_Cooling_Failure.json",
+      "052__S4_Black_Start.json",
+      "052__S5_Inference_Marathon.json",
+      "052__S6_Training_to_Inference.json",
+      "052__S7a_Prompt_Restart_(cause_known).json",
+      "052__S7b_Extended_Outage_(cause_unknown).json",
+      "053__S1_AI_Training_Surge.json",
+      "053__S2_Grid_Islanding.json",
+      "053__S3_Cooling_Failure.json",
+      "053__S4_Black_Start.json",
+      "053__S5_Inference_Marathon.json",
+      "053__S6_Training_to_Inference.json",
+      "053__S7a_Prompt_Restart_(cause_known).json",
+      "053__S7b_Extended_Outage_(cause_unknown).json",
+      "054__S1_AI_Training_Surge.json",
+      "054__S2_Grid_Islanding.json",
+      "054__S3_Cooling_Failure.json",
+      "054__S4_Black_Start.json",
+      "054__S5_Inference_Marathon.json",
+      "054__S6_Training_to_Inference.json",
+      "054__S7a_Prompt_Restart_(cause_known).json",
+      "054__S7b_Extended_Outage_(cause_unknown).json",
+      "055__S1_AI_Training_Surge.json",
+      "055__S2_Grid_Islanding.json",
+      "055__S3_Cooling_Failure.json",
+      "055__S4_Black_Start.json",
+      "055__S5_Inference_Marathon.json",
+      "055__S6_Training_to_Inference.json",
+      "055__S7a_Prompt_Restart_(cause_known).json",
+      "055__S7b_Extended_Outage_(cause_unknown).json",
+      "056__S1_AI_Training_Surge.json",
+      "056__S2_Grid_Islanding.json",
+      "056__S3_Cooling_Failure.json",
+      "056__S4_Black_Start.json",
+      "056__S5_Inference_Marathon.json",
+      "056__S6_Training_to_Inference.json",
+      "056__S7a_Prompt_Restart_(cause_known).json",
+      "056__S7b_Extended_Outage_(cause_unknown).json",
+      "057__S1_AI_Training_Surge.json",
+      "057__S2_Grid_Islanding.json",
+      "057__S3_Cooling_Failure.json",
+      "057__S4_Black_Start.json",
+      "057__S5_Inference_Marathon.json",
+      "057__S6_Training_to_Inference.json",
+      "057__S7a_Prompt_Restart_(cause_known).json",
+      "057__S7b_Extended_Outage_(cause_unknown).json",
+      "058__S1_AI_Training_Surge.json",
+      "058__S2_Grid_Islanding.json",
+      "058__S3_Cooling_Failure.json",
+      "058__S4_Black_Start.json",
+      "058__S5_Inference_Marathon.json",
+      "058__S6_Training_to_Inference.json",
+      "058__S7a_Prompt_Restart_(cause_known).json",
+      "058__S7b_Extended_Outage_(cause_unknown).json",
+      "059__S1_AI_Training_Surge.json",
+      "059__S2_Grid_Islanding.json",
+      "059__S3_Cooling_Failure.json",
+      "059__S4_Black_Start.json",
+      "059__S5_Inference_Marathon.json",
+      "059__S6_Training_to_Inference.json",
+      "059__S7a_Prompt_Restart_(cause_known).json",
+      "059__S7b_Extended_Outage_(cause_unknown).json",
+      "060__S1_AI_Training_Surge.json",
+      "060__S2_Grid_Islanding.json",
+      "060__S3_Cooling_Failure.json",
+      "060__S4_Black_Start.json",
+      "060__S5_Inference_Marathon.json",
+      "060__S6_Training_to_Inference.json",
+      "060__S7a_Prompt_Restart_(cause_known).json",
+      "060__S7b_Extended_Outage_(cause_unknown).json",
+      "061__S1_AI_Training_Surge.json",
+      "061__S2_Grid_Islanding.json",
+      "061__S3_Cooling_Failure.json",
+      "061__S4_Black_Start.json",
+      "061__S5_Inference_Marathon.json",
+      "061__S6_Training_to_Inference.json",
+      "061__S7a_Prompt_Restart_(cause_known).json",
+      "061__S7b_Extended_Outage_(cause_unknown).json",
+      "062__S1_AI_Training_Surge.json",
+      "062__S2_Grid_Islanding.json",
+      "062__S3_Cooling_Failure.json",
+      "062__S4_Black_Start.json",
+      "062__S5_Inference_Marathon.json",
+      "062__S6_Training_to_Inference.json",
+      "062__S7a_Prompt_Restart_(cause_known).json",
+      "062__S7b_Extended_Outage_(cause_unknown).json",
+      "063__S1_AI_Training_Surge.json",
+      "063__S2_Grid_Islanding.json",
+      "063__S3_Cooling_Failure.json",
+      "063__S4_Black_Start.json",
+      "063__S5_Inference_Marathon.json",
+      "063__S6_Training_to_Inference.json",
+      "063__S7a_Prompt_Restart_(cause_known).json",
+      "063__S7b_Extended_Outage_(cause_unknown).json",
+      "064__S1_AI_Training_Surge.json",
+      "064__S2_Grid_Islanding.json",
+      "064__S3_Cooling_Failure.json",
+      "064__S4_Black_Start.json",
+      "064__S5_Inference_Marathon.json",
+      "064__S6_Training_to_Inference.json",
+      "064__S7a_Prompt_Restart_(cause_known).json",
+      "064__S7b_Extended_Outage_(cause_unknown).json",
+      "065__S1_AI_Training_Surge.json",
+      "065__S2_Grid_Islanding.json",
+      "065__S3_Cooling_Failure.json",
+      "065__S4_Black_Start.json",
+      "065__S5_Inference_Marathon.json",
+      "065__S6_Training_to_Inference.json",
+      "065__S7a_Prompt_Restart_(cause_known).json",
+      "065__S7b_Extended_Outage_(cause_unknown).json",
+      "066__S1_AI_Training_Surge.json",
+      "066__S2_Grid_Islanding.json",
+      "066__S3_Cooling_Failure.json",
+      "066__S4_Black_Start.json",
+      "066__S5_Inference_Marathon.json",
+      "066__S6_Training_to_Inference.json",
+      "066__S7a_Prompt_Restart_(cause_known).json",
+      "066__S7b_Extended_Outage_(cause_unknown).json",
+      "067__S1_AI_Training_Surge.json",
+      "067__S2_Grid_Islanding.json",
+      "067__S3_Cooling_Failure.json",
+      "067__S4_Black_Start.json",
+      "067__S5_Inference_Marathon.json",
+      "067__S6_Training_to_Inference.json",
+      "067__S7a_Prompt_Restart_(cause_known).json",
+      "067__S7b_Extended_Outage_(cause_unknown).json",
+      "068__S1_AI_Training_Surge.json",
+      "068__S2_Grid_Islanding.json",
+      "068__S3_Cooling_Failure.json",
+      "068__S4_Black_Start.json",
+      "068__S5_Inference_Marathon.json",
+      "068__S6_Training_to_Inference.json",
+      "068__S7a_Prompt_Restart_(cause_known).json",
+      "068__S7b_Extended_Outage_(cause_unknown).json",
+      "069__S1_AI_Training_Surge.json",
+      "069__S2_Grid_Islanding.json",
+      "069__S3_Cooling_Failure.json",
+      "069__S4_Black_Start.json",
+      "069__S5_Inference_Marathon.json",
+      "069__S6_Training_to_Inference.json",
+      "069__S7a_Prompt_Restart_(cause_known).json",
+      "069__S7b_Extended_Outage_(cause_unknown).json",
+      "070__S1_AI_Training_Surge.json",
+      "070__S2_Grid_Islanding.json",
+      "070__S3_Cooling_Failure.json",
+      "070__S4_Black_Start.json",
+      "070__S5_Inference_Marathon.json",
+      "070__S6_Training_to_Inference.json",
+      "070__S7a_Prompt_Restart_(cause_known).json",
+      "070__S7b_Extended_Outage_(cause_unknown).json",
+      "071__S1_AI_Training_Surge.json",
+      "071__S2_Grid_Islanding.json",
+      "071__S3_Cooling_Failure.json",
+      "071__S4_Black_Start.json",
+      "071__S5_Inference_Marathon.json",
+      "071__S6_Training_to_Inference.json",
+      "071__S7a_Prompt_Restart_(cause_known).json",
+      "071__S7b_Extended_Outage_(cause_unknown).json",
+      "072__S1_AI_Training_Surge.json",
+      "072__S3_Cooling_Failure.json",
+      "072__S4_Black_Start.json",
+      "072__S5_Inference_Marathon.json",
+      "072__S6_Training_to_Inference.json",
+      "072__S7a_Prompt_Restart_(cause_known).json",
+      "072__S7b_Extended_Outage_(cause_unknown).json",
+      "073__S1_AI_Training_Surge.json",
+      "073__S2_Grid_Islanding.json",
+      "073__S3_Cooling_Failure.json",
+      "073__S4_Black_Start.json",
+      "073__S5_Inference_Marathon.json",
+      "073__S6_Training_to_Inference.json",
+      "073__S7a_Prompt_Restart_(cause_known).json",
+      "073__S7b_Extended_Outage_(cause_unknown).json",
+      "074__S1_AI_Training_Surge.json",
+      "074__S2_Grid_Islanding.json",
+      "074__S3_Cooling_Failure.json",
+      "074__S4_Black_Start.json",
+      "074__S5_Inference_Marathon.json",
+      "074__S6_Training_to_Inference.json",
+      "074__S7a_Prompt_Restart_(cause_known).json",
+      "074__S7b_Extended_Outage_(cause_unknown).json",
+      "075__S1_AI_Training_Surge.json",
+      "075__S2_Grid_Islanding.json",
+      "075__S3_Cooling_Failure.json",
+      "075__S4_Black_Start.json",
+      "075__S5_Inference_Marathon.json",
+      "075__S6_Training_to_Inference.json",
+      "075__S7a_Prompt_Restart_(cause_known).json",
+      "075__S7b_Extended_Outage_(cause_unknown).json",
+      "076__S1_AI_Training_Surge.json",
+      "076__S2_Grid_Islanding.json",
+      "076__S3_Cooling_Failure.json",
+      "076__S4_Black_Start.json",
+      "076__S5_Inference_Marathon.json",
+      "076__S6_Training_to_Inference.json",
+      "076__S7a_Prompt_Restart_(cause_known).json",
+      "076__S7b_Extended_Outage_(cause_unknown).json",
+      "077__S1_AI_Training_Surge.json",
+      "077__S2_Grid_Islanding.json",
+      "077__S3_Cooling_Failure.json",
+      "077__S4_Black_Start.json",
+      "077__S5_Inference_Marathon.json",
+      "077__S6_Training_to_Inference.json",
+      "077__S7a_Prompt_Restart_(cause_known).json",
+      "077__S7b_Extended_Outage_(cause_unknown).json",
+      "078__S1_AI_Training_Surge.json",
+      "078__S2_Grid_Islanding.json",
+      "078__S3_Cooling_Failure.json",
+      "078__S4_Black_Start.json",
+      "078__S5_Inference_Marathon.json",
+      "078__S6_Training_to_Inference.json",
+      "078__S7a_Prompt_Restart_(cause_known).json",
+      "078__S7b_Extended_Outage_(cause_unknown).json",
+      "079__S1_AI_Training_Surge.json",
+      "079__S2_Grid_Islanding.json",
+      "079__S3_Cooling_Failure.json",
+      "079__S4_Black_Start.json",
+      "079__S5_Inference_Marathon.json",
+      "079__S6_Training_to_Inference.json",
+      "079__S7a_Prompt_Restart_(cause_known).json",
+      "079__S7b_Extended_Outage_(cause_unknown).json",
+      "080__S1_AI_Training_Surge.json",
+      "080__S2_Grid_Islanding.json",
+      "080__S3_Cooling_Failure.json",
+      "080__S4_Black_Start.json",
+      "080__S5_Inference_Marathon.json",
+      "080__S6_Training_to_Inference.json",
+      "080__S7a_Prompt_Restart_(cause_known).json",
+      "081__S1_AI_Training_Surge.json",
+      "081__S2_Grid_Islanding.json",
+      "081__S3_Cooling_Failure.json",
+      "081__S4_Black_Start.json",
+      "081__S5_Inference_Marathon.json",
+      "081__S6_Training_to_Inference.json",
+      "081__S7a_Prompt_Restart_(cause_known).json",
+      "081__S7b_Extended_Outage_(cause_unknown).json"
+    ],
+    "field_difference_counts": {
+      "elapsed_s": 641,
+      "andes_relay": 55,
+      "andes_window2": 6,
+      "freq_hz": 9,
+      "metrics": 6,
+      "andes_window_f_hi_hz": 3,
+      "andes_trace": 3,
+      "andes_window_f_lo_hz": 3,
+      "cb_trip_min": 1,
+      "cb_events": 1
+    },
+    "non_timing_differences": {
+      "002__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "003__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "004__S1_AI_Training_Surge.json": [
+        "andes_window2",
+        "freq_hz",
+        "metrics",
+        "andes_window_f_hi_hz"
+      ],
+      "004__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "005__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "006__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "010__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "011__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "012__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "013__S1_AI_Training_Surge.json": [
+        "andes_window2",
+        "freq_hz",
+        "metrics",
+        "andes_window_f_hi_hz"
+      ],
+      "013__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "014__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "015__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "019__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "020__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "021__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "022__S1_AI_Training_Surge.json": [
+        "andes_window2",
+        "freq_hz",
+        "metrics",
+        "andes_window_f_hi_hz"
+      ],
+      "022__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "023__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "024__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "028__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "029__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "030__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "031__S1_AI_Training_Surge.json": [
+        "freq_hz",
+        "andes_relay",
+        "andes_trace",
+        "metrics",
+        "andes_window_f_lo_hz"
+      ],
+      "031__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "032__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "033__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "037__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "038__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "039__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "040__S1_AI_Training_Surge.json": [
+        "freq_hz",
+        "andes_relay",
+        "andes_trace",
+        "metrics",
+        "andes_window_f_lo_hz"
+      ],
+      "040__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "041__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "042__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "046__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "047__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "048__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "049__S1_AI_Training_Surge.json": [
+        "cb_trip_min",
+        "freq_hz",
+        "andes_relay",
+        "andes_trace",
+        "cb_events",
+        "metrics",
+        "andes_window_f_lo_hz"
+      ],
+      "049__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "050__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "051__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "055__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "057__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "058__S1_AI_Training_Surge.json": [
+        "andes_window2",
+        "freq_hz"
+      ],
+      "058__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "059__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "060__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "064__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "065__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "066__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "067__S1_AI_Training_Surge.json": [
+        "andes_window2",
+        "freq_hz"
+      ],
+      "067__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "068__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "069__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "073__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "074__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "075__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "076__S1_AI_Training_Surge.json": [
+        "andes_window2",
+        "freq_hz"
+      ],
+      "076__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "077__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ],
+      "078__S2_Grid_Islanding.json": [
+        "andes_relay"
+      ]
+    }
+  },
+  "conclusions": {
+    "n_runs": 8370,
+    "n_unique": 8370,
+    "n_combinations": 1116,
+    "verdicts_all": {
+      "PASS": 4687,
+      "DEGRADED": 1411,
+      "FAIL": 2272
+    },
+    "zero_fail_total": 74,
+    "zero_fail": {
+      "A|6|NuScale": {
+        "n": 29,
+        "n_gfm": 2,
+        "best": 80.46
+      },
+      "A|7|NuScale": {
+        "n": 8,
+        "n_gfm": 2,
+        "best": 79.34
+      },
+      "B|6|NuScale": {
+        "n": 29,
+        "n_gfm": 2,
+        "best": 80.03
+      },
+      "B|7|NuScale": {
+        "n": 8,
+        "n_gfm": 2,
+        "best": 79.07
+      }
+    }
+  },
+  "total_records_with_A_control": 9018,
+  "distinct_records_excluding_A_control": 8370
+}

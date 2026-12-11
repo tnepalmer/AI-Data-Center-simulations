@@ -1,0 +1,45 @@
+================================================================================================
+A4.0b  SCENARIO AUDIT  --  what does the ANDES pass actually simulate?
+================================================================================================
+
+LOAD_STEP_THRESHOLD_MW = 50.0   LOAD_STEP_MAX_EVENTS = 2   EVENT_WINDOW_S = 90.0
+  S1 AI training surge          kind=ss  dispatch range  149.5 MW, max step  23.5 MW  -> ANDES dev      7.9 mHz  (5s)
+  S2 Grid islanding             kind=s2  dispatch range   93.5 MW, max step  25.4 MW  -> ANDES dev    300.3 mHz  (18s)
+  S3 Cooling failure            kind=ss  dispatch range   67.1 MW, max step  36.4 MW  -> ANDES dev      7.0 mHz  (4s)
+  S4 Black start                kind=ss  dispatch range  181.5 MW, max step 101.3 MW  -> ANDES dev      7.0 mHz  (4s)
+  S5 Inference marathon         kind=ss  dispatch range   77.9 MW, max step  18.3 MW  -> ANDES dev      6.9 mHz  (4s)
+  S6 Training to inference      kind=ss  dispatch range  183.4 MW, max step 166.0 MW  -> ANDES dev      7.2 mHz  (4s)
+  S7 Partial SCRAM + reconnect  kind=s7  dispatch range   57.2 MW, max step  22.1 MW  -> ANDES dev    751.5 mHz  (31s)
+
+================================================================================================
+VERDICT TABLE
+================================================================================================
+      scenario                  markers                 kind      dispatch   ANDES dev    
+                                                                  range MW         mHz
+  --------------------------------------------------------------------------------------------
+  S1  AI training surge         none                    ss           149.5         7.9 INERT
+  S2  Grid islanding            island_min              s2            93.5       300.3
+  S3  Cooling failure           none                    ss            67.1         7.0 INERT
+  S4  Black start               black_start             ss           181.5         7.0 INERT
+  S5  Inference marathon        none                    ss            77.9         6.9 INERT
+  S6  Training to inference     none                    ss           183.4         7.2 INERT
+  S7  Partial SCRAM + reconnect scram_min, island_min, reconnect_mins7            57.2       751.5
+
+================================================================================================
+  Scenarios whose ANDES pass simulates NOTHING: S1, S3, S4, S5, S6
+  That is 5/7 scenarios = 405 of 567 runs = 71 % of the sweep.
+================================================================================================
+
+[WHY]  v12_full_pipeline.v12_frequency_pass selects the run kind as:
+         kind = 's7' if scram_min else ('s2' if island_min else 'ss')
+       and _run_andes's 'ss' branch is:
+         build_9bus(..., extra_shunts=[]) ; run_tds(ss, tf=40)
+       - no island, no scram, no shunt, no disturbance of any kind.
+
+[AND]  detect_events() DOES find load steps >= 50 MW and stores them in
+       res['andes_events'] - but v12_frequency_pass never reads them.
+       The load-step detector is decorative in v12.  Even in the v10
+       path, _build_event_window's 'load_step' branch builds a system
+       and applies no disturbance either.
+
+       Scenarios with a detectable >= 50 MW dispatch step: S4, S6

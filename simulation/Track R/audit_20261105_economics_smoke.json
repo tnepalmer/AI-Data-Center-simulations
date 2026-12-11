@@ -1,0 +1,365 @@
+{
+  "scope": "finite/nonnegative outputs, delivered-energy bounds and tie-dark-hours inequality; no output regeneration",
+  "cases": [
+    {
+      "reactor": "NuScale",
+      "architecture": "A",
+      "region": "ERCOT",
+      "basis": "low",
+      "capex": 7430461351.851851,
+      "annual_cost": 421690601.33016944,
+      "reactor_mwh": 1658068.6208,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "NuScale",
+      "architecture": "A",
+      "region": "ERCOT",
+      "basis": "mid",
+      "capex": 8528569738.093278,
+      "annual_cost": 504675191.7160533,
+      "reactor_mwh": 1813512.554,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "NuScale",
+      "architecture": "A",
+      "region": "ERCOT",
+      "basis": "high",
+      "capex": 9655447538.311497,
+      "annual_cost": 592626795.9025804,
+      "reactor_mwh": 1968956.4871999996,
+      "campus_mwh": 1974727.3799999997
+    },
+    {
+      "reactor": "NuScale",
+      "architecture": "A",
+      "region": "PJM",
+      "basis": "low",
+      "capex": 7475832940.0,
+      "annual_cost": 469654570.02952075,
+      "reactor_mwh": 1658068.6208,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "NuScale",
+      "architecture": "A",
+      "region": "PJM",
+      "basis": "mid",
+      "capex": 8584645390.0,
+      "annual_cost": 557144912.5866748,
+      "reactor_mwh": 1813512.554,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "NuScale",
+      "architecture": "A",
+      "region": "PJM",
+      "basis": "high",
+      "capex": 9722357840.0,
+      "annual_cost": 649608663.941468,
+      "reactor_mwh": 1968956.4871999996,
+      "campus_mwh": 1974727.3799999997
+    },
+    {
+      "reactor": "NuScale",
+      "architecture": "island",
+      "region": "ERCOT",
+      "basis": "low",
+      "capex": 7430461351.851851,
+      "annual_cost": 420045013.1206283,
+      "reactor_mwh": 1658068.6208,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "NuScale",
+      "architecture": "island",
+      "region": "ERCOT",
+      "basis": "mid",
+      "capex": 8528569738.093278,
+      "annual_cost": 492127131.848163,
+      "reactor_mwh": 1813512.554,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "NuScale",
+      "architecture": "island",
+      "region": "ERCOT",
+      "basis": "high",
+      "capex": 9655447538.311497,
+      "annual_cost": 568436489.2097317,
+      "reactor_mwh": 1968956.4871999996,
+      "campus_mwh": 1974727.3799999997
+    },
+    {
+      "reactor": "NuScale",
+      "architecture": "island",
+      "region": "PJM",
+      "basis": "low",
+      "capex": 7475832940.0,
+      "annual_cost": 420045013.1206283,
+      "reactor_mwh": 1658068.6208,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "NuScale",
+      "architecture": "island",
+      "region": "PJM",
+      "basis": "mid",
+      "capex": 8584645390.0,
+      "annual_cost": 492127131.848163,
+      "reactor_mwh": 1813512.554,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "NuScale",
+      "architecture": "island",
+      "region": "PJM",
+      "basis": "high",
+      "capex": 9722357840.0,
+      "annual_cost": 568436489.2097317,
+      "reactor_mwh": 1968956.4871999996,
+      "campus_mwh": 1974727.3799999997
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "A",
+      "region": "ERCOT",
+      "basis": "low",
+      "capex": 7318461351.851851,
+      "annual_cost": 413765853.15248114,
+      "reactor_mwh": 1574656.44,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "A",
+      "region": "ERCOT",
+      "basis": "mid",
+      "capex": 8704569738.093279,
+      "annual_cost": 520953463.804755,
+      "reactor_mwh": 1722280.48125,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "A",
+      "region": "ERCOT",
+      "basis": "high",
+      "capex": 10119447538.311497,
+      "annual_cost": 633302021.578032,
+      "reactor_mwh": 1869904.5224999997,
+      "campus_mwh": 1974727.3799999997
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "A",
+      "region": "PJM",
+      "basis": "low",
+      "capex": 7363832940.0,
+      "annual_cost": 462814180.2022324,
+      "reactor_mwh": 1574656.44,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "A",
+      "region": "PJM",
+      "basis": "mid",
+      "capex": 8760645390.0,
+      "annual_cost": 574153041.2573766,
+      "reactor_mwh": 1722280.48125,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "A",
+      "region": "PJM",
+      "basis": "high",
+      "capex": 10186357840.0,
+      "annual_cost": 690581045.5110196,
+      "reactor_mwh": 1869904.5224999997,
+      "campus_mwh": 1974727.3799999997
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "island",
+      "region": "ERCOT",
+      "basis": "low",
+      "capex": 7318461351.851851,
+      "annual_cost": 409034014.25334,
+      "reactor_mwh": 1574656.44,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "island",
+      "region": "ERCOT",
+      "basis": "mid",
+      "capex": 8704569738.093279,
+      "annual_cost": 503752568.22661465,
+      "reactor_mwh": 1722280.48125,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "island",
+      "region": "ERCOT",
+      "basis": "high",
+      "capex": 10119447538.311497,
+      "annual_cost": 602673337.1796832,
+      "reactor_mwh": 1869904.5224999997,
+      "campus_mwh": 1974727.3799999997
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "island",
+      "region": "PJM",
+      "basis": "low",
+      "capex": 7363832940.0,
+      "annual_cost": 409034014.25334,
+      "reactor_mwh": 1574656.44,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "island",
+      "region": "PJM",
+      "basis": "mid",
+      "capex": 8760645390.0,
+      "annual_cost": 503752568.22661465,
+      "reactor_mwh": 1722280.48125,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "BWRX-300",
+      "architecture": "island",
+      "region": "PJM",
+      "basis": "high",
+      "capex": 10186357840.0,
+      "annual_cost": 602673337.1796832,
+      "reactor_mwh": 1869904.5224999997,
+      "campus_mwh": 1974727.3799999997
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "A",
+      "region": "ERCOT",
+      "basis": "low",
+      "capex": 7120461351.851851,
+      "annual_cost": 417249767.2572793,
+      "reactor_mwh": 1574656.44,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "A",
+      "region": "ERCOT",
+      "basis": "mid",
+      "capex": 8757069738.093279,
+      "annual_cost": 561041870.0314089,
+      "reactor_mwh": 1722280.48125,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "A",
+      "region": "ERCOT",
+      "basis": "high",
+      "capex": 10422447538.311497,
+      "annual_cost": 712194518.1411666,
+      "reactor_mwh": 1869904.5224999997,
+      "campus_mwh": 1974727.3799999997
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "A",
+      "region": "PJM",
+      "basis": "low",
+      "capex": 7165832940.0,
+      "annual_cost": 466298094.30703056,
+      "reactor_mwh": 1574656.44,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "A",
+      "region": "PJM",
+      "basis": "mid",
+      "capex": 8813145390.0,
+      "annual_cost": 614241447.4840304,
+      "reactor_mwh": 1722280.48125,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "A",
+      "region": "PJM",
+      "basis": "high",
+      "capex": 10489357840.0,
+      "annual_cost": 769473542.0741543,
+      "reactor_mwh": 1869904.5224999997,
+      "campus_mwh": 1974727.3799999997
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "island",
+      "region": "ERCOT",
+      "basis": "low",
+      "capex": 7120461351.851851,
+      "annual_cost": 412517928.35813814,
+      "reactor_mwh": 1574656.44,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "island",
+      "region": "ERCOT",
+      "basis": "mid",
+      "capex": 8757069738.093279,
+      "annual_cost": 543840974.4532685,
+      "reactor_mwh": 1722280.48125,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "island",
+      "region": "ERCOT",
+      "basis": "high",
+      "capex": 10422447538.311497,
+      "annual_cost": 681565833.7428179,
+      "reactor_mwh": 1869904.5224999997,
+      "campus_mwh": 1974727.3799999997
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "island",
+      "region": "PJM",
+      "basis": "low",
+      "capex": 7165832940.0,
+      "annual_cost": 412517928.35813814,
+      "reactor_mwh": 1574656.44,
+      "campus_mwh": 1662928.3199999998
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "island",
+      "region": "PJM",
+      "basis": "mid",
+      "capex": 8813145390.0,
+      "annual_cost": 543840974.4532685,
+      "reactor_mwh": 1722280.48125,
+      "campus_mwh": 1818827.8499999999
+    },
+    {
+      "reactor": "Natrium",
+      "architecture": "island",
+      "region": "PJM",
+      "basis": "high",
+      "capex": 10489357840.0,
+      "annual_cost": 681565833.7428179,
+      "reactor_mwh": 1869904.5224999997,
+      "campus_mwh": 1974727.3799999997
+    }
+  ]
+}

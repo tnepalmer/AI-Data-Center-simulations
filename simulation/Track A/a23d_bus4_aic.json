@@ -1,0 +1,60 @@
+{
+ "rows": [
+  {
+   "utility_mva": 500,
+   "record_model": 38.4,
+   "gsu8_main_1x400_8pct": 27.6,
+   "gsu8_main_1x400_12pct": 25.1,
+   "gsu8_main_2x200_12pct_tied": 25.1,
+   "gsu8_main_2x200_12pct_split": 17.2,
+   "gsu8_main_2x200_10pct_split": 18.6
+  },
+  {
+   "utility_mva": 1500,
+   "record_model": 53.5,
+   "gsu8_main_1x400_8pct": 35.4,
+   "gsu8_main_1x400_12pct": 31.0,
+   "gsu8_main_2x200_12pct_tied": 31.0,
+   "gsu8_main_2x200_12pct_split": 20.3,
+   "gsu8_main_2x200_10pct_split": 22.3
+  },
+  {
+   "utility_mva": 2000,
+   "record_model": 60.8,
+   "gsu8_main_1x400_8pct": 38.6,
+   "gsu8_main_1x400_12pct": 33.3,
+   "gsu8_main_2x200_12pct_tied": 33.3,
+   "gsu8_main_2x200_12pct_split": 21.3,
+   "gsu8_main_2x200_10pct_split": 23.6
+  },
+  {
+   "utility_mva": 5000,
+   "record_model": 101.1,
+   "gsu8_main_1x400_8pct": 51.6,
+   "gsu8_main_1x400_12pct": 41.9,
+   "gsu8_main_2x200_12pct_tied": 41.9,
+   "gsu8_main_2x200_12pct_split": 24.8,
+   "gsu8_main_2x200_10pct_split": 28.1
+  },
+  {
+   "utility_mva": 10000,
+   "record_model": 157.3,
+   "gsu8_main_1x400_8pct": 62.4,
+   "gsu8_main_1x400_12pct": 48.2,
+   "gsu8_main_2x200_12pct_tied": 48.2,
+   "gsu8_main_2x200_12pct_split": 27.0,
+   "gsu8_main_2x200_10pct_split": 31.0
+  }
+ ],
+ "islanded": {
+  "utility_mva": 0,
+  "record_model": 30.5,
+  "gsu8_main_2x200_12pct_split": 14.9
+ },
+ "tier_kA": [
+  25,
+  31.5,
+  40
+ ],
+ "notes": "kA symmetrical at the 34.5 kV bus; inverter fleet 1.2 x 300 MW unless 'record_model'"
+}

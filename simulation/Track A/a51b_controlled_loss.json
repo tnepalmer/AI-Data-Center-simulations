@@ -1,0 +1,56 @@
+[
+ {
+  "reactor": "nuscale",
+  "relays": false,
+  "nadir_hz": 59.415,
+  "t_nadir_s": 2.57,
+  "rocof_hz_s": -0.451,
+  "settle_hz": 59.6399,
+  "relay_events": []
+ },
+ {
+  "reactor": "nuscale",
+  "relays": true,
+  "nadir_hz": 59.415,
+  "t_nadir_s": 2.57,
+  "rocof_hz_s": -0.451,
+  "settle_hz": 59.6399,
+  "relay_events": []
+ },
+ {
+  "reactor": "bwrx300",
+  "relays": false,
+  "nadir_hz": 59.5071,
+  "t_nadir_s": 2.4,
+  "rocof_hz_s": -0.391,
+  "settle_hz": 59.6392,
+  "relay_events": []
+ },
+ {
+  "reactor": "bwrx300",
+  "relays": true,
+  "nadir_hz": 59.5071,
+  "t_nadir_s": 2.4,
+  "rocof_hz_s": -0.391,
+  "settle_hz": 59.6392,
+  "relay_events": []
+ },
+ {
+  "reactor": "natrium",
+  "relays": false,
+  "nadir_hz": 59.348,
+  "t_nadir_s": 2.5,
+  "rocof_hz_s": -0.521,
+  "settle_hz": 59.6425,
+  "relay_events": []
+ },
+ {
+  "reactor": "natrium",
+  "relays": true,
+  "nadir_hz": 59.348,
+  "t_nadir_s": 2.5,
+  "rocof_hz_s": -0.521,
+  "settle_hz": 59.6425,
+  "relay_events": []
+ }
+]

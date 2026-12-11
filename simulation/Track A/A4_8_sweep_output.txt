@@ -1,0 +1,131 @@
+567-RUN SWEEP — POST-A4.7 vs PRE.  matched pairs: 567
+
+=== 1. OVER-FREQUENCY ===
+  PRE : OF trips>0 in  27/567 runs | f_max campus-wide max 62.0697 Hz
+        by SMR: {'BWRX-300 300 MWe': 27}   first stage: ['OF2_1547']
+  POST: OF trips>0 in   0/567 runs | f_max campus-wide max 61.2714 Hz
+
+  S6 peak frequency by SMR:
+  SMR                            PRE min   PRE max   POST min  POST max  delta max
+  BWRX-300 300 MWe               62.0697   62.0697    60.9937   61.2714    -0.7983
+  Natrium 345+155 MWe            61.3476   61.3476    60.6138   60.7391    -0.6085
+  NuScale 4x77 MWe               61.4658   61.4658    60.7722   60.9377    -0.5281
+
+=== 2. VERDICTS ===
+  PRE : {'DEGRADED': 297, 'PASS': 243, 'FAIL': 27}
+  POST: {'DEGRADED': 336, 'PASS': 159, 'FAIL': 72}
+  verdict changed in 129 runs
+    {'PASS->DEGRADED': 84, 'DEGRADED->FAIL': 45}
+    by scenario: {'S3': 81, 'S4': 45, 'S2': 3}
+
+=== 3. SCORES ===
+  mean -6.51  median -6.60  min -37.5  max +0.8
+    S1: n= 81  mean   -6.66  PRE  66.55 -> POST  59.89
+    S2: n= 81  mean   -1.15  PRE  78.10 -> POST  76.95
+    S3: n= 81  mean   -6.65  PRE  80.57 -> POST  73.91
+    S4: n= 81  mean  -19.97  PRE  72.09 -> POST  52.12
+    S5: n= 81  mean   +0.52  PRE  88.57 -> POST  89.08
+    S6: n= 81  mean   -6.61  PRE  68.43 -> POST  61.82
+    S7: n= 81  mean   -5.07  PRE  41.50 -> POST  36.43
+
+=== 4. DESIGN-AXIS MEAN-SCORE SPREAD  (the A4.5 question) ===
+  axis                    PRE     POST    change
+  SMR selection         10.79    14.38     +3.59
+  Slow ESS               0.33     0.43     +0.10
+  Fast layer             0.35     1.50     +1.15
+
+=== 5. UFLS S1 (the project headline) ===
+  PRE : S7 runs tripping UFLS S1: 81/81
+  POST: S7 runs tripping UFLS S1: 81/81
+SCORE DECOMPOSITION — mean change by category (all 567)
+
+  category          PRE     POST    change
+  cat_power       23.29    23.33     +0.03
+  cat_freq        13.22    13.41     +0.18
+  cat_volt        15.31    10.79     -4.52
+  cat_therm        7.99     7.91     -0.08
+  cat_ess         12.43    12.43     +0.00
+  raw_score       72.25    67.87     -4.37
+  CB tripped runs: PRE 27  POST 72   (penalty 30 each)
+
+VOLTAGE SUB-TERMS (A2.6 feeders land here)
+  vq_ac         4.36 ->     2.95    -1.41
+  vq_gpu        4.36 ->     4.60    +0.24
+  vq_step       3.97 ->     1.68    -2.29
+  vq_band       2.62 ->     1.54    -1.08
+Traceback (most recent call last):
+  File "/usr/lib/python3.11/statistics.py", line 327, in _exact_ratio
+    return (x.numerator, x.denominator)
+            ^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'numerator'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/decomp.py", line 31, in <module>
+    print(f"  pf_v_min  {st.mean(va):.4f} -> {st.mean(vb):.4f} pu   ({st.mean(vb)-st.mean(va):+.4f})")
+                         ^^^^^^^^^^^
+  File "/usr/lib/python3.11/statistics.py", line 430, in mean
+    T, total, n = _sum(data)
+                  ^^^^^^^^^^
+  File "/usr/lib/python3.11/statistics.py", line 193, in _sum
+    for n, d in map(_exact_ratio, values):
+  File "/usr/lib/python3.11/statistics.py", line 330, in _exact_ratio
+    raise TypeError(msg)
+TypeError: can't convert type 'list' to numerator/denominator
+PRE : 27 runs with a CB trip
+     by scenario: {'S7': 27}
+     events: {'UFLS_S2': 552, 'UFLS_S1': 530}
+POST: 72 runs with a CB trip
+     by scenario: {'S4': 45, 'S7': 27}
+     events: {'UFLS_S2': 552, 'UFLS_S1': 530, 'VOLTAGE_COLLAPSE': 45, 'CB_T7': 45}
+
+pf_v_min (worst over the run): PRE mean 0.9726  POST mean 0.9304   (-0.0422)
+  PRE  below 0.90 pu in 0/567 runs
+  POST below 0.90 pu in 45/567 runs
+
+NEW CB trips (POST only), by scenario:
+  45 runs: {'S4': 45}
+
+  example (10, 'S4: Black Start'): v_min 0.5287 (was 0.9756)
+    events: [{'trip_min': None, 'stage': 'VOLTAGE_COLLAPSE', 'breaker': None, 'freq_hz': 60.0894, 'v_min_pu': 0.5287, 'load_mw': 4.0, 'unmet_mw': 0.0}, {'trip_min': 0.0, 'stage': 'CB_T7_V_TRIP (b9=0.529 < 0.85)', 'breaker': 'CB_T7', 'freq_hz': 60.0894, 'v_min_pu': 0.5287, 'load_mw': 4.0, 'unmet_mw': 0.0}]
+
+ALL 567 RUNS  (n=567)
+  axis                    PRE     POST    change   factor
+  SMR selection         10.79    14.38     +3.59     1.33x
+  Slow ESS               0.33     0.43     +0.10     1.29x
+  Fast layer             0.35     1.50     +1.15     4.26x
+  SMR : fast layer       31:1   ->     10:1
+  SMR : slow ESS         33:1   ->     34:1
+
+S2 + S7 only (the pre-A4 'dynamic' subset)  (n=162)
+  axis                    PRE     POST    change   factor
+  SMR selection         31.86    28.81     -3.05     0.90x
+  Slow ESS               0.66     0.83     +0.17     1.26x
+  Fast layer             0.43     0.19     -0.24     0.44x
+  SMR : fast layer       74:1   ->    153:1
+  SMR : slow ESS         49:1   ->     35:1
+
+EXCLUDING S4 (the b9 / L_BOP artifact)  (n=486)
+  axis                    PRE     POST    change   factor
+  SMR selection         11.95    10.83     -1.11     0.91x
+  Slow ESS               0.31     0.49     +0.17     1.55x
+  Fast layer             0.35     0.28     -0.07     0.80x
+  SMR : fast layer       34:1   ->     39:1
+  SMR : slow ESS         38:1   ->     22:1
+
+Slow-ESS mean score by option, POST (all 567):
+    64.49  Megapack 48u 187MW/749MWh
+    64.46  TENER 64u   200MW/400MWh
+    64.43  Na-ion 100u 200MW/350MWh
+    64.41  Megapack 38u 148MW/593MWh
+    64.31  TENER 48u   150MW/300MWh
+    64.30  Megapack 30u 117MW/468MWh
+    64.28  Na-ion 75u  150MW/263MWh
+    64.12  TENER 36u   113MW/225MWh
+    64.07  Na-ion 56u  112MW/196MWh
+
+Fast-layer mean score by option, POST:
+    65.30  Skeleton SkelGrid supercapacitor 24 MW
+    63.86  Active Power CleanSource flywheel 42.5 MW
+    63.79  Supercapacitor + flywheel 66.5 MW

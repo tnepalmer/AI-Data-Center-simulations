@@ -1,0 +1,101 @@
+{
+ "default": {
+  "ok": true,
+  "freq": {
+   "label": "BusFreq",
+   "n": 247,
+   "dt_ms": 33.33,
+   "f_fft_hz": 4.615,
+   "peaks": 75,
+   "sigma": -0.0024,
+   "zeta_fit": -0.0001,
+   "amp0": 0.1686
+  },
+  "former_P": {
+   "label": "REGF1 Pe",
+   "n": 247,
+   "dt_ms": 33.33,
+   "f_fft_hz": 4.615,
+   "peaks": 75,
+   "sigma": -0.0017,
+   "zeta_fit": -0.0001,
+   "amp0": 45.1758
+  },
+  "fast_P": {
+   "label": "REGCA1 Pe",
+   "n": 247,
+   "dt_ms": 33.33,
+   "f_fft_hz": 4.615,
+   "peaks": 75,
+   "sigma": -0.0017,
+   "zeta_fit": -0.0001,
+   "amp0": 29.5764
+  }
+ },
+ "rf0.06": {
+  "ok": true,
+  "freq": {
+   "label": "BusFreq",
+   "n": 247,
+   "dt_ms": 33.33,
+   "f_fft_hz": 4.615,
+   "peaks": 76,
+   "sigma": 0.005,
+   "zeta_fit": 0.0002,
+   "amp0": 0.2411
+  },
+  "former_P": {
+   "label": "REGF1 Pe",
+   "n": 247,
+   "dt_ms": 33.33,
+   "f_fft_hz": 4.615,
+   "peaks": 75,
+   "sigma": 0.0028,
+   "zeta_fit": 0.0001,
+   "amp0": 33.425
+  },
+  "fast_P": {
+   "label": "REGCA1 Pe",
+   "n": 247,
+   "dt_ms": 33.33,
+   "f_fft_hz": 4.615,
+   "peaks": 75,
+   "sigma": 0.0028,
+   "zeta_fit": 0.0001,
+   "amp0": 33.334
+  }
+ },
+ "Tr0.05": {
+  "ok": true,
+  "freq": {
+   "label": "BusFreq",
+   "n": 241,
+   "dt_ms": 33.33,
+   "f_fft_hz": 0.124,
+   "peaks": 13,
+   "sigma": 0.3819,
+   "zeta_fit": 0.4388,
+   "amp0": 0.1076
+  },
+  "former_P": {
+   "label": "REGF1 Pe",
+   "n": 241,
+   "dt_ms": 33.33,
+   "f_fft_hz": 0.124,
+   "peaks": 39,
+   "sigma": 0.4703,
+   "zeta_fit": 0.5153,
+   "amp0": 18.2229
+  },
+  "fast_P": {
+   "label": "REGCA1 Pe",
+   "n": 241,
+   "dt_ms": 33.33,
+   "f_fft_hz": 0.124,
+   "peaks": 40,
+   "sigma": 0.4791,
+   "zeta_fit": 0.5223,
+   "amp0": 6.8001
+  }
+ }
+}

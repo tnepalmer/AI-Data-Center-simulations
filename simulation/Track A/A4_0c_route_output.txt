@@ -1,0 +1,54 @@
+A4.0c  ROUTER VERIFICATION  --  every scenario now produces a real transient
+natrium, islanded, protection in the loop, ANDES 1.10.1, 2026-09-03
+============================================================================
+    scenario                  kind    load MW   dev mHz    nadir    f_max   OFmarg  UFLS  OF
+----------------------------------------------------------------------------------------------
+S1  AI training surge         dyn        98.3     443.5  59.5565  60.0045   +0.596     0   0
+S2  Grid islanding            s2        118.7     297.4  59.7320  60.2974   +0.303     0   0
+S3  Cooling failure           dyn       174.5     217.2  59.9960  60.2172   +0.383     0   0
+S4  Black start               dyn        50.6     898.0  59.1020  60.0025   +0.598     1   0
+S5  Inference marathon        dyn       155.4      51.6  59.9484  60.0399   +0.560     0   0
+S6  Training to inference     dyn       238.0    1038.9  59.9950  61.0389   -0.439     0   0
+S7  Partial SCRAM+reconnect   s7        192.5     673.6  59.3264  60.0757   +0.524     0   0
+
+BEFORE (A4.0b, same machine, same SMR):
+  S1 7.9   S2 300.3   S3 7.0   S4 7.0   S5 6.9   S6 7.2   S7 751.5   mHz
+  -> 5 of 7 INERT (405 of 567 sweep runs)
+
+S6 EXTENDED RUN (tf = 260 s)
+----------------------------------------------------------------------------
+  t=  5.00s  f= 60.0001 Hz      (pre-island)
+  t=  9.00s  f= 60.0064 Hz      (pre-event)
+  t= 15.00s  f= 60.0067 Hz
+  t= 30.00s  f= 60.2469 Hz
+  t= 45.00s  f= 60.4850 Hz
+  t= 60.00s  f= 60.7267 Hz      (ramp ends)
+  t= 70.00s  f= 60.8897 Hz
+  t= 80.00s  f= 60.9685 Hz
+  t= 89.00s  f= 60.9687 Hz
+  tail (260 s) f = 60.9687 Hz   <-- NO RETURN TO 60 Hz.  Droop only; no
+                                    secondary frequency restoration exists.
+
+  S6 hard drop, islanded, 260 s      f_max 61.0389 Hz
+      GEN_WECC_60.6      60.60 Hz (generator) EXCEEDED
+      OF1_1547           61.20 Hz (inverter ) margin +0.161 Hz
+      GEN_WECC_61.6      61.60 Hz (generator) margin +0.561 Hz
+      GEN_WECC_61.7      61.70 Hz (generator) margin +0.661 Hz
+      OF2_1547           62.00 Hz (inverter ) margin +0.961 Hz
+      >> TRIP GEN_WECC_60.6 at t=50.20s, held 209.8s >= 180.0s
+
+  Sanity check: 0.97/60 = 1.62 %.  150 MW rejected / ~500 MVA machine base
+  x 5 % droop = 1.5 %.  The offset is the droop characteristic, not an artefact.
+
+NULL TESTS
+----------------------------------------------------------------------------
+  flat, no island, no event            5.41 mHz
+  islanded, -25 MW step              289.99 mHz
+  islanded, +25 MW step              226.78 mHz
+  islanded, osc 0.5 Hz +/-30 MW      280.87 mHz
+  ratio ~ 50:1
+
+  andes_of null tests:
+    flat 60 Hz                        -> no trip
+    sustained 61.75 Hz for 5 s        -> TRIP GEN_WECC_61.7
+    single-sample 62.5 Hz spike       -> no trip (50 ms window, per PRC-024)

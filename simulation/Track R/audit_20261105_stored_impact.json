@@ -1,0 +1,1537 @@
+{
+  "scope": "8-hall catalogue A; offline diagnostics, no rescoring or simulations",
+  "settle_differences": [
+    {
+      "file": "001__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "001__S5_Inference_Marathon.json",
+      "old_min": 1.63,
+      "new_min": 2.52
+    },
+    {
+      "file": "001__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.33,
+      "new_min": 124.44
+    },
+    {
+      "file": "002__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "002__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.54
+    },
+    {
+      "file": "002__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.23,
+      "new_min": 124.44
+    },
+    {
+      "file": "003__S1_AI_Training_Surge.json",
+      "old_min": 1.9,
+      "new_min": 91.85
+    },
+    {
+      "file": "003__S5_Inference_Marathon.json",
+      "old_min": 1.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "003__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.12,
+      "new_min": 124.44
+    },
+    {
+      "file": "004__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "004__S5_Inference_Marathon.json",
+      "old_min": 1.63,
+      "new_min": 2.52
+    },
+    {
+      "file": "004__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.34,
+      "new_min": 124.44
+    },
+    {
+      "file": "005__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "005__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.54
+    },
+    {
+      "file": "005__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.23,
+      "new_min": 124.44
+    },
+    {
+      "file": "006__S1_AI_Training_Surge.json",
+      "old_min": 1.9,
+      "new_min": 91.85
+    },
+    {
+      "file": "006__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "006__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.11,
+      "new_min": 124.44
+    },
+    {
+      "file": "007__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "007__S5_Inference_Marathon.json",
+      "old_min": 1.63,
+      "new_min": 2.52
+    },
+    {
+      "file": "007__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.34,
+      "new_min": 124.44
+    },
+    {
+      "file": "008__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "008__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.54
+    },
+    {
+      "file": "008__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.23,
+      "new_min": 124.44
+    },
+    {
+      "file": "009__S1_AI_Training_Surge.json",
+      "old_min": 1.9,
+      "new_min": 91.85
+    },
+    {
+      "file": "009__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "009__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.11,
+      "new_min": 124.44
+    },
+    {
+      "file": "010__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "010__S5_Inference_Marathon.json",
+      "old_min": 1.63,
+      "new_min": 2.53
+    },
+    {
+      "file": "010__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.17,
+      "new_min": 124.44
+    },
+    {
+      "file": "011__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "011__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.55
+    },
+    {
+      "file": "011__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.11,
+      "new_min": 124.44
+    },
+    {
+      "file": "012__S1_AI_Training_Surge.json",
+      "old_min": 1.9,
+      "new_min": 91.85
+    },
+    {
+      "file": "012__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "012__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.07,
+      "new_min": 124.44
+    },
+    {
+      "file": "013__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "013__S5_Inference_Marathon.json",
+      "old_min": 1.63,
+      "new_min": 2.53
+    },
+    {
+      "file": "013__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.2,
+      "new_min": 124.44
+    },
+    {
+      "file": "014__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "014__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.55
+    },
+    {
+      "file": "014__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.11,
+      "new_min": 124.44
+    },
+    {
+      "file": "015__S1_AI_Training_Surge.json",
+      "old_min": 1.9,
+      "new_min": 91.85
+    },
+    {
+      "file": "015__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "015__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.05,
+      "new_min": 124.44
+    },
+    {
+      "file": "016__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "016__S5_Inference_Marathon.json",
+      "old_min": 1.63,
+      "new_min": 2.53
+    },
+    {
+      "file": "016__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.2,
+      "new_min": 124.44
+    },
+    {
+      "file": "017__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "017__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.55
+    },
+    {
+      "file": "017__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.11,
+      "new_min": 124.44
+    },
+    {
+      "file": "018__S1_AI_Training_Surge.json",
+      "old_min": 1.9,
+      "new_min": 91.85
+    },
+    {
+      "file": "018__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "018__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.05,
+      "new_min": 124.44
+    },
+    {
+      "file": "019__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.84
+    },
+    {
+      "file": "019__S5_Inference_Marathon.json",
+      "old_min": 1.64,
+      "new_min": 2.55
+    },
+    {
+      "file": "019__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.12,
+      "new_min": 124.44
+    },
+    {
+      "file": "020__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.84
+    },
+    {
+      "file": "020__S5_Inference_Marathon.json",
+      "old_min": 1.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "020__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.08,
+      "new_min": 124.44
+    },
+    {
+      "file": "021__S1_AI_Training_Surge.json",
+      "old_min": 0.93,
+      "new_min": 90.84
+    },
+    {
+      "file": "021__S5_Inference_Marathon.json",
+      "old_min": 1.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "021__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.0,
+      "new_min": 124.44
+    },
+    {
+      "file": "022__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "022__S5_Inference_Marathon.json",
+      "old_min": 1.64,
+      "new_min": 2.55
+    },
+    {
+      "file": "022__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.13,
+      "new_min": 124.44
+    },
+    {
+      "file": "023__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.84
+    },
+    {
+      "file": "023__S5_Inference_Marathon.json",
+      "old_min": 1.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "023__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.08,
+      "new_min": 124.44
+    },
+    {
+      "file": "024__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.84
+    },
+    {
+      "file": "024__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "024__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.0,
+      "new_min": 124.44
+    },
+    {
+      "file": "025__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.85
+    },
+    {
+      "file": "025__S5_Inference_Marathon.json",
+      "old_min": 1.64,
+      "new_min": 2.55
+    },
+    {
+      "file": "025__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.13,
+      "new_min": 124.44
+    },
+    {
+      "file": "026__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.84
+    },
+    {
+      "file": "026__S5_Inference_Marathon.json",
+      "old_min": 1.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "026__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.08,
+      "new_min": 124.44
+    },
+    {
+      "file": "027__S1_AI_Training_Surge.json",
+      "old_min": 1.91,
+      "new_min": 91.84
+    },
+    {
+      "file": "027__S5_Inference_Marathon.json",
+      "old_min": 0.64,
+      "new_min": 2.56
+    },
+    {
+      "file": "027__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.0,
+      "new_min": 124.44
+    },
+    {
+      "file": "028__S1_AI_Training_Surge.json",
+      "old_min": 1.93,
+      "new_min": 91.89
+    },
+    {
+      "file": "028__S5_Inference_Marathon.json",
+      "old_min": 1.66,
+      "new_min": 2.69
+    },
+    {
+      "file": "029__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.89
+    },
+    {
+      "file": "029__S5_Inference_Marathon.json",
+      "old_min": 1.68,
+      "new_min": 2.75
+    },
+    {
+      "file": "029__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 31.98
+    },
+    {
+      "file": "030__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.9
+    },
+    {
+      "file": "030__S5_Inference_Marathon.json",
+      "old_min": 1.7,
+      "new_min": 2.79
+    },
+    {
+      "file": "030__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 3.98,
+      "new_min": 29.98
+    },
+    {
+      "file": "031__S1_AI_Training_Surge.json",
+      "old_min": 1.93,
+      "new_min": 91.89
+    },
+    {
+      "file": "031__S5_Inference_Marathon.json",
+      "old_min": 1.66,
+      "new_min": 2.68
+    },
+    {
+      "file": "032__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.89
+    },
+    {
+      "file": "032__S5_Inference_Marathon.json",
+      "old_min": 1.68,
+      "new_min": 2.75
+    },
+    {
+      "file": "032__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 79.98
+    },
+    {
+      "file": "033__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.9
+    },
+    {
+      "file": "033__S5_Inference_Marathon.json",
+      "old_min": 0.7,
+      "new_min": 2.81
+    },
+    {
+      "file": "033__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 74.98
+    },
+    {
+      "file": "034__S1_AI_Training_Surge.json",
+      "old_min": 1.93,
+      "new_min": 91.89
+    },
+    {
+      "file": "034__S5_Inference_Marathon.json",
+      "old_min": 1.66,
+      "new_min": 2.68
+    },
+    {
+      "file": "035__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.89
+    },
+    {
+      "file": "035__S5_Inference_Marathon.json",
+      "old_min": 1.68,
+      "new_min": 2.75
+    },
+    {
+      "file": "035__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 2.98,
+      "new_min": 83.98
+    },
+    {
+      "file": "036__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.9
+    },
+    {
+      "file": "036__S5_Inference_Marathon.json",
+      "old_min": 0.7,
+      "new_min": 2.81
+    },
+    {
+      "file": "036__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 3.98,
+      "new_min": 82.98
+    },
+    {
+      "file": "037__S1_AI_Training_Surge.json",
+      "old_min": 1.93,
+      "new_min": 91.89
+    },
+    {
+      "file": "037__S5_Inference_Marathon.json",
+      "old_min": 1.67,
+      "new_min": 2.73
+    },
+    {
+      "file": "038__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.9
+    },
+    {
+      "file": "038__S5_Inference_Marathon.json",
+      "old_min": 1.69,
+      "new_min": 2.77
+    },
+    {
+      "file": "038__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 31.98
+    },
+    {
+      "file": "039__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.9
+    },
+    {
+      "file": "039__S5_Inference_Marathon.json",
+      "old_min": 1.7,
+      "new_min": 2.81
+    },
+    {
+      "file": "039__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 3.98,
+      "new_min": 29.98
+    },
+    {
+      "file": "040__S1_AI_Training_Surge.json",
+      "old_min": 1.93,
+      "new_min": 91.89
+    },
+    {
+      "file": "040__S5_Inference_Marathon.json",
+      "old_min": 1.67,
+      "new_min": 2.72
+    },
+    {
+      "file": "041__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.9
+    },
+    {
+      "file": "041__S5_Inference_Marathon.json",
+      "old_min": 1.69,
+      "new_min": 2.78
+    },
+    {
+      "file": "041__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 79.98
+    },
+    {
+      "file": "042__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.9
+    },
+    {
+      "file": "042__S5_Inference_Marathon.json",
+      "old_min": 0.7,
+      "new_min": 2.82
+    },
+    {
+      "file": "042__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 74.98
+    },
+    {
+      "file": "043__S1_AI_Training_Surge.json",
+      "old_min": 1.93,
+      "new_min": 91.89
+    },
+    {
+      "file": "043__S5_Inference_Marathon.json",
+      "old_min": 1.67,
+      "new_min": 2.72
+    },
+    {
+      "file": "044__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.9
+    },
+    {
+      "file": "044__S5_Inference_Marathon.json",
+      "old_min": 1.69,
+      "new_min": 2.78
+    },
+    {
+      "file": "044__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 2.98,
+      "new_min": 83.98
+    },
+    {
+      "file": "045__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.9
+    },
+    {
+      "file": "045__S5_Inference_Marathon.json",
+      "old_min": 0.7,
+      "new_min": 2.82
+    },
+    {
+      "file": "045__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 3.98,
+      "new_min": 82.98
+    },
+    {
+      "file": "046__S1_AI_Training_Surge.json",
+      "old_min": 1.93,
+      "new_min": 91.89
+    },
+    {
+      "file": "046__S5_Inference_Marathon.json",
+      "old_min": 1.69,
+      "new_min": 2.76
+    },
+    {
+      "file": "047__S1_AI_Training_Surge.json",
+      "old_min": 0.94,
+      "new_min": 90.89
+    },
+    {
+      "file": "047__S5_Inference_Marathon.json",
+      "old_min": 1.7,
+      "new_min": 2.8
+    },
+    {
+      "file": "047__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 31.98
+    },
+    {
+      "file": "048__S1_AI_Training_Surge.json",
+      "old_min": 1.93,
+      "new_min": 91.89
+    },
+    {
+      "file": "048__S5_Inference_Marathon.json",
+      "old_min": 0.71,
+      "new_min": 2.82
+    },
+    {
+      "file": "048__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 3.98,
+      "new_min": 29.98
+    },
+    {
+      "file": "049__S1_AI_Training_Surge.json",
+      "old_min": 1.93,
+      "new_min": 91.89
+    },
+    {
+      "file": "049__S5_Inference_Marathon.json",
+      "old_min": 1.69,
+      "new_min": 2.76
+    },
+    {
+      "file": "050__S1_AI_Training_Surge.json",
+      "old_min": 0.93,
+      "new_min": 90.89
+    },
+    {
+      "file": "050__S5_Inference_Marathon.json",
+      "old_min": 1.7,
+      "new_min": 2.8
+    },
+    {
+      "file": "050__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 79.98
+    },
+    {
+      "file": "051__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.9
+    },
+    {
+      "file": "051__S5_Inference_Marathon.json",
+      "old_min": 0.71,
+      "new_min": 2.83
+    },
+    {
+      "file": "051__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 74.98
+    },
+    {
+      "file": "052__S1_AI_Training_Surge.json",
+      "old_min": 1.93,
+      "new_min": 91.89
+    },
+    {
+      "file": "052__S5_Inference_Marathon.json",
+      "old_min": 1.69,
+      "new_min": 2.76
+    },
+    {
+      "file": "053__S1_AI_Training_Surge.json",
+      "old_min": 0.93,
+      "new_min": 90.89
+    },
+    {
+      "file": "053__S5_Inference_Marathon.json",
+      "old_min": 1.7,
+      "new_min": 2.8
+    },
+    {
+      "file": "053__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 2.98,
+      "new_min": 83.98
+    },
+    {
+      "file": "054__S1_AI_Training_Surge.json",
+      "old_min": 1.92,
+      "new_min": 91.9
+    },
+    {
+      "file": "054__S5_Inference_Marathon.json",
+      "old_min": 0.71,
+      "new_min": 2.83
+    },
+    {
+      "file": "054__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 3.98,
+      "new_min": 82.98
+    },
+    {
+      "file": "055__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.77
+    },
+    {
+      "file": "055__S5_Inference_Marathon.json",
+      "old_min": 0.44,
+      "new_min": 1.74
+    },
+    {
+      "file": "056__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.76
+    },
+    {
+      "file": "056__S5_Inference_Marathon.json",
+      "old_min": 0.44,
+      "new_min": 1.76
+    },
+    {
+      "file": "056__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 5.97,
+      "new_min": 32.97
+    },
+    {
+      "file": "057__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.76
+    },
+    {
+      "file": "057__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.76
+    },
+    {
+      "file": "057__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 32.97
+    },
+    {
+      "file": "058__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.77
+    },
+    {
+      "file": "058__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.74
+    },
+    {
+      "file": "059__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.76
+    },
+    {
+      "file": "059__S5_Inference_Marathon.json",
+      "old_min": 0.44,
+      "new_min": 1.76
+    },
+    {
+      "file": "059__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.0,
+      "new_min": 78.45
+    },
+    {
+      "file": "060__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.75
+    },
+    {
+      "file": "060__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.78
+    },
+    {
+      "file": "060__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 3.97,
+      "new_min": 77.97
+    },
+    {
+      "file": "061__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.77
+    },
+    {
+      "file": "061__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.74
+    },
+    {
+      "file": "062__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.76
+    },
+    {
+      "file": "062__S5_Inference_Marathon.json",
+      "old_min": 0.44,
+      "new_min": 1.76
+    },
+    {
+      "file": "062__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 2.97,
+      "new_min": 85.97
+    },
+    {
+      "file": "063__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.75
+    },
+    {
+      "file": "063__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.78
+    },
+    {
+      "file": "063__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.97,
+      "new_min": 85.97
+    },
+    {
+      "file": "064__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.78
+    },
+    {
+      "file": "064__S5_Inference_Marathon.json",
+      "old_min": 1.43,
+      "new_min": 1.75
+    },
+    {
+      "file": "065__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.77
+    },
+    {
+      "file": "065__S5_Inference_Marathon.json",
+      "old_min": 0.44,
+      "new_min": 1.76
+    },
+    {
+      "file": "065__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 5.97,
+      "new_min": 32.97
+    },
+    {
+      "file": "066__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.76
+    },
+    {
+      "file": "066__S5_Inference_Marathon.json",
+      "old_min": 0.44,
+      "new_min": 1.78
+    },
+    {
+      "file": "066__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 32.97
+    },
+    {
+      "file": "067__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.78
+    },
+    {
+      "file": "067__S5_Inference_Marathon.json",
+      "old_min": 1.43,
+      "new_min": 1.74
+    },
+    {
+      "file": "068__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.77
+    },
+    {
+      "file": "068__S5_Inference_Marathon.json",
+      "old_min": 0.44,
+      "new_min": 1.76
+    },
+    {
+      "file": "068__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.0,
+      "new_min": 78.45
+    },
+    {
+      "file": "069__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.76
+    },
+    {
+      "file": "069__S5_Inference_Marathon.json",
+      "old_min": 0.44,
+      "new_min": 1.78
+    },
+    {
+      "file": "069__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 3.97,
+      "new_min": 77.97
+    },
+    {
+      "file": "070__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.78
+    },
+    {
+      "file": "070__S5_Inference_Marathon.json",
+      "old_min": 1.43,
+      "new_min": 1.74
+    },
+    {
+      "file": "071__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.77
+    },
+    {
+      "file": "071__S5_Inference_Marathon.json",
+      "old_min": 0.44,
+      "new_min": 1.76
+    },
+    {
+      "file": "071__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 2.97,
+      "new_min": 85.97
+    },
+    {
+      "file": "072__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.76
+    },
+    {
+      "file": "072__S5_Inference_Marathon.json",
+      "old_min": 0.44,
+      "new_min": 1.78
+    },
+    {
+      "file": "072__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.97,
+      "new_min": 85.97
+    },
+    {
+      "file": "073__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.77
+    },
+    {
+      "file": "073__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.75
+    },
+    {
+      "file": "074__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.76
+    },
+    {
+      "file": "074__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.77
+    },
+    {
+      "file": "074__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 5.97,
+      "new_min": 32.97
+    },
+    {
+      "file": "075__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.76
+    },
+    {
+      "file": "075__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.78
+    },
+    {
+      "file": "075__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 0.98,
+      "new_min": 32.97
+    },
+    {
+      "file": "076__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.77
+    },
+    {
+      "file": "076__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.75
+    },
+    {
+      "file": "077__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.76
+    },
+    {
+      "file": "077__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.76
+    },
+    {
+      "file": "077__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.0,
+      "new_min": 78.45
+    },
+    {
+      "file": "078__S1_AI_Training_Surge.json",
+      "old_min": 1.81,
+      "new_min": 91.75
+    },
+    {
+      "file": "078__S5_Inference_Marathon.json",
+      "old_min": 1.45,
+      "new_min": 1.78
+    },
+    {
+      "file": "078__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 3.97,
+      "new_min": 77.97
+    },
+    {
+      "file": "079__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.77
+    },
+    {
+      "file": "079__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.75
+    },
+    {
+      "file": "080__S1_AI_Training_Surge.json",
+      "old_min": 1.82,
+      "new_min": 91.76
+    },
+    {
+      "file": "080__S5_Inference_Marathon.json",
+      "old_min": 1.44,
+      "new_min": 1.76
+    },
+    {
+      "file": "080__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 2.97,
+      "new_min": 85.97
+    },
+    {
+      "file": "081__S1_AI_Training_Surge.json",
+      "old_min": 1.81,
+      "new_min": 91.75
+    },
+    {
+      "file": "081__S5_Inference_Marathon.json",
+      "old_min": 1.45,
+      "new_min": 1.78
+    },
+    {
+      "file": "081__S7a_Prompt_Restart_(cause_known).json",
+      "old_min": 1.97,
+      "new_min": 85.97
+    }
+  ],
+  "second_window_maxima": [
+    {
+      "file": "001__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3418,
+      "reported_max_hz": 60.1929
+    },
+    {
+      "file": "002__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3398,
+      "reported_max_hz": 60.2956
+    },
+    {
+      "file": "003__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3434,
+      "reported_max_hz": 60.3763
+    },
+    {
+      "file": "004__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3436,
+      "reported_max_hz": 60.1754
+    },
+    {
+      "file": "005__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3399,
+      "reported_max_hz": 60.3005
+    },
+    {
+      "file": "006__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3453,
+      "reported_max_hz": 60.3909
+    },
+    {
+      "file": "007__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3438,
+      "reported_max_hz": 60.1754
+    },
+    {
+      "file": "008__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3399,
+      "reported_max_hz": 60.3005
+    },
+    {
+      "file": "009__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3453,
+      "reported_max_hz": 60.3909
+    },
+    {
+      "file": "010__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.344,
+      "reported_max_hz": 60.1935
+    },
+    {
+      "file": "011__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3411,
+      "reported_max_hz": 60.237
+    },
+    {
+      "file": "012__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3438,
+      "reported_max_hz": 60.2661
+    },
+    {
+      "file": "013__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3461,
+      "reported_max_hz": 60.1868
+    },
+    {
+      "file": "014__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3411,
+      "reported_max_hz": 60.2386
+    },
+    {
+      "file": "015__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3452,
+      "reported_max_hz": 60.2738
+    },
+    {
+      "file": "016__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3463,
+      "reported_max_hz": 60.1868
+    },
+    {
+      "file": "017__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3411,
+      "reported_max_hz": 60.2386
+    },
+    {
+      "file": "018__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3452,
+      "reported_max_hz": 60.2738
+    },
+    {
+      "file": "019__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3295,
+      "reported_max_hz": 60.1716
+    },
+    {
+      "file": "020__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3238,
+      "reported_max_hz": 60.199
+    },
+    {
+      "file": "021__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3194,
+      "reported_max_hz": 60.2473
+    },
+    {
+      "file": "022__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.332,
+      "reported_max_hz": 60.1731
+    },
+    {
+      "file": "023__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3236,
+      "reported_max_hz": 60.2016
+    },
+    {
+      "file": "024__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3236,
+      "reported_max_hz": 60.2598
+    },
+    {
+      "file": "025__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3322,
+      "reported_max_hz": 60.1731
+    },
+    {
+      "file": "026__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3236,
+      "reported_max_hz": 60.2016
+    },
+    {
+      "file": "027__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.3236,
+      "reported_max_hz": 60.2598
+    },
+    {
+      "file": "028__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4552,
+      "reported_max_hz": 60.2701
+    },
+    {
+      "file": "029__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4685,
+      "reported_max_hz": 60.4128
+    },
+    {
+      "file": "030__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4815,
+      "reported_max_hz": 60.5208
+    },
+    {
+      "file": "031__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4531,
+      "reported_max_hz": 60.2451
+    },
+    {
+      "file": "032__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4692,
+      "reported_max_hz": 60.4198
+    },
+    {
+      "file": "033__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4847,
+      "reported_max_hz": 60.5476
+    },
+    {
+      "file": "034__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4531,
+      "reported_max_hz": 60.2425
+    },
+    {
+      "file": "035__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4692,
+      "reported_max_hz": 60.4198
+    },
+    {
+      "file": "036__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4847,
+      "reported_max_hz": 60.5476
+    },
+    {
+      "file": "037__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4688,
+      "reported_max_hz": 60.2016
+    },
+    {
+      "file": "038__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4817,
+      "reported_max_hz": 60.2482
+    },
+    {
+      "file": "039__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.493,
+      "reported_max_hz": 60.2991
+    },
+    {
+      "file": "040__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4669,
+      "reported_max_hz": 60.1938
+    },
+    {
+      "file": "041__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4823,
+      "reported_max_hz": 60.2506
+    },
+    {
+      "file": "042__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4963,
+      "reported_max_hz": 60.3138
+    },
+    {
+      "file": "043__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4669,
+      "reported_max_hz": 60.193
+    },
+    {
+      "file": "044__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4823,
+      "reported_max_hz": 60.2506
+    },
+    {
+      "file": "045__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4963,
+      "reported_max_hz": 60.3138
+    },
+    {
+      "file": "046__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4571,
+      "reported_max_hz": 60.2566
+    },
+    {
+      "file": "047__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4673,
+      "reported_max_hz": 60.3069
+    },
+    {
+      "file": "048__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4779,
+      "reported_max_hz": 60.353
+    },
+    {
+      "file": "049__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4555,
+      "reported_max_hz": 60.2475
+    },
+    {
+      "file": "050__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4678,
+      "reported_max_hz": 60.3093
+    },
+    {
+      "file": "051__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4808,
+      "reported_max_hz": 60.3645
+    },
+    {
+      "file": "052__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4555,
+      "reported_max_hz": 60.2464
+    },
+    {
+      "file": "053__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4678,
+      "reported_max_hz": 60.3093
+    },
+    {
+      "file": "054__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.4808,
+      "reported_max_hz": 60.3645
+    },
+    {
+      "file": "055__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2176,
+      "reported_max_hz": 60.2718
+    },
+    {
+      "file": "056__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2124,
+      "reported_max_hz": 60.2708
+    },
+    {
+      "file": "057__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2055,
+      "reported_max_hz": 60.2713
+    },
+    {
+      "file": "058__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2184,
+      "reported_max_hz": 60.2725
+    },
+    {
+      "file": "059__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2121,
+      "reported_max_hz": 60.2709
+    },
+    {
+      "file": "060__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2033,
+      "reported_max_hz": 60.2712
+    },
+    {
+      "file": "061__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2184,
+      "reported_max_hz": 60.2725
+    },
+    {
+      "file": "062__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2121,
+      "reported_max_hz": 60.2709
+    },
+    {
+      "file": "063__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2033,
+      "reported_max_hz": 60.2712
+    },
+    {
+      "file": "064__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2228,
+      "reported_max_hz": 60.2717
+    },
+    {
+      "file": "065__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.217,
+      "reported_max_hz": 60.2728
+    },
+    {
+      "file": "066__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2097,
+      "reported_max_hz": 60.2718
+    },
+    {
+      "file": "067__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2236,
+      "reported_max_hz": 60.2715
+    },
+    {
+      "file": "068__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2167,
+      "reported_max_hz": 60.2728
+    },
+    {
+      "file": "069__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2074,
+      "reported_max_hz": 60.2713
+    },
+    {
+      "file": "070__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2237,
+      "reported_max_hz": 60.2715
+    },
+    {
+      "file": "071__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2167,
+      "reported_max_hz": 60.2728
+    },
+    {
+      "file": "072__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2074,
+      "reported_max_hz": 60.2713
+    },
+    {
+      "file": "073__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2182,
+      "reported_max_hz": 60.2724
+    },
+    {
+      "file": "074__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2124,
+      "reported_max_hz": 60.273
+    },
+    {
+      "file": "075__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2052,
+      "reported_max_hz": 60.2708
+    },
+    {
+      "file": "076__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.219,
+      "reported_max_hz": 60.2723
+    },
+    {
+      "file": "077__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.212,
+      "reported_max_hz": 60.2729
+    },
+    {
+      "file": "078__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2031,
+      "reported_max_hz": 60.2699
+    },
+    {
+      "file": "079__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2191,
+      "reported_max_hz": 60.2723
+    },
+    {
+      "file": "080__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.212,
+      "reported_max_hz": 60.2729
+    },
+    {
+      "file": "081__S1_AI_Training_Surge.json",
+      "second_max_hz": 60.2031,
+      "reported_max_hz": 60.2699
+    }
+  ]
+}

@@ -1,0 +1,1168 @@
+{
+ "rec_verdicts": [
+  360,
+  124,
+  164
+ ],
+ "rec_collapses": 54,
+ "rec_fail_protection": 110,
+ "rec_top5": [
+  [
+   76.27,
+   "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 64u   200MW/400MWh"
+  ],
+  [
+   76.27,
+   "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Na-ion 100u 200MW/350MWh"
+  ],
+  [
+   76.25,
+   "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh"
+  ],
+  [
+   76.19,
+   "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 38u 148MW/593MWh"
+  ],
+  [
+   76.18,
+   "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | TENER 48u   150MW/300MWh"
+  ]
+ ],
+ "rec_reactor_means": {
+  "BWRX-300": 57.11,
+  "Natrium": 72.53,
+  "NuScale": 75.94
+ },
+ "rec_fast_means": {
+  "Both": 68.56,
+  "Flywheel": 68.85,
+  "Supercap": 68.17
+ },
+ "rec_spreads": [
+  18.8,
+  0.7,
+  0.8
+ ],
+ "rec_best_per_reactor": {
+  "BWRX-300": 57.95,
+  "Natrium": 73.02,
+  "NuScale": 76.27
+ },
+ "scn_A": {
+  "S1": {
+   "NuScale": {
+    "mean": 71.31,
+    "P": 0,
+    "D": 27,
+    "F": 0,
+    "lo": 70.9,
+    "hi": 71.8,
+    "fmin": [
+     59.451,
+     59.527
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 71.74,
+    "P": 0,
+    "D": 27,
+    "F": 0,
+    "lo": 71.3,
+    "hi": 72.3,
+    "fmin": [
+     59.503,
+     59.571
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 67.05,
+    "P": 0,
+    "D": 25,
+    "F": 2,
+    "lo": 40.3,
+    "hi": 69.7,
+    "fmin": [
+     59.29,
+     59.397
+    ],
+    "st1": 2,
+    "st2": 0,
+    "coll": 0
+   },
+   "all": {
+    "lo": 40.3,
+    "hi": 72.3,
+    "P": 0,
+    "F": 2
+   }
+  },
+  "S2": {
+   "NuScale": {
+    "mean": 79.47,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 79.2,
+    "hi": 79.7,
+    "fmin": [
+     59.714,
+     59.746
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 79.84,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 79.7,
+    "hi": 80.0,
+    "fmin": [
+     59.725,
+     59.753
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 77.6,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 77.1,
+    "hi": 78.2,
+    "fmin": [
+     59.653,
+     59.699
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "all": {
+    "lo": 77.1,
+    "hi": 80.0,
+    "P": 81,
+    "F": 0
+   }
+  },
+  "S3": {
+   "NuScale": {
+    "mean": 83.74,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 83.7,
+    "hi": 83.8,
+    "fmin": [
+     59.996,
+     59.996
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 83.78,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 83.7,
+    "hi": 83.8,
+    "fmin": [
+     59.995,
+     59.995
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 83.15,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 83.0,
+    "hi": 83.3,
+    "fmin": [
+     59.995,
+     59.995
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "all": {
+    "lo": 83.0,
+    "hi": 83.8,
+    "P": 81,
+    "F": 0
+   }
+  },
+  "S4": {
+   "NuScale": {
+    "mean": 42.16,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 41.9,
+    "hi": 42.6,
+    "fmin": [
+     59.054,
+     59.112
+    ],
+    "st1": 27,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 42.57,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 42.5,
+    "hi": 42.7,
+    "fmin": [
+     59.104,
+     59.154
+    ],
+    "st1": 27,
+    "st2": 0,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 41.5,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 41.2,
+    "hi": 42.0,
+    "fmin": [
+     58.82,
+     58.903
+    ],
+    "st1": 27,
+    "st2": 0,
+    "coll": 0
+   },
+   "all": {
+    "lo": 41.2,
+    "hi": 42.7,
+    "P": 0,
+    "F": 81
+   }
+  },
+  "S5": {
+   "NuScale": {
+    "mean": 86.27,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 86.2,
+    "hi": 86.4,
+    "fmin": [
+     59.857,
+     59.864
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 86.39,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 86.2,
+    "hi": 86.7,
+    "fmin": [
+     59.858,
+     59.862
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 85.44,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 85.2,
+    "hi": 85.7,
+    "fmin": [
+     59.825,
+     59.843
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "all": {
+    "lo": 85.2,
+    "hi": 86.7,
+    "P": 81,
+    "F": 0
+   }
+  },
+  "S6": {
+   "NuScale": {
+    "mean": 76.57,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 75.8,
+    "hi": 78.0,
+    "fmin": [
+     59.995,
+     59.995
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 77.39,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 77.3,
+    "hi": 77.4,
+    "fmin": [
+     59.994,
+     59.994
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 73.56,
+    "P": 9,
+    "D": 18,
+    "F": 0,
+    "lo": 72.0,
+    "hi": 76.6,
+    "fmin": [
+     59.993,
+     59.993
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "all": {
+    "lo": 72.0,
+    "hi": 78.0,
+    "P": 63,
+    "F": 0
+   }
+  },
+  "S7a": {
+   "NuScale": {
+    "mean": 73.42,
+    "P": 0,
+    "D": 27,
+    "F": 0,
+    "lo": 72.4,
+    "hi": 74.4,
+    "fmin": [
+     59.389,
+     59.551
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 42.57,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 41.7,
+    "hi": 42.8,
+    "fmin": [
+     58.391,
+     58.55
+    ],
+    "st1": 27,
+    "st2": 16,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 0.0,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 0.0,
+    "hi": 0.0,
+    "fmin": null,
+    "st1": 27,
+    "st2": 27,
+    "coll": 27
+   },
+   "all": {
+    "lo": 0.0,
+    "hi": 74.4,
+    "P": 0,
+    "F": 54
+   }
+  },
+  "S7b": {
+   "NuScale": {
+    "mean": 100.0,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "fmin": null,
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 93.8,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 91.4,
+    "hi": 98.1,
+    "fmin": null,
+    "st1": 27,
+    "st2": 16,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 0.0,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 0.0,
+    "hi": 0.0,
+    "fmin": null,
+    "st1": 27,
+    "st2": 27,
+    "coll": 27
+   },
+   "all": {
+    "lo": 0.0,
+    "hi": 100.0,
+    "P": 54,
+    "F": 27
+   }
+  }
+ },
+ "scn_B": {
+  "S1": {
+   "NuScale": {
+    "mean": 71.08,
+    "P": 0,
+    "D": 27,
+    "F": 0,
+    "lo": 70.6,
+    "hi": 71.5,
+    "fmin": [
+     59.451,
+     59.527
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 71.44,
+    "P": 0,
+    "D": 27,
+    "F": 0,
+    "lo": 71.0,
+    "hi": 72.0,
+    "fmin": [
+     59.503,
+     59.571
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 66.81,
+    "P": 0,
+    "D": 25,
+    "F": 2,
+    "lo": 40.3,
+    "hi": 69.4,
+    "fmin": [
+     59.29,
+     59.397
+    ],
+    "st1": 2,
+    "st2": 0,
+    "coll": 0
+   },
+   "all": {
+    "lo": 40.3,
+    "hi": 72.0,
+    "P": 0,
+    "F": 2
+   }
+  },
+  "S3": {
+   "NuScale": {
+    "mean": 83.41,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 83.3,
+    "hi": 83.5,
+    "fmin": [
+     59.996,
+     59.996
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 83.29,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 83.2,
+    "hi": 83.3,
+    "fmin": [
+     59.995,
+     59.995
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 82.87,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 82.7,
+    "hi": 83.0,
+    "fmin": [
+     59.995,
+     59.995
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "all": {
+    "lo": 82.7,
+    "hi": 83.5,
+    "P": 81,
+    "F": 0
+   }
+  },
+  "S4": {
+   "NuScale": {
+    "mean": 42.23,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 42.0,
+    "hi": 42.6,
+    "fmin": [
+     59.054,
+     59.112
+    ],
+    "st1": 27,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 42.48,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 42.4,
+    "hi": 42.6,
+    "fmin": [
+     59.104,
+     59.154
+    ],
+    "st1": 27,
+    "st2": 0,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 41.49,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 41.2,
+    "hi": 42.0,
+    "fmin": [
+     58.82,
+     58.903
+    ],
+    "st1": 27,
+    "st2": 0,
+    "coll": 0
+   },
+   "all": {
+    "lo": 41.2,
+    "hi": 42.6,
+    "P": 0,
+    "F": 81
+   }
+  },
+  "S5": {
+   "NuScale": {
+    "mean": 86.27,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 86.2,
+    "hi": 86.4,
+    "fmin": [
+     59.857,
+     59.864
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 86.37,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 86.2,
+    "hi": 86.7,
+    "fmin": [
+     59.858,
+     59.862
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 85.39,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 85.2,
+    "hi": 85.6,
+    "fmin": [
+     59.825,
+     59.843
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "all": {
+    "lo": 85.2,
+    "hi": 86.7,
+    "P": 81,
+    "F": 0
+   }
+  },
+  "S6": {
+   "NuScale": {
+    "mean": 76.21,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 75.5,
+    "hi": 77.5,
+    "fmin": [
+     59.995,
+     59.995
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 77.0,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 77.0,
+    "hi": 77.0,
+    "fmin": [
+     59.994,
+     59.994
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 73.25,
+    "P": 9,
+    "D": 18,
+    "F": 0,
+    "lo": 71.7,
+    "hi": 76.2,
+    "fmin": [
+     59.993,
+     59.993
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "all": {
+    "lo": 71.7,
+    "hi": 77.5,
+    "P": 63,
+    "F": 0
+   }
+  },
+  "S7a": {
+   "NuScale": {
+    "mean": 69.8,
+    "P": 0,
+    "D": 27,
+    "F": 0,
+    "lo": 68.7,
+    "hi": 70.7,
+    "fmin": [
+     59.389,
+     59.551
+    ],
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 41.99,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 41.3,
+    "hi": 42.2,
+    "fmin": [
+     58.391,
+     58.55
+    ],
+    "st1": 27,
+    "st2": 16,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 0.0,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 0.0,
+    "hi": 0.0,
+    "fmin": null,
+    "st1": 27,
+    "st2": 27,
+    "coll": 27
+   },
+   "all": {
+    "lo": 0.0,
+    "hi": 70.7,
+    "P": 0,
+    "F": 54
+   }
+  },
+  "S7b": {
+   "NuScale": {
+    "mean": 100.0,
+    "P": 27,
+    "D": 0,
+    "F": 0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "fmin": null,
+    "st1": 0,
+    "st2": 0,
+    "coll": 0
+   },
+   "Natrium": {
+    "mean": 31.41,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 27.6,
+    "hi": 37.6,
+    "fmin": null,
+    "st1": 27,
+    "st2": 16,
+    "coll": 0
+   },
+   "BWRX-300": {
+    "mean": 0.0,
+    "P": 0,
+    "D": 0,
+    "F": 27,
+    "lo": 0.0,
+    "hi": 0.0,
+    "fmin": null,
+    "st1": 27,
+    "st2": 27,
+    "coll": 27
+   },
+   "all": {
+    "lo": 0.0,
+    "hi": 100.0,
+    "P": 27,
+    "F": 54
+   }
+  }
+ },
+ "islanding_cost_7": 2.72,
+ "rec_vmin_8h": 0.9561,
+ "all_vmin": 0.8962,
+ "cat_means_A": {
+  "NuScale": [
+   79.92,
+   76.27,
+   75.94,
+   75.29,
+   73.77,
+   56.81
+  ],
+  "Natrium": [
+   77.51,
+   73.16,
+   72.53,
+   71.92,
+   70.37,
+   58.17
+  ],
+  "BWRX-300": [
+   58.57,
+   57.93,
+   57.11,
+   53.93,
+   50.06,
+   46.68
+  ]
+ },
+ "S4_fail_cat": {
+  "NuScale": 0.87,
+  "Natrium": 0.83,
+  "BWRX-300": 1.0
+ },
+ "S4_fail_gfm": {
+  "NuScale": 0.83,
+  "Natrium": 0.17,
+  "BWRX-300": 0.0
+ },
+ "S7a_fail_bwrx": {
+  "false": 1.0,
+  "true": 1.0
+ },
+ "bwrx_gfm_S1_S4_verdicts": {
+  "S1": {
+   "(6, 'PASS')": 8,
+   "(7, 'PASS')": 8,
+   "(8, 'PASS')": 8,
+   "(9, 'DEGRADED')": 6,
+   "(9, 'PASS')": 2,
+   "(10, 'DEGRADED')": 8,
+   "(11, 'DEGRADED')": 8
+  },
+  "S4": {
+   "(6, 'PASS')": 8,
+   "(7, 'PASS')": 8,
+   "(8, 'DEGRADED')": 5,
+   "(8, 'PASS')": 3,
+   "(9, 'DEGRADED')": 7,
+   "(9, 'PASS')": 1,
+   "(10, 'DEGRADED')": 8,
+   "(11, 'DEGRADED')": 8
+  }
+ },
+ "bwrx_gfm_S7a_unmet_mwh": [
+  12.3,
+  251.0
+ ],
+ "gfm_S7a_notfail_by_fast": {
+  "None": 6,
+  "Supercap": 8,
+  "Flywheel": 12,
+  "Both": 20
+ },
+ "gfm_S7a_n_by_fast": {
+  "None": 36,
+  "Supercap": 36,
+  "Flywheel": 36,
+  "Both": 36
+ },
+ "zero_fail_gfm_by_fast": {
+  "Supercap": 2,
+  "Both": 7,
+  "Flywheel": 5,
+  "None": 1
+ },
+ "zero_fail_list_gt6": [
+  [
+   "A",
+   7,
+   "Natrium",
+   "Both",
+   true,
+   82.09
+  ],
+  [
+   "A",
+   8,
+   "Natrium",
+   "Both",
+   true,
+   81.33
+  ],
+  [
+   "A",
+   8,
+   "Natrium",
+   "Flywheel",
+   true,
+   81.27
+  ],
+  [
+   "A",
+   8,
+   "Natrium",
+   "Supercap",
+   true,
+   81.14
+  ],
+  [
+   "A",
+   9,
+   "Natrium",
+   "Both",
+   true,
+   80.16
+  ],
+  [
+   "A",
+   10,
+   "Natrium",
+   "Both",
+   true,
+   78.43
+  ],
+  [
+   "A",
+   10,
+   "Natrium",
+   "Flywheel",
+   true,
+   78.29
+  ]
+ ],
+ "zero_fail_by": {
+  "('A', 8, 'Natrium')": 3,
+  "('A', 6, 'Natrium')": 4,
+  "('A', 10, 'Natrium')": 2,
+  "('B', 6, 'NuScale')": 23,
+  "('A', 6, 'NuScale')": 23,
+  "('A', 7, 'Natrium')": 1,
+  "('A', 9, 'Natrium')": 1
+ },
+ "gfm_nofast_S7a_margin_mHz": [
+  [
+   "BWRX-300",
+   6,
+   -1202.9,
+   "FAIL"
+  ],
+  [
+   "BWRX-300",
+   7,
+   -1710.7,
+   "FAIL"
+  ],
+  [
+   "BWRX-300",
+   8,
+   -1759.4,
+   "FAIL"
+  ],
+  [
+   "BWRX-300",
+   9,
+   -1770.0,
+   "FAIL"
+  ],
+  [
+   "BWRX-300",
+   10,
+   -1770.0,
+   "FAIL"
+  ],
+  [
+   "BWRX-300",
+   11,
+   -1770.0,
+   "FAIL"
+  ],
+  [
+   "Natrium",
+   6,
+   -16.8,
+   "DEGRADED"
+  ],
+  [
+   "Natrium",
+   7,
+   -21.3,
+   "FAIL"
+  ],
+  [
+   "Natrium",
+   8,
+   -11.7,
+   "FAIL"
+  ],
+  [
+   "Natrium",
+   9,
+   -18.4,
+   "FAIL"
+  ],
+  [
+   "Natrium",
+   10,
+   -12.8,
+   "FAIL"
+  ],
+  [
+   "Natrium",
+   11,
+   -21.6,
+   "FAIL"
+  ],
+  [
+   "NuScale",
+   6,
+   -26.2,
+   "FAIL"
+  ],
+  [
+   "NuScale",
+   7,
+   -50.1,
+   "FAIL"
+  ],
+  [
+   "NuScale",
+   8,
+   -38.0,
+   "FAIL"
+  ],
+  [
+   "NuScale",
+   9,
+   220.4,
+   "DEGRADED"
+  ],
+  [
+   "NuScale",
+   10,
+   484.9,
+   "DEGRADED"
+  ],
+  [
+   "NuScale",
+   11,
+   -13.8,
+   "FAIL"
+  ]
+ ],
+ "natrium8_gfm_S7a_by_fast": {
+  "Supercap": 67.5,
+  "Flywheel": 68.0,
+  "Both": 68.1,
+  "None": 39.5
+ },
+ "fast_triples": 324,
+ "fast_best_counts": {
+  "Flywheel": 204,
+  "Both": 99,
+  "Supercap": 21
+ },
+ "fast_gap": [
+  0.45,
+  4.27,
+  30.88
+ ],
+ "fast_avg": {
+  "Supercap": 60.89,
+  "Flywheel": 64.82,
+  "Both": 64.88
+ },
+ "fast_S1_nadir": {
+  "Supercap": 59.41,
+  "Flywheel": 59.433,
+  "Both": 59.462
+ },
+ "fast_S4_nadir": {
+  "Supercap": 58.938,
+  "Flywheel": 58.966,
+  "Both": 58.986
+ },
+ "fast_S7a_nadir": {
+  "Supercap": 58.987,
+  "Flywheel": 59.099,
+  "Both": 59.142
+ },
+ "fast_S6_peakdev": {
+  "Supercap": 0.624,
+  "Flywheel": 0.805,
+  "Both": 0.765
+ },
+ "fast_S1_score": {
+  "Supercap": 58.3,
+  "Flywheel": 60.983,
+  "Both": 61.599
+ },
+ "fast_S6_score": {
+  "Supercap": 60.04,
+  "Flywheel": 73.915,
+  "Both": 74.081
+ },
+ "S1_sc_fail_fly_hold": 22,
+ "S1_sc_fail_both_hold": 34,
+ "S1_fly_fail_sc_hold": 0,
+ "S4_nus_sc_fail_fly_hold": 12,
+ "S4_nus_sc_fail_both_hold": 12,
+ "any_fly_fail_sc_hold": 0,
+ "S7a_verdict_changes_by_fast": 29,
+ "reactor_share_6_10": [
+  0.946,
+  0.999
+ ],
+ "share_11": {
+  "A|11": {
+   "total_var": 131.62,
+   "reactor_share": 0.2,
+   "fast_share": 0.6371,
+   "ess_share": 0.0059,
+   "within_reactor_range": 30.98
+  },
+  "B|11": {
+   "total_var": 111.73,
+   "reactor_share": 0.163,
+   "fast_share": 0.6759,
+   "ess_share": 0.0214,
+   "within_reactor_range": 30.19
+  }
+ }
+}

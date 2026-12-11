@@ -1,0 +1,80 @@
+==============================================================================
+A1.4  NETWORK / STORAGE TIER AND FACILITY BOP
+==============================================================================
+
+[SCALE-OUT FABRIC]  3-tier fat tree, radix 144, non-blocking
+  Leaf switches (1 per rack)           1,408
+  Spine switches                       1,408
+  Core switches                          704
+  Total switches                       3,520
+  800G links                         304,128
+  Optical transceivers               608,256
+
+  Switch chassis @ 1.5 kW                5.28 MW
+  Optics @ 15 W                        9.12 MW   (90 W per GPU)
+  Backend fabric subtotal              14.40 MW
+  Front-end / mgmt (5%)                0.72 MW
+  FABRIC TOTAL                         15.12 MW
+
+[STORAGE]
+  Hot NVMe tier                          101 PB
+  Warm capacity tier                     507 PB
+  STORAGE TOTAL                         1.37 MW   (9 % of the fabric - a rounding error)
+
+[NETWORK TIER TOTAL]                   16.49 MW   (constant in code: 18.0 + 0.03*GPU)
+
+[OPTICS SENSITIVITY]  the one real design lever in this tier
+  Standard DSP optics @ 15 W             9.12 MW
+  Linear-pluggable (LPO) @ 7 W          4.26 MW
+  Saving                                4.87 MW   (30 % of the whole tier)
+
+[IS THE NETWORK TIER LOAD-INVARIANT?]
+  Optics: lasers on regardless of traffic  -> 0 MW variation
+  Switch ASICs: ~10 % idle-to-full         -> 0.53 MW
+  Implied NETWORK_GPU_FRAC            0.0026
+  Constant in code                    0.0300   <-- 11x too large
+  At GPU = 200 MW the code puts 6.0 MW of load-following
+  power in a tier that can only move 0.5 MW.
+
+[BUILDING]
+  White space (4.0 m2/rack)             5,632 m2
+  Support space (80% of white)         4,506 m2
+  Admin / NOC / security               2,000 m2
+  TOTAL CONDITIONED                   12,138 m2  (130,648 ft2)
+
+[FACILITY BOP  --  as the code's own comment defines it]
+    White-space lighting             30.3 kW
+    Support-space lighting           29.1 kW
+    Admin lighting                   17.2 kW
+    Receptacles and misc             32.7 kW
+    Security / BMS                   80.0 kW
+    Admin HVAC                       60.0 kW
+    Exterior / gatehouse             40.0 kW
+    ---------------------------- --------
+    TOTAL                           289.3 kW = 0.29 MW
+  Constant in code: 6.00 MW  <-- 21x too large
+  EXCLUDED as standby, not steady-state: fire pumps, emergency
+  lighting on inverter, elevators.
+
+[WHERE THE MISSING 6 MW ACTUALLY LIVES]
+  Unit substation  0.993 x MV stage 0.995 x cable 0.997
+  Chain efficiency                    0.9851
+  Distribution losses on ~237 MW         3.59 MW
+  -> BOP 6.0 was standing in for distribution losses, which are
+     real, but belong in their own A2.2-derived term at the right
+     place on the one-line - and are LOAD-PROPORTIONAL, not flat.
+
+[FACILITY RECONCILIATION]
+  cooling on IT only (as coded)    total   240.3 MW   (margin to 250:  3.9 %)
+  cooling on IT + network          total   241.9 MW   (margin to 250:  3.2 %)
+
+[HONEST NOTE ON THE A1.2 CLOSURE]
+  A1.2 reported the facility closing on 250 MW to 0.03 %. That used
+  the UNVERIFIED network (24.0 MW) and BOP (6.0 MW) constants.
+  Derived here: network 16.5 + BOP 0.29 + losses 3.6 = 20.4 MW,
+  against 30.0 MW assumed. The closure was partly coincidence.
+  Derived facility at 1,408 racks: 241.9 MW
+  Margin to the 250 MW nameplate:  8.1 MW (3.2 %)
+  KEEP IT. A campus designed to 100.0 % of its own nameplate has no
+  room for the A2 losses that are not yet derived. 4 % is correct.
+==============================================================================

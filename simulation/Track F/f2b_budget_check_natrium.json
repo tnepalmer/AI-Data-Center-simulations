@@ -1,0 +1,18 @@
+{
+ "S7a": {
+  "weighted_score": 57.4,
+  "verdict": "DEGRADED",
+  "andes_nadir_hz": null,
+  "andes_collapsed": false,
+  "outage_mode": "S7a",
+  "metrics": {}
+ },
+ "S7b": {
+  "weighted_score": 58.0,
+  "verdict": "DEGRADED",
+  "andes_nadir_hz": null,
+  "andes_collapsed": false,
+  "outage_mode": "S7b",
+  "metrics": {}
+ }
+}

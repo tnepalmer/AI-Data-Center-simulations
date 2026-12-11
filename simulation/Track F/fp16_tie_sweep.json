@@ -1,0 +1,596 @@
+{
+ "0.0": {
+  "6": {
+   "best": {
+    "NuScale": 81.13,
+    "Natrium": 77.1,
+    "BWRX-300": 66.06
+   },
+   "leader": "NuScale",
+   "zero_fail": {
+    "NuScale": 23
+   }
+  },
+  "7": {
+   "best": {
+    "NuScale": 76.46,
+    "Natrium": 75.8,
+    "BWRX-300": 65.81
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  },
+  "8": {
+   "best": {
+    "NuScale": 76.28,
+    "Natrium": 74.96,
+    "BWRX-300": 65.36
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  },
+  "9": {
+   "best": {
+    "NuScale": 75.69,
+    "Natrium": 73.7,
+    "BWRX-300": 64.57
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  },
+  "10": {
+   "best": {
+    "NuScale": 74.82,
+    "Natrium": 71.91,
+    "BWRX-300": 63.23
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  },
+  "11": {
+   "best": {
+    "NuScale": 71.7,
+    "Natrium": 62.75,
+    "BWRX-300": 61.87
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  }
+ },
+ "0.5": {
+  "6": {
+   "best": {
+    "NuScale": 81.13,
+    "Natrium": 80.19,
+    "BWRX-300": 69.4
+   },
+   "leader": "NuScale",
+   "zero_fail": {
+    "NuScale": 23,
+    "Natrium": 3
+   }
+  },
+  "7": {
+   "best": {
+    "NuScale": 76.46,
+    "Natrium": 78.95,
+    "BWRX-300": 69.18
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "8": {
+   "best": {
+    "NuScale": 76.28,
+    "Natrium": 78.16,
+    "BWRX-300": 68.74
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 3
+   }
+  },
+  "9": {
+   "best": {
+    "NuScale": 75.69,
+    "Natrium": 76.94,
+    "BWRX-300": 67.97
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "10": {
+   "best": {
+    "NuScale": 74.82,
+    "Natrium": 75.18,
+    "BWRX-300": 63.23
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 2
+   }
+  },
+  "11": {
+   "best": {
+    "NuScale": 71.91,
+    "Natrium": 65.99,
+    "BWRX-300": 61.87
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  }
+ },
+ "0.8": {
+  "6": {
+   "best": {
+    "NuScale": 81.13,
+    "Natrium": 82.04,
+    "BWRX-300": 71.58
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "NuScale": 23,
+    "Natrium": 3
+   }
+  },
+  "7": {
+   "best": {
+    "NuScale": 76.46,
+    "Natrium": 80.84,
+    "BWRX-300": 71.33
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "8": {
+   "best": {
+    "NuScale": 76.28,
+    "Natrium": 80.07,
+    "BWRX-300": 70.88
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 3
+   }
+  },
+  "9": {
+   "best": {
+    "NuScale": 75.69,
+    "Natrium": 78.88,
+    "BWRX-300": 70.1
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "10": {
+   "best": {
+    "NuScale": 74.82,
+    "Natrium": 77.13,
+    "BWRX-300": 63.23
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 2
+   }
+  },
+  "11": {
+   "best": {
+    "NuScale": 72.03,
+    "Natrium": 67.94,
+    "BWRX-300": 61.87
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  }
+ },
+ "0.9": {
+  "6": {
+   "best": {
+    "NuScale": 81.13,
+    "Natrium": 82.65,
+    "BWRX-300": 72.31
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "NuScale": 23,
+    "Natrium": 3
+   }
+  },
+  "7": {
+   "best": {
+    "NuScale": 76.46,
+    "Natrium": 81.48,
+    "BWRX-300": 72.05
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "8": {
+   "best": {
+    "NuScale": 76.28,
+    "Natrium": 80.71,
+    "BWRX-300": 71.6
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 3
+   }
+  },
+  "9": {
+   "best": {
+    "NuScale": 75.69,
+    "Natrium": 79.53,
+    "BWRX-300": 70.81
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "10": {
+   "best": {
+    "NuScale": 74.82,
+    "Natrium": 77.79,
+    "BWRX-300": 63.23
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 2
+   }
+  },
+  "11": {
+   "best": {
+    "NuScale": 72.07,
+    "Natrium": 68.59,
+    "BWRX-300": 61.87
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  }
+ },
+ "0.95": {
+  "6": {
+   "best": {
+    "NuScale": 81.13,
+    "Natrium": 82.96,
+    "BWRX-300": 72.67
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "NuScale": 23,
+    "Natrium": 3
+   }
+  },
+  "7": {
+   "best": {
+    "NuScale": 76.46,
+    "Natrium": 81.79,
+    "BWRX-300": 72.41
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "8": {
+   "best": {
+    "NuScale": 76.28,
+    "Natrium": 81.03,
+    "BWRX-300": 71.95
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 3
+   }
+  },
+  "9": {
+   "best": {
+    "NuScale": 75.69,
+    "Natrium": 79.85,
+    "BWRX-300": 71.16
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "10": {
+   "best": {
+    "NuScale": 74.82,
+    "Natrium": 78.11,
+    "BWRX-300": 63.23
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 2
+   }
+  },
+  "11": {
+   "best": {
+    "NuScale": 72.09,
+    "Natrium": 68.92,
+    "BWRX-300": 61.87
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  }
+ },
+ "0.98": {
+  "6": {
+   "best": {
+    "NuScale": 81.13,
+    "Natrium": 83.15,
+    "BWRX-300": 72.89
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "NuScale": 23,
+    "Natrium": 3
+   }
+  },
+  "7": {
+   "best": {
+    "NuScale": 76.46,
+    "Natrium": 81.98,
+    "BWRX-300": 72.63
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "8": {
+   "best": {
+    "NuScale": 76.28,
+    "Natrium": 81.22,
+    "BWRX-300": 72.17
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 3
+   }
+  },
+  "9": {
+   "best": {
+    "NuScale": 75.69,
+    "Natrium": 80.04,
+    "BWRX-300": 71.38
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "10": {
+   "best": {
+    "NuScale": 74.82,
+    "Natrium": 78.31,
+    "BWRX-300": 63.23
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 2
+   }
+  },
+  "11": {
+   "best": {
+    "NuScale": 72.1,
+    "Natrium": 69.11,
+    "BWRX-300": 61.87
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  }
+ },
+ "0.99": {
+  "6": {
+   "best": {
+    "NuScale": 81.13,
+    "Natrium": 83.21,
+    "BWRX-300": 72.96
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "NuScale": 23,
+    "Natrium": 3
+   }
+  },
+  "7": {
+   "best": {
+    "NuScale": 76.46,
+    "Natrium": 82.04,
+    "BWRX-300": 72.7
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "8": {
+   "best": {
+    "NuScale": 76.28,
+    "Natrium": 81.29,
+    "BWRX-300": 72.24
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 3
+   }
+  },
+  "9": {
+   "best": {
+    "NuScale": 75.69,
+    "Natrium": 80.11,
+    "BWRX-300": 71.45
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "10": {
+   "best": {
+    "NuScale": 74.82,
+    "Natrium": 78.37,
+    "BWRX-300": 63.23
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 2
+   }
+  },
+  "11": {
+   "best": {
+    "NuScale": 72.11,
+    "Natrium": 69.17,
+    "BWRX-300": 61.87
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  }
+ },
+ "0.9956": {
+  "6": {
+   "best": {
+    "NuScale": 81.13,
+    "Natrium": 83.24,
+    "BWRX-300": 73.0
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "NuScale": 23,
+    "Natrium": 3
+   }
+  },
+  "7": {
+   "best": {
+    "NuScale": 76.46,
+    "Natrium": 82.08,
+    "BWRX-300": 72.74
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "8": {
+   "best": {
+    "NuScale": 76.28,
+    "Natrium": 81.32,
+    "BWRX-300": 72.28
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 3
+   }
+  },
+  "9": {
+   "best": {
+    "NuScale": 75.69,
+    "Natrium": 80.15,
+    "BWRX-300": 71.49
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "10": {
+   "best": {
+    "NuScale": 74.82,
+    "Natrium": 78.41,
+    "BWRX-300": 63.23
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 2
+   }
+  },
+  "11": {
+   "best": {
+    "NuScale": 72.11,
+    "Natrium": 69.21,
+    "BWRX-300": 61.87
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  }
+ },
+ "1.0": {
+  "6": {
+   "best": {
+    "NuScale": 81.13,
+    "Natrium": 83.27,
+    "BWRX-300": 73.04
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "NuScale": 23,
+    "Natrium": 3
+   }
+  },
+  "7": {
+   "best": {
+    "NuScale": 76.46,
+    "Natrium": 82.11,
+    "BWRX-300": 72.77
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "8": {
+   "best": {
+    "NuScale": 76.28,
+    "Natrium": 81.35,
+    "BWRX-300": 72.31
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 3
+   }
+  },
+  "9": {
+   "best": {
+    "NuScale": 75.69,
+    "Natrium": 80.17,
+    "BWRX-300": 71.52
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 1
+   }
+  },
+  "10": {
+   "best": {
+    "NuScale": 74.82,
+    "Natrium": 78.44,
+    "BWRX-300": 63.23
+   },
+   "leader": "Natrium",
+   "zero_fail": {
+    "Natrium": 2
+   }
+  },
+  "11": {
+   "best": {
+    "NuScale": 72.11,
+    "Natrium": 69.24,
+    "BWRX-300": 61.87
+   },
+   "leader": "NuScale",
+   "zero_fail": {}
+  }
+ }
+}

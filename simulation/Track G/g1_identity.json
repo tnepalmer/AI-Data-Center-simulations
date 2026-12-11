@@ -1,0 +1,97 @@
+{
+ "started": "2026-10-05 21:33:19",
+ "partA": {},
+ "partB": [
+  {
+   "combo": 1,
+   "scenario": "S1: AI Training Surge",
+   "secs": 18.0,
+   "ok": false,
+   "n_fields": 65,
+   "differing": [
+    "andes_relay",
+    "architecture",
+    "architecture_label",
+    "elapsed_s",
+    "freq_hz"
+   ],
+   "score": [
+    72.7,
+    72.7
+   ],
+   "verdict": [
+    "DEGRADED",
+    "DEGRADED"
+   ]
+  },
+  {
+   "combo": 1,
+   "scenario": "S7a: Prompt Restart (cause known)",
+   "secs": 13.8,
+   "ok": false,
+   "n_fields": 65,
+   "differing": [
+    "andes_relay",
+    "andes_trace",
+    "architecture",
+    "architecture_label",
+    "elapsed_s",
+    "freq_hz"
+   ],
+   "score": [
+    63.6,
+    63.6
+   ],
+   "verdict": [
+    "DEGRADED",
+    "DEGRADED"
+   ]
+  },
+  {
+   "combo": 1,
+   "scenario": "S7b: Extended Outage (cause unknown)",
+   "secs": 6.4,
+   "ok": false,
+   "n_fields": 68,
+   "differing": [
+    "andes_relay",
+    "andes_trace",
+    "architecture",
+    "architecture_label",
+    "elapsed_s",
+    "f11_applied",
+    "freq_hz",
+    "s7b_tie_credit",
+    "s7b_tie_region"
+   ],
+   "score": [
+    100.0,
+    100.0
+   ],
+   "verdict": [
+    "PASS",
+    "PASS"
+   ]
+  },
+  {
+   "combo": 28,
+   "scenario": "S7a: Prompt Restart (cause known)",
+   "secs": 8.2,
+   "ok": false,
+   "n_fields": 65,
+   "differing": [
+    "andes_relay",
+    "architecture",
+    "architecture_label"
+   ],
+   "score": [
+    0.0,
+    0.0
+   ],
+   "verdict": [
+    "FAIL",
+    "FAIL"
+   ]
+  }
+ ]
+}

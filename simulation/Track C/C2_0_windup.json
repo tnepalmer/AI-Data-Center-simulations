@@ -1,0 +1,50 @@
+{
+ "asbuilt_0": {
+  "nadir_bus8": 57.66967152208127,
+  "end_bus8": 58.75381141599594,
+  "vmin": 0.7678848958569923,
+  "P_gfm_end_mw": -36.41735851980664,
+  "P_gfm_max_mw": 253.4335998563329,
+  "dw_end_hz": -1.2461885772461412,
+  "dw_at_limit": false,
+  "PIplim_xi_end": -1.1113251987095647,
+  "Pmax_sys_after_setup": 0.3,
+  "Sn": 150.0
+ },
+ "asbuilt_190": {
+  "nadir_bus8": 48.06004937876951,
+  "end_bus8": 48.063379272107014,
+  "vmin": 0.7678848958569923,
+  "P_gfm_end_mw": 117.19203706568094,
+  "P_gfm_max_mw": 253.4335998563329,
+  "dw_end_hz": -11.93662073189215,
+  "dw_at_limit": true,
+  "PIplim_xi_end": -15.187661711711755,
+  "Pmax_sys_after_setup": 0.3,
+  "Sn": 150.0
+ },
+ "KIplim0_0": {
+  "nadir_bus8": 58.452319250767054,
+  "end_bus8": 59.913903545472934,
+  "vmin": 0.7677793262509536,
+  "P_gfm_end_mw": 35.873524624950065,
+  "P_gfm_max_mw": 253.44023800975523,
+  "dw_end_hz": -0.086096458826421,
+  "dw_at_limit": false,
+  "PIplim_xi_end": 0.0,
+  "Pmax_sys_after_setup": 0.3,
+  "Sn": 150.0
+ },
+ "KIplim0_190": {
+  "nadir_bus8": 58.435082463721265,
+  "end_bus8": 59.188156766266125,
+  "vmin": 0.7677793262509536,
+  "P_gfm_end_mw": 181.3779082022481,
+  "P_gfm_max_mw": 253.44023800975523,
+  "dw_end_hz": -0.8118418852460597,
+  "dw_at_limit": false,
+  "PIplim_xi_end": 0.0,
+  "Pmax_sys_after_setup": 0.3,
+  "Sn": 150.0
+ }
+}

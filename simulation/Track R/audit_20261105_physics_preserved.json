@@ -1,0 +1,12 @@
+{
+  "smr_bess_sim_v13": {
+    "live_sha256": "28c696d35ba3acaa5d2eb25bc481d9ae65817a6c0a5ffa17c82b75cbb9cc22ea",
+    "pre_audit_sha256": "28c696d35ba3acaa5d2eb25bc481d9ae65817a6c0a5ffa17c82b75cbb9cc22ea",
+    "identical": true
+  },
+  "v13_full_pipeline": {
+    "live_sha256": "e34a1d8391cfbbd9d04c3a15b9085370f7a586d654c98ef172d06f6cc432267f",
+    "pre_audit_sha256": "e34a1d8391cfbbd9d04c3a15b9085370f7a586d654c98ef172d06f6cc432267f",
+    "identical": true
+  }
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv*/
+acache*/
+full/
+logs/
+*.log
+*.bak*
+*_pre_*
+*_reference.py
+_transfer/
+_stage_tmp/

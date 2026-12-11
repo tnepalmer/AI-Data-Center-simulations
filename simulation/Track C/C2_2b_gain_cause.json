@@ -1,0 +1,32 @@
+{
+ "as built  Kpg 0.1 / Kig 0.5": {
+  "ok": true,
+  "ripple_pp_hz": 0.0186,
+  "nadir": 59.6102,
+  "settle": 59.7148
+ },
+ "A4.5      Kpg 2.0 / Kig 5.0": {
+  "ok": true,
+  "ripple_pp_hz": 0.2798,
+  "nadir": 59.5227,
+  "settle": 59.6155
+ },
+ "Kpg 2.0 / Kig 0.5": {
+  "ok": true,
+  "ripple_pp_hz": 0.2563,
+  "nadir": 59.5701,
+  "settle": 59.5924
+ },
+ "Kpg 0.1 / Kig 5.0": {
+  "ok": true,
+  "ripple_pp_hz": 0.0176,
+  "nadir": 59.6146,
+  "settle": 59.7111
+ },
+ "A4.5 + former Tr 0.05": {
+  "ok": true,
+  "ripple_pp_hz": 0.0176,
+  "nadir": 59.5506,
+  "settle": 59.7111
+ }
+}

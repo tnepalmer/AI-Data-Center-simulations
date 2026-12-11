@@ -1,0 +1,529 @@
+<title>SMR Campus One-Line</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+:root{
+  --sheet:#EEF1F4;
+  --paper:#FFFFFF;
+  --paper-2:#F5F7F9;
+  --ink:#0F161C;
+  --ink-2:#48596A;
+  --ink-3:#7C8B99;
+  --rule:#C6D0D9;
+  --rule-2:#DFE6EC;
+  --copper:#A85F27;
+  --copper-soft:#F5E7DA;
+  --live:#2C7355;
+  --live-soft:#DDEDE5;
+  --risk:#A93028;
+  --risk-soft:#F7E1DF;
+  --fd:"Saira Condensed","Arial Narrow",Arial,sans-serif;
+  --fb:"Barlow","Helvetica Neue",Arial,sans-serif;
+  --fm:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;
+  --shadow:0 1px 2px rgba(15,22,28,.06),0 8px 24px rgba(15,22,28,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --sheet:#0B1116;
+    --paper:#131C23;
+    --paper-2:#18232B;
+    --ink:#E3EAF0;
+    --ink-2:#A2B2BF;
+    --ink-3:#72828F;
+    --rule:#2A3742;
+    --rule-2:#212C35;
+    --copper:#D08B4E;
+    --copper-soft:#2E1F13;
+    --live:#5CB08A;
+    --live-soft:#12281F;
+    --risk:#DC7A72;
+    --risk-soft:#2F1917;
+    --shadow:0 1px 2px rgba(0,0,0,.45),0 8px 24px rgba(0,0,0,.3);
+  }
+}
+:root[data-theme="dark"]{
+  --sheet:#0B1116;
+  --paper:#131C23;
+  --paper-2:#18232B;
+  --ink:#E3EAF0;
+  --ink-2:#A2B2BF;
+  --ink-3:#72828F;
+  --rule:#2A3742;
+  --rule-2:#212C35;
+  --copper:#D08B4E;
+  --copper-soft:#2E1F13;
+  --live:#5CB08A;
+  --live-soft:#12281F;
+  --risk:#DC7A72;
+  --risk-soft:#2F1917;
+  --shadow:0 1px 2px rgba(0,0,0,.45),0 8px 24px rgba(0,0,0,.3);
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--sheet);color:var(--ink);
+  font-family:var(--fb);font-size:15px;line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1120px;margin:0 auto;padding-block:28px 72px;padding-left:20px;padding-right:20px}
+
+/* ---- title block: a real drawing title block ---- */
+.tblock{
+  background:var(--paper);border:1px solid var(--rule);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1fr auto;
+}
+.tb-l{padding:22px 26px 20px;border-right:1px solid var(--rule-2)}
+.eyebrow{
+  font-family:var(--fm);font-size:10.5px;font-weight:500;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--copper);margin:0 0 9px;
+}
+h1{
+  font-family:var(--fd);font-weight:700;font-size:clamp(30px,5vw,44px);
+  line-height:1.02;letter-spacing:.005em;margin:0 0 8px;text-wrap:balance;
+  text-transform:uppercase;
+}
+.tb-sub{margin:0;color:var(--ink-2);max-width:62ch;font-size:14.5px}
+.tb-r{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}
+.tcell{padding:13px 18px;border-bottom:1px solid var(--rule-2);border-left:1px solid var(--rule-2)}
+.tcell k{display:block;font-family:var(--fm);font-size:9.5px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:3px}
+.tcell v{display:block;font-family:var(--fd);font-weight:600;font-size:19px;
+  letter-spacing:.01em;font-variant-numeric:tabular-nums}
+
+/* ---- sections ---- */
+section{margin-top:34px}
+.shead{display:flex;align-items:baseline;gap:13px;flex-wrap:wrap;margin-bottom:5px}
+.sid{font-family:var(--fm);font-size:11.5px;font-weight:600;letter-spacing:.1em;
+  color:var(--paper);background:var(--ink);padding:3px 8px}
+.shead h2{font-family:var(--fd);font-size:24px;font-weight:600;margin:0;
+  letter-spacing:.01em;text-transform:uppercase}
+.snote{margin:6px 0 16px;color:var(--ink-2);font-size:14.5px;max-width:76ch}
+
+/* ---- figures ---- */
+figure{margin:0;background:var(--paper);border:1px solid var(--rule);
+  box-shadow:var(--shadow);padding:22px 20px 16px}
+.figscroll{overflow-x:auto}
+figure svg{display:block;width:100%;min-width:660px;max-width:100%;height:auto;color:var(--ink)}
+figcaption{margin-top:14px;padding-top:12px;border-top:1px solid var(--rule-2);
+  color:var(--ink-2);font-size:13.5px;max-width:82ch}
+figcaption b{color:var(--ink);font-weight:600}
+
+/* svg type */
+.t-lbl{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:500;fill:currentColor}
+.t-val{font-family:"IBM Plex Mono",monospace;font-size:10.5px;fill:var(--ink-2)}
+.t-hd{font-family:"Saira Condensed",sans-serif;font-size:13px;font-weight:600;
+  letter-spacing:.06em;fill:currentColor;text-transform:uppercase}
+.t-cu{fill:var(--copper)}
+.t-rk{fill:var(--risk)}
+
+/* ---- tables ---- */
+.twrap{overflow-x:auto;margin-top:16px;background:var(--paper);
+  border:1px solid var(--rule);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:13.5px}
+th,td{text-align:left;padding:10px 15px;border-bottom:1px solid var(--rule-2)}
+th{font-family:var(--fm);font-size:10px;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:500;background:var(--paper-2)}
+tr:last-child td{border-bottom:0}
+td.n{font-family:var(--fm);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.m{font-family:var(--fm);font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-family:var(--fm);font-size:9.5px;font-weight:600;
+  letter-spacing:.09em;text-transform:uppercase;padding:2px 6px;white-space:nowrap}
+.g-ok{background:var(--live-soft);color:var(--live)}
+.g-rk{background:var(--risk-soft);color:var(--risk)}
+.g-cu{background:var(--copper-soft);color:var(--copper)}
+.ref{font-family:var(--fm);font-size:11.5px;color:var(--copper);white-space:nowrap}
+
+/* ---- risk callout ---- */
+.flag{margin-top:16px;background:var(--paper);border:1px solid var(--rule);
+  border-left:3px solid var(--risk);box-shadow:var(--shadow);padding:16px 20px}
+.flag h3{font-family:var(--fd);font-size:17px;font-weight:600;margin:0 0 5px;
+  letter-spacing:.01em;text-transform:uppercase;color:var(--risk)}
+.flag p{margin:0;color:var(--ink-2);font-size:14px;max-width:80ch}
+.flag p+p{margin-top:8px}
+.flag b{color:var(--ink);font-weight:600}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--paper);border:1px solid var(--rule);box-shadow:var(--shadow);padding:17px 19px}
+.card h3{font-family:var(--fd);font-size:16px;font-weight:600;margin:0 0 3px;
+  letter-spacing:.02em;text-transform:uppercase}
+.card .cap{font-family:var(--fm);font-size:10px;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--ink-3);margin:0 0 10px}
+.card p{margin:0;font-size:13.5px;color:var(--ink-2)}
+.card b{color:var(--ink);font-weight:600}
+
+footer{margin-top:38px;padding-top:14px;border-top:1px solid var(--rule);
+  color:var(--ink-3);font-size:12px;font-family:var(--fm)}
+
+@media (max-width:700px){
+  .tblock{grid-template-columns:1fr}
+  .tb-l{border-right:0;border-bottom:1px solid var(--rule-2)}
+  .tcell:nth-child(odd){border-left:0}
+}
+</style>
+
+<div class="wrap">
+
+  <div class="tblock">
+    <div class="tb-l">
+      <p class="eyebrow">Team 22 · Deliverable A2.7 · Rev A</p>
+      <h1>SMR Campus One-Line</h1>
+      <p class="tb-sub">Utility and reactor through main substation, campus medium voltage, the four load tiers and the storage plant, down to a single GB300 NVL72 rack. Every rating, impedance and protective setting traces to a numbered decision.</p>
+    </div>
+    <div class="tb-r">
+      <div class="tcell"><k>Campus</k><v>250 MW</v></div>
+      <div class="tcell"><k>Campus MV</k><v>34.5 kV</v></div>
+      <div class="tcell"><k>Unit subs</k><v>96</v></div>
+      <div class="tcell"><k>Racks</k><v>1,408</v></div>
+    </div>
+  </div>
+
+  <!-- ============ FIGURE 1 ============ -->
+  <section>
+    <div class="shead">
+      <span class="sid">FIG 1</span>
+      <h2>Campus one-line — source to load tier</h2>
+    </div>
+    <p class="snote">Grid-parallel is the base case (A4-a); the 138 kV tie opens for every islanded scenario. Both sources land on the main substation bus, so the campus is fed from a single 34.5 kV bus — which is where the fault-duty margin problem lives.</p>
+
+    <figure>
+      <div class="figscroll">
+      <svg viewBox="0 0 980 726" role="img" aria-label="Campus electrical one-line: a 138 kV utility tie and an SMR generator feed the main substation, which steps down through transformer T2 to a 34.5 kV campus medium-voltage bus; five transformers T3 to T7 feed the battery storage, cooling plant, IT network, GPU racks and facility balance of plant.">
+        <defs>
+          <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+          </marker>
+        </defs>
+
+        <!-- ===== SOURCES ===== -->
+        <!-- utility -->
+        <circle cx="150" cy="58" r="25" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M138 58 q6 -9 12 0 q6 9 12 0" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <text class="t-hd" x="150" y="20" text-anchor="middle">Utility</text>
+        <text class="t-val" x="150" y="103" text-anchor="middle">138 kV PCC · 500 MVA</text>
+        <line x1="150" y1="83" x2="150" y2="132" stroke="currentColor" stroke-width="1.6"/>
+        <!-- utility CB -->
+        <rect x="142" y="132" width="16" height="16" fill="var(--paper)" stroke="currentColor" stroke-width="1.6"/>
+        <text class="t-lbl t-cu" x="168" y="144">52-G</text>
+        <line x1="150" y1="148" x2="150" y2="205" stroke="currentColor" stroke-width="1.6"/>
+
+        <!-- SMR generator -->
+        <circle cx="700" cy="58" r="25" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <text class="t-lbl" x="700" y="63" text-anchor="middle">G</text>
+        <text class="t-hd" x="700" y="20" text-anchor="middle">SMR</text>
+        <text class="t-val" x="700" y="103" text-anchor="middle">300–345 MWe · 13.8 kV</text>
+        <line x1="700" y1="83" x2="700" y2="120" stroke="currentColor" stroke-width="1.6"/>
+        <!-- T1 GSU -->
+        <circle cx="700" cy="133" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="700" cy="149" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text class="t-lbl" x="722" y="136">T1</text>
+        <text class="t-val" x="722" y="151">13.8/138 kV · 8 %Z</text>
+        <line x1="700" y1="162" x2="700" y2="182" stroke="currentColor" stroke-width="1.6"/>
+        <rect x="692" y="182" width="16" height="16" fill="var(--paper)" stroke="currentColor" stroke-width="1.6"/>
+        <text class="t-lbl t-cu" x="718" y="194">52-S</text>
+        <line x1="700" y1="198" x2="700" y2="205" stroke="currentColor" stroke-width="1.6"/>
+
+        <!-- TES tap (Natrium only) -->
+        <line x1="700" y1="95" x2="838" y2="95" stroke="currentColor" stroke-width="1.3" stroke-dasharray="5 4"/>
+        <rect x="838" y="78" width="112" height="34" fill="var(--paper-2)" stroke="currentColor" stroke-width="1.2"/>
+        <text class="t-lbl" x="894" y="94" text-anchor="middle">TES 155 MW</text>
+        <text class="t-val" x="894" y="107" text-anchor="middle">Natrium only</text>
+
+        <!-- ===== 138 kV BUS ===== -->
+        <line x1="90" y1="205" x2="890" y2="205" stroke="currentColor" stroke-width="4"/>
+        <text class="t-hd" x="90" y="196">Main substation · 138 kV · two bus sections</text>
+
+        <!-- T2 -->
+        <line x1="330" y1="205" x2="330" y2="240" stroke="currentColor" stroke-width="1.6"/>
+        <circle cx="330" cy="253" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="330" cy="269" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text class="t-lbl" x="352" y="256">T2</text>
+        <text class="t-val" x="352" y="271">138/34.5 kV · 6.0 %Z</text>
+        <line x1="330" y1="282" x2="330" y2="305" stroke="currentColor" stroke-width="1.6"/>
+        <rect x="322" y="305" width="16" height="16" fill="var(--paper)" stroke="currentColor" stroke-width="1.6"/>
+        <text class="t-lbl t-cu" x="348" y="317">52-M</text>
+        <line x1="330" y1="321" x2="330" y2="345" stroke="currentColor" stroke-width="1.6"/>
+
+        <!-- ===== 34.5 kV CAMPUS MV BUS ===== -->
+        <line x1="90" y1="345" x2="890" y2="345" stroke="var(--copper)" stroke-width="4"/>
+        <text class="t-hd t-cu" x="90" y="336">Campus MV bus · 34.5 kV</text>
+        <text class="t-lbl t-rk" x="700" y="336">38.4 kA vs 40 kA tier — 4 % margin</text>
+
+        <!-- five feeders -->
+        <!-- T3 storage -->
+        <line x1="140" y1="345" x2="140" y2="382" stroke="currentColor" stroke-width="1.6"/>
+        <rect x="132" y="382" width="16" height="16" fill="var(--paper)" stroke="currentColor" stroke-width="1.6"/>
+        <line x1="140" y1="398" x2="140" y2="418" stroke="currentColor" stroke-width="1.6"/>
+        <circle cx="140" cy="431" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="140" cy="446" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="140" y1="458" x2="140" y2="492" stroke="currentColor" stroke-width="1.6"/>
+        <text class="t-lbl" x="140" y="415" text-anchor="middle">T3</text>
+        <rect x="82" y="492" width="116" height="52" fill="var(--paper-2)" stroke="currentColor" stroke-width="1.4"/>
+        <text class="t-hd" x="140" y="512" text-anchor="middle">Slow BESS</text>
+        <text class="t-val" x="140" y="527" text-anchor="middle">150 MW / 150 MWh</text>
+        <text class="t-val" x="140" y="539" text-anchor="middle">200 MVA · 4 %Z</text>
+
+        <!-- T4 cooling -->
+        <line x1="325" y1="345" x2="325" y2="382" stroke="currentColor" stroke-width="1.6"/>
+        <rect x="317" y="382" width="16" height="16" fill="var(--paper)" stroke="currentColor" stroke-width="1.6"/>
+        <line x1="325" y1="398" x2="325" y2="418" stroke="currentColor" stroke-width="1.6"/>
+        <circle cx="325" cy="431" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="325" cy="446" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="325" y1="458" x2="325" y2="492" stroke="currentColor" stroke-width="1.6"/>
+        <text class="t-lbl" x="325" y="415" text-anchor="middle">T4</text>
+        <rect x="267" y="492" width="116" height="52" fill="var(--paper-2)" stroke="currentColor" stroke-width="1.4"/>
+        <text class="t-hd" x="325" y="512" text-anchor="middle">Cooling</text>
+        <text class="t-val" x="325" y="527" text-anchor="middle">21.14 MW · 4.16 kV</text>
+        <text class="t-val" x="325" y="539" text-anchor="middle">27.5 MVA · 6.5 %Z</text>
+
+        <!-- T5 network -->
+        <line x1="490" y1="345" x2="490" y2="382" stroke="currentColor" stroke-width="1.6"/>
+        <rect x="482" y="382" width="16" height="16" fill="var(--paper)" stroke="currentColor" stroke-width="1.6"/>
+        <line x1="490" y1="398" x2="490" y2="418" stroke="currentColor" stroke-width="1.6"/>
+        <circle cx="490" cy="431" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="490" cy="446" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="490" y1="458" x2="490" y2="492" stroke="currentColor" stroke-width="1.6"/>
+        <text class="t-lbl" x="490" y="415" text-anchor="middle">T5</text>
+        <rect x="432" y="492" width="116" height="52" fill="var(--paper-2)" stroke="currentColor" stroke-width="1.4"/>
+        <text class="t-hd" x="490" y="512" text-anchor="middle">IT network</text>
+        <text class="t-val" x="490" y="527" text-anchor="middle">17.13 MW · 480 V</text>
+        <text class="t-val" x="490" y="539" text-anchor="middle">40 MVA · 6.5 %Z</text>
+
+        <!-- T6 GPU -->
+        <line x1="672" y1="345" x2="672" y2="382" stroke="var(--copper)" stroke-width="2.2"/>
+        <rect x="664" y="382" width="16" height="16" fill="var(--paper)" stroke="var(--copper)" stroke-width="1.8"/>
+        <line x1="672" y1="398" x2="672" y2="418" stroke="var(--copper)" stroke-width="2.2"/>
+        <circle cx="672" cy="431" r="12" fill="none" stroke="var(--copper)" stroke-width="1.7"/>
+        <circle cx="672" cy="446" r="12" fill="none" stroke="var(--copper)" stroke-width="1.7"/>
+        <line x1="672" y1="458" x2="672" y2="492" stroke="var(--copper)" stroke-width="2.2"/>
+        <text class="t-lbl t-cu" x="672" y="415" text-anchor="middle">T6</text>
+        <rect x="606" y="492" width="132" height="52" fill="var(--copper-soft)" stroke="var(--copper)" stroke-width="1.6"/>
+        <text class="t-hd t-cu" x="672" y="512" text-anchor="middle">GPU racks</text>
+        <text class="t-val" x="672" y="527" text-anchor="middle">211.4 MW · 480 V</text>
+        <text class="t-val" x="672" y="539" text-anchor="middle">220 MVA · 6.5 %Z</text>
+
+        <!-- fast layer hangs off the GPU 480 V plane, below the block -->
+        <line x1="672" y1="544" x2="672" y2="562" stroke="currentColor" stroke-width="1.3" stroke-dasharray="5 4"/>
+        <rect x="596" y="562" width="152" height="38" fill="var(--paper-2)" stroke="currentColor" stroke-width="1.2"/>
+        <text class="t-lbl" x="672" y="578" text-anchor="middle">Fast layer 75 MW</text>
+        <text class="t-val" x="672" y="592" text-anchor="middle">flywheel / supercapacitor</text>
+
+        <!-- T7 BOP -->
+        <line x1="855" y1="345" x2="855" y2="382" stroke="currentColor" stroke-width="1.6"/>
+        <rect x="847" y="382" width="16" height="16" fill="var(--paper)" stroke="currentColor" stroke-width="1.6"/>
+        <line x1="855" y1="398" x2="855" y2="418" stroke="currentColor" stroke-width="1.6"/>
+        <circle cx="855" cy="431" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="855" cy="446" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="855" y1="458" x2="855" y2="492" stroke="currentColor" stroke-width="1.6"/>
+        <text class="t-lbl" x="855" y="415" text-anchor="middle">T7</text>
+        <rect x="797" y="492" width="116" height="52" fill="var(--paper-2)" stroke="currentColor" stroke-width="1.4"/>
+        <text class="t-hd" x="855" y="512" text-anchor="middle">Facility BOP</text>
+        <text class="t-val" x="855" y="527" text-anchor="middle">0.3 MW · 480 V</text>
+        <text class="t-val" x="855" y="539" text-anchor="middle">0.5 MVA · 6.5 %Z</text>
+
+        <!-- protection annotation band -->
+        <line x1="90" y1="632" x2="890" y2="632" stroke="var(--rule)" stroke-width="1"/>
+        <text class="t-hd" x="90" y="656">Protection at every transformer breaker</text>
+        <text class="t-val" x="90" y="676">27 undervoltage — 0.70 pu, definite time 0.500 s   ·   49 thermal replica — E_trip 1.69 (1.30 pu), τ_w 5 min, τ_o 150 min, alarm at E = 1.00</text>
+        <text class="t-val" x="90" y="692">81U underfrequency load shed — 59.3 Hz / 0.1 s / 10 %, then 58.5 Hz / 0.1 s / 15 %   ·   SCRAM curtailment 110 MW, zero when grid-tied</text>
+        <text class="t-val" x="90" y="712">No centralised UPS and no rack BBU — ride-through only, engineered to the ITIC and ERCOT NOGRR 282 envelopes</text>
+      </svg>
+      </div>
+      <figcaption><b>Both sources land on one 138 kV bus and the whole campus hangs off one 34.5 kV bus.</b> That single MV bus is what makes the fault duty at 38.4 kA a campus-wide constraint rather than a local one — and it is the reason the normally-open bus split below is a live recommendation rather than an optimisation.</figcaption>
+    </figure>
+
+    <div class="flag">
+      <h3>Open — A2.3-d · the 40 kA margin is 4 %</h3>
+      <p>A2.1's series-source screen predicted <b>34.3 kA</b> at the campus MV bus. The proper Z-bus study returned <b>38.4 kA — 12 % higher</b>, against a standard 40 kA metal-clad tier. That leaves <b>4 % of margin on an assumed set of impedances</b>, and the GSU impedance and utility contribution are both assumptions rather than test-report values.</p>
+      <p>Recommended: a <b>normally-open bus split</b> at the 34.5 kV bus, which halves the parallel contribution and buys margin for nothing but a tie breaker. The alternative — accepting 40 kA and constraining the interconnection — makes a facility rating depend on a utility commitment that has not been negotiated.</p>
+    </div>
+  </section>
+
+  <!-- ============ FIGURE 2 ============ -->
+  <section>
+    <div class="shead">
+      <span class="sid">FIG 2</span>
+      <h2>Hall detail — MV feeder to rack</h2>
+    </div>
+    <p class="snote">The 9-bus model splits load by <em>tier</em>; the real architecture splits it by <em>geography</em>. One 3000 kVA unit substation serves two pods of mixed load, and there is no such thing as a "GPU transformer" on the floor — the distinction that withdrew the 108.6 % overload finding in A2.2-c.</p>
+
+    <figure>
+      <div class="figscroll">
+      <svg viewBox="0 0 980 572" role="img" aria-label="Hall detail: a 34.5 kV feeder enters a hall and supplies eleven working plus one standby 3000 kVA unit substations; each substation steps to 480 volts and feeds two 2000 amp busway runs, one per eight-rack pod, ending at a 142 kW GB300 NVL72 rack with eight power shelves in a five working plus three redundant arrangement.">
+        <!-- MV feeder in -->
+        <text class="t-hd t-cu" x="40" y="34">From campus MV bus · 34.5 kV</text>
+        <line x1="40" y1="52" x2="940" y2="52" stroke="var(--copper)" stroke-width="3.5"/>
+        <text class="t-val" x="40" y="72">1/0 AWG 35 kV shielded — selected on fault withstand, not ampacity</text>
+
+        <!-- hall bracket -->
+        <text class="t-hd" x="40" y="112">Hall 1 of 8 · 176 racks · 24.99 MW IT · 30.09 MVA block</text>
+
+        <!-- unit subs row: show 3 + ellipsis + standby -->
+        <!-- sub 1 -->
+        <line x1="120" y1="52" x2="120" y2="132" stroke="currentColor" stroke-width="1.5"/>
+        <rect x="112" y="132" width="16" height="16" fill="var(--paper)" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="120" y1="148" x2="120" y2="166" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="120" cy="179" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="120" cy="194" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="120" y1="206" x2="120" y2="228" stroke="currentColor" stroke-width="1.5"/>
+        <text class="t-lbl" x="120" y="248" text-anchor="middle">US-1</text>
+
+        <!-- sub 2 -->
+        <line x1="250" y1="52" x2="250" y2="132" stroke="currentColor" stroke-width="1.5"/>
+        <rect x="242" y="132" width="16" height="16" fill="var(--paper)" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="250" y1="148" x2="250" y2="166" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="250" cy="179" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="250" cy="194" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="250" y1="206" x2="250" y2="228" stroke="currentColor" stroke-width="1.5"/>
+        <text class="t-lbl" x="250" y="248" text-anchor="middle">US-2</text>
+
+        <!-- ellipsis -->
+        <text class="t-hd" x="360" y="196" text-anchor="middle">· · ·</text>
+        <text class="t-val" x="360" y="220" text-anchor="middle">US-3 … US-11</text>
+
+        <!-- standby -->
+        <line x1="480" y1="52" x2="480" y2="132" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+        <rect x="472" y="132" width="16" height="16" fill="var(--paper)" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <line x1="480" y1="148" x2="480" y2="166" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+        <circle cx="480" cy="179" r="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <circle cx="480" cy="194" r="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <line x1="480" y1="206" x2="480" y2="228" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+        <text class="t-lbl" x="480" y="248" text-anchor="middle">US-12</text>
+        <text class="t-val" x="480" y="264" text-anchor="middle">hot standby</text>
+
+        <!-- unit sub spec block -->
+        <rect x="560" y="120" width="380" height="118" fill="var(--paper-2)" stroke="currentColor" stroke-width="1.3"/>
+        <text class="t-hd" x="578" y="144">Unit substation — 11 working + 1 standby</text>
+        <text class="t-val" x="578" y="164">3000 kVA · 34.5 kV / 480 V · 6.5 %Z · X/R 7</text>
+        <text class="t-val" x="578" y="181">LV secondary 3,608 A against a 5,000 A section ceiling</text>
+        <text class="t-val" x="578" y="198">LV fault 58.7 kA worst-case %Z · 65 kA AIC · 10 % margin</text>
+        <text class="t-val" x="578" y="215">96 campus-wide · one unit per 2 pods = 16 racks</text>
+        <text class="t-val t-cu" x="578" y="232">Outdoor pad-mounted, subject to high-ambient derate</text>
+
+        <!-- 480 V bus under US-1 -->
+        <line x1="60" y1="290" x2="330" y2="290" stroke="currentColor" stroke-width="3"/>
+        <line x1="120" y1="228" x2="120" y2="290" stroke="currentColor" stroke-width="1.5"/>
+        <text class="t-hd" x="60" y="282">480 V section</text>
+
+        <!-- two busway runs -->
+        <line x1="100" y1="290" x2="100" y2="332" stroke="var(--copper)" stroke-width="2.6"/>
+        <line x1="252" y1="290" x2="252" y2="332" stroke="var(--copper)" stroke-width="2.6"/>
+        <text class="t-lbl t-cu" x="100" y="350" text-anchor="middle">2000 A busway</text>
+        <text class="t-lbl t-cu" x="252" y="350" text-anchor="middle">2000 A busway</text>
+        <text class="t-val" x="100" y="366" text-anchor="middle">Pod A · 8 racks</text>
+        <text class="t-val" x="252" y="366" text-anchor="middle">Pod B · 8 racks</text>
+
+        <!-- rack whip off pod A -->
+        <defs>
+          <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+          </marker>
+        </defs>
+        <line x1="100" y1="366" x2="100" y2="440" stroke="var(--copper)" stroke-width="2.6"/>
+        <line x1="100" y1="440" x2="172" y2="440" stroke="currentColor" stroke-width="1.5" marker-end="url(#ar2)"/>
+        <text class="t-val" x="102" y="432">250 kcmil Cu whip</text>
+
+        <!-- rack -->
+        <rect x="180" y="384" width="266" height="152" fill="var(--copper-soft)" stroke="var(--copper)" stroke-width="1.6"/>
+        <text class="t-hd t-cu" x="313" y="408" text-anchor="middle">GB300 NVL72</text>
+        <text class="t-val" x="313" y="426" text-anchor="middle">142 kW nominal · 155 kW peak</text>
+        <line x1="198" y1="438" x2="428" y2="438" stroke="var(--copper)" stroke-width="1"/>
+        <text class="t-val" x="313" y="456" text-anchor="middle">8 × 33 kW power shelves</text>
+        <text class="t-val" x="313" y="473" text-anchor="middle">5 working + 3 redundant (N+3)</text>
+        <text class="t-val" x="313" y="490" text-anchor="middle">72 GPU · 36 CPU · 9 NVLink trays</text>
+        <text class="t-val" x="313" y="509" text-anchor="middle">GPUs are 80.7 % of rack power</text>
+        <text class="t-val t-cu" x="313" y="526" text-anchor="middle">Survives losing 3 of 8 shelves</text>
+
+        <!-- callout: why no UPS -->
+        <rect x="470" y="384" width="470" height="152" fill="var(--paper-2)" stroke="currentColor" stroke-width="1.3"/>
+        <text class="t-hd" x="488" y="408">Why there is no UPS in this drawing</text>
+        <text class="t-val" x="488" y="430">A conventional facility sizes a UPS to bridge utility loss to generator</text>
+        <text class="t-val" x="488" y="447">start — tens of seconds. This campus has no generator to start: the SMR</text>
+        <text class="t-val" x="488" y="464">is already running and the BESS is already synchronised.</text>
+        <text class="t-val" x="488" y="486">The shelf-level N+3 above is better than 2N, and a centralised UPS would</text>
+        <text class="t-val" x="488" y="503">put a series conversion stage in front of 216 MW to solve a transfer that</text>
+        <text class="t-val t-cu" x="488" y="520">never occurs. Ride-through only — decision A2.4-b.</text>
+      </svg>
+      </div>
+      <figcaption><b>The rack is already redundant, which is what removes the UPS.</b> Eight power shelves in a five-working, three-redundant arrangement survive losing three — a deeper redundancy than the 2N a centralised UPS would provide, without a series conversion stage in the path of 216 MW.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ SCHEDULES ============ -->
+  <section>
+    <div class="shead">
+      <span class="sid">SCH-1</span>
+      <h2>Transformer schedule</h2>
+    </div>
+    <div class="twrap">
+      <table>
+        <thead><tr><th>Tag</th><th>Service</th><th class="n">MVA</th><th>Ratio</th><th class="n">%Z</th><th class="n">Load</th><th>Basis</th></tr></thead>
+        <tbody>
+          <tr><td class="m">T1</td><td>SMR generator step-up</td><td class="n">400</td><td class="m">13.8 / 138 kV</td><td class="n">8.0</td><td class="n">—</td><td><span class="ref">A2.1 C9</span></td></tr>
+          <tr><td class="m">T2</td><td>Substation step-down</td><td class="n">400</td><td class="m">138 / 34.5 kV</td><td class="n">6.0</td><td class="n">64.7 %</td><td><span class="ref">A2.1-a</span></td></tr>
+          <tr><td class="m">T3</td><td>Storage coupling</td><td class="n">200</td><td class="m">34.5 / 34.5 kV</td><td class="n">4.0</td><td class="n">0.1 %</td><td><span class="ref">A2.2</span></td></tr>
+          <tr><td class="m">T4</td><td>Cooling plant</td><td class="n">27.5</td><td class="m">34.5 / 4.16 kV</td><td class="n">6.5</td><td class="n">90.1 %</td><td><span class="ref">A2.8</span></td></tr>
+          <tr><td class="m">T5</td><td>IT network</td><td class="n">40</td><td class="m">34.5 / 0.48 kV</td><td class="n">6.5</td><td class="n">44.3 %</td><td><span class="ref">A2.4-a</span></td></tr>
+          <tr><td class="m">T6</td><td>GPU rack plane</td><td class="n">220</td><td class="m">34.5 / 0.48 kV</td><td class="n">6.5</td><td class="n">99.1 %</td><td><span class="ref">A2.2-c</span></td></tr>
+          <tr><td class="m">T7</td><td>Facility BOP</td><td class="n">0.5</td><td class="m">34.5 / 0.48 kV</td><td class="n">6.5</td><td class="n">66.6 %</td><td><span class="ref">A2.8</span></td></tr>
+          <tr><td class="m">US-1…96</td><td>Hall unit substations</td><td class="n">3.0 ea</td><td class="m">34.5 / 0.48 kV</td><td class="n">6.5</td><td class="n">95.3 %</td><td><span class="ref">A2.2-a</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="snote" style="margin-top:12px">T2–T7 are the <b>tier-split model</b> the 9-bus simulation runs on. US-1…96 is the <b>geographic architecture actually built</b>. They are two views of the same 250 MW, and confusing them is what produced — and A2.2-c withdrew — the 108.6 % GPU-bank overload.</p>
+  </section>
+
+  <section>
+    <div class="shead">
+      <span class="sid">SCH-2</span>
+      <h2>Protection schedule</h2>
+    </div>
+    <div class="twrap">
+      <table>
+        <thead><tr><th>Device</th><th>Function</th><th>Setting</th><th>Time</th><th>Basis</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="m">27</td><td>Undervoltage</td><td class="m">0.70 pu</td><td class="m">0.500 s DT</td><td>ITIC sag row + ERCOT NOGRR 282 ride-through</td><td><span class="tag g-ok">Set</span></td></tr>
+          <tr><td class="m">49</td><td>Thermal replica</td><td class="m">E 1.69 = 1.30 pu</td><td class="m">τ_w 5 min / τ_o 150 min</td><td>IEC 60076-7 T4 · IEEE C57.91</td><td><span class="tag g-ok">Set</span></td></tr>
+          <tr><td class="m">49A</td><td>Thermal alarm</td><td class="m">E 1.00</td><td class="m">—</td><td>Sustained nameplate</td><td><span class="tag g-ok">Set</span></td></tr>
+          <tr><td class="m">81U-1</td><td>Underfrequency shed</td><td class="m">59.3 Hz · 10 %</td><td class="m">0.100 s</td><td>NERC PRC-006 style</td><td><span class="tag g-ok">Set</span></td></tr>
+          <tr><td class="m">81U-2</td><td>Underfrequency shed</td><td class="m">58.5 Hz · 15 %</td><td class="m">0.100 s</td><td>NERC PRC-006 style</td><td><span class="tag g-ok">Set</span></td></tr>
+          <tr><td class="m">81O</td><td>Overfrequency</td><td class="m">PRC-024-3 / 1547 Cat III</td><td class="m">per curve</td><td>Scanned post-hoc, not in the relay loop</td><td><span class="tag g-rk">Not actuated</span></td></tr>
+          <tr><td class="m">50/51</td><td>Overcurrent</td><td class="m">—</td><td class="m">cycles</td><td>Belongs to the ANDES layer; the 60 s dispatch layer cannot resolve it</td><td><span class="tag g-cu">Out of scope</span></td></tr>
+          <tr><td class="m">—</td><td>SCRAM curtailment</td><td class="m">110 MW · 44 % of load</td><td class="m">t₀ + 0.2 s</td><td>Sized to clear 81U-1 on all three reactors</td><td><span class="tag g-ok">Set</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="shead">
+      <span class="sid">NOTE</span>
+      <h2>What this drawing does not yet resolve</h2>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>Generation N-1</h3>
+        <p class="cap">A5.1 · open</p>
+        <p>A single-unit reactor has no partial-SCRAM state. On BWRX-300 the smallest generation contingency is <b>93 % of output</b>, leaving 21 MW against 193 MW of islanded load — and <b>no storage option in the sweep closes it</b>. Multi-module plants and thermal storage both buy the same protection. The drawing shows one generator symbol; the architecture behind it decides the outcome.</p>
+      </div>
+      <div class="card">
+        <h3>The MV bus split</h3>
+        <p class="cap">A2.3-d · open</p>
+        <p>38.4 kA against a 40 kA tier on assumed impedances. A normally-open tie at the 34.5 kV bus is the cheap fix and is not yet drawn, because it changes the switching philosophy for every islanded scenario and that belongs in a decision, not a revision.</p>
+      </div>
+      <div class="card">
+        <h3>Arc flash</h3>
+        <p class="cap">A2.1-a risk 1</p>
+        <p>34.5 kV sits <b>outside IEEE 1584-2018</b>, so there is no validated arc-flash model and no NFPA 70E PPE table method at the MV plane. Mitigated by arc-resistant gear and remote operation — but it is a real consequence of the voltage decision and it is not a calculation this project can produce.</p>
+      </div>
+      <div class="card">
+        <h3>Vendor impedances</h3>
+        <p class="cap">A2.2 risk 1</p>
+        <p>Every %Z on this sheet is a size-class assumption, not a test report. The LV fault result is <b>insensitive to X/R and sensitive to %Z</b> — 58.7 kA at the worst end of the 6.0–7.5 % band against a 65 kA tier. That band is the number to close first with a real quotation.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>Track A · A2.7 Rev A · drawn 10 Sep 2026 · ratings from decisions A2.1-a, A2.2-a, A2.2-c, A2.3-d, A2.4-a, A2.4-b, A2.4-c, A2.5-a, A2.6-b, A2.6-c, A2.8-c, A4-c-2 · 250 MW campus, 1,408 racks, 101,376 GPUs</footer>
+
+</div>

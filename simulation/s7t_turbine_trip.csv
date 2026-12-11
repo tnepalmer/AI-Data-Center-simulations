@@ -1,0 +1,7 @@
+smr,islanded,survived,v_min,outcome
+natrium,True,False,,ISLAND COLLAPSE (no grid-forming source)
+natrium,False,True,0.9987,rides through (grid carries load)
+nuscale,True,False,,ISLAND COLLAPSE (no grid-forming source)
+nuscale,False,True,0.9987,rides through (grid carries load)
+bwrx300,True,False,,ISLAND COLLAPSE (no grid-forming source)
+bwrx300,False,True,0.9987,rides through (grid carries load)

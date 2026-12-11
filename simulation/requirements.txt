@@ -1,0 +1,53 @@
+# Current V13 — runtime requirements
+#
+# HOW THIS FILE IS PINNED, and why it is not pinned harder
+# --------------------------------------------------------
+# `andes` and `pandapower` are pinned EXACTLY.  They are pure-Python wheels, they
+# install on every interpreter, and the model is written against specific API
+# behaviour in both (see the notes below).  These are the versions that matter.
+#
+# numpy / pandas / matplotlib are given FLOORS, not exact pins.  They ship
+# compiled wheels built per Python version, so an exact pin is unbuildable on any
+# interpreter that version never shipped a wheel for — pip then falls back to a
+# source build and fails for want of a C compiler.  That is exactly what happened
+# on 2026-09-24: `numpy==2.2.6` has no cp314 wheel, so a Python 3.14 install died
+# in meson looking for MSVC.  Pinning the numeric stack exactly buys very little
+# and costs portability.
+#
+# VERIFIED ENVIRONMENT — the full 22-check falsification suite passed 22/22 on
+# 2026-09-23 against: CPython 3.10.12 (Linux), andes 1.10.1, pandapower 3.5.5,
+# numpy 2.2.6, scipy 1.15.3, pandas 2.3.3, sympy 1.14.0, numba 0.67.0,
+# kvxopt 1.3.3.2.  See logs/regression_v13_20260923.log.
+#
+#   python >= 3.10   (3.12 or 3.13 is the safest choice; 3.14 works with these
+#                     floors, and has wheels for numba and kvxopt as of Sep 2026)
+#
+# ANDES 1.10.x is REQUIRED, not merely recommended.  The model is written against
+# 1.10 API behaviour in three places that will break on an older or newer major:
+#   * andes_v11_reference.py — ss.dae.ts.get_data([var]) returning (N, k)
+#   * andes_v13.py           — ANDES 1.10 has no PERC1 and no condition-triggered
+#                              relay model, so relays are coupled by fixed-point
+#                              events instead
+#   * smr_bess_sim_v13.py    — pandapower 3.x requires both slack=True AND
+#                              slack_weight > 0 for a gen to take slack
+#
+# Install:   python -m pip install -r requirements.txt
+
+andes==1.10.1
+pandapower==3.5.5
+
+numpy>=2.1,<3
+pandas>=2.0
+matplotlib>=3.7
+zstandard>=0.22     # R-19: the compressed trace / cache files (was missing)
+
+# --- resolved transitively; versions in the verified environment, for reference ---
+# scipy==1.15.3
+# sympy==1.14.0
+# numba==0.67.0
+# kvxopt==1.3.3.2
+# networkx==3.4.2
+#
+# --- NOT a runtime dependency ---
+# plotly is never imported.  The dashboards embed Plotly 2.35.2 as JavaScript;
+# the offline standalone copy is built from full/plotly-2.35.2.min.js.

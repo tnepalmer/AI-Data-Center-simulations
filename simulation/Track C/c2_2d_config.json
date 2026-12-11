@@ -1,0 +1,51 @@
+[
+ {
+  "arm": "slow",
+  "retain": 0.0,
+  "formers": [
+   "REGF_BESS_S"
+  ],
+  "total_gfm_mw": 150.0,
+  "nadir": 59.5671,
+  "settle": 59.9581,
+  "peak_pu": [
+   1.692
+  ],
+  "held": false
+ },
+ {
+  "arm": "fast",
+  "retain": 0.0,
+  "collapsed": "TDS"
+ },
+ {
+  "arm": "both",
+  "retain": 0.0,
+  "formers": [
+   "REGF_BESS_S",
+   "REGF_BESS_F"
+  ],
+  "total_gfm_mw": 225.0,
+  "nadir": 59.6642,
+  "settle": 59.9675,
+  "peak_pu": [
+   1.11,
+   1.453
+  ],
+  "held": false
+ },
+ {
+  "arm": "slow250",
+  "retain": 0.0,
+  "formers": [
+   "REGF_BESS_S"
+  ],
+  "total_gfm_mw": 250.0,
+  "nadir": 59.7042,
+  "settle": 59.9497,
+  "peak_pu": [
+   1.016
+  ],
+  "held": true
+ }
+]

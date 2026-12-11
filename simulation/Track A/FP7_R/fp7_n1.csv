@@ -1,0 +1,27 @@
+config,network,case,slow_mw,fast_mw,tes_mw,gfm_mw,collapsed,nadir_hz,margin_s1_mhz,margin_s2_mhz,settle45_hz,f_max_hz,v_min_pu,relay_ops,shed_mw,gfm_i_peak_pu,elapsed_s
+nuscale,real,all assets,187.0,42.5,0.0,0.0,False,59.272,-27.8,772.2,59.96,60.171,0.9109,UFLS_S1,23.7,,29.9
+nuscale,real,slow BESS out,0.0,42.5,0.0,0.0,False,59.172,-127.6,672.4,59.955,60.12,0.9066,UFLS_S1,23.7,,34.0
+nuscale,real,fast layer out,187.0,0.0,0.0,0.0,False,59.251,-49.1,750.9,59.959,60.154,0.7622,UFLS_S1,23.7,,31.0
+nuscale,placeholder,all assets,187.0,42.5,0.0,0.0,False,59.269,-31.5,768.5,59.985,60.176,0.9452,UFLS_S1,23.7,,28.3
+nuscale,placeholder,slow BESS out,0.0,42.5,0.0,0.0,False,59.179,-121.2,678.8,59.981,60.139,0.9436,UFLS_S1,23.7,,33.5
+nuscale,placeholder,fast layer out,187.0,0.0,0.0,0.0,False,59.241,-58.6,741.4,59.985,60.154,0.8731,UFLS_S1,23.7,,28.9
+natrium,real,all assets,187.0,66.5,155.0,0.0,False,59.994,693.9,1493.9,59.995,60.0,0.941,none,0,,12.1
+natrium,real,slow BESS out,0.0,66.5,155.0,0.0,False,59.994,693.8,1493.8,59.995,60.0,0.9389,none,0,,14.9
+natrium,real,fast layer out,187.0,0.0,155.0,0.0,False,59.992,692.0,1492.0,59.995,60.0,0.8825,none,0,,14.6
+natrium,real,TES out,187.0,66.5,0.0,0.0,False,59.994,693.9,1493.9,59.995,60.0,0.941,none,0,,15.3
+natrium,placeholder,all assets,187.0,66.5,155.0,0.0,False,59.995,694.6,1494.6,59.995,60.0,0.9541,none,0,,14.7
+natrium,placeholder,slow BESS out,0.0,66.5,155.0,0.0,False,59.995,694.5,1494.5,59.995,60.0,0.9532,none,0,,15.1
+natrium,placeholder,fast layer out,187.0,0.0,155.0,0.0,False,59.992,692.2,1492.2,59.994,60.002,0.9175,none,0,,15.1
+natrium,placeholder,TES out,187.0,66.5,0.0,0.0,False,59.995,694.6,1494.6,59.995,60.0,0.9541,none,0,,14.5
+bwrx300,real,all assets,187.0,42.5,0.0,0.0,True,,,,,,,ISLAND COLLAPSE,,,3.6
+bwrx300,real,slow BESS out,0.0,42.5,0.0,0.0,True,,,,,,,ISLAND COLLAPSE,,,3.7
+bwrx300,real,fast layer out,187.0,0.0,0.0,0.0,True,,,,,,,ISLAND COLLAPSE,,,3.5
+bwrx300,placeholder,all assets,187.0,42.5,0.0,0.0,True,,,,,,,ISLAND COLLAPSE,,,3.3
+bwrx300,placeholder,slow BESS out,0.0,42.5,0.0,0.0,True,,,,,,,ISLAND COLLAPSE,,,3.3
+bwrx300,placeholder,fast layer out,187.0,0.0,0.0,0.0,True,,,,,,,ISLAND COLLAPSE,,,3.5
+bwrx300_gfm,real,all assets,0.0,42.5,0.0,275.0,False,59.344,44.2,844.2,59.903,60.001,0.7423,none,0,1.0676,115.2
+bwrx300_gfm,real,grid-forming inverter out,0.0,42.5,0.0,0.0,True,,,,,,,ISLAND COLLAPSE,,,3.5
+bwrx300_gfm,real,fast layer out,0.0,0.0,0.0,275.0,False,59.31,10.2,810.2,59.914,60.005,0.7226,none,0,1.0978,48.9
+bwrx300_gfm,placeholder,all assets,0.0,42.5,0.0,275.0,False,59.343,42.7,842.7,59.903,60.001,0.7411,none,0,1.0684,104.5
+bwrx300_gfm,placeholder,grid-forming inverter out,0.0,42.5,0.0,0.0,True,,,,,,,ISLAND COLLAPSE,,,3.3
+bwrx300_gfm,placeholder,fast layer out,0.0,0.0,0.0,275.0,False,59.31,10.2,810.2,59.914,60.004,0.7226,none,0,1.0978,47.7

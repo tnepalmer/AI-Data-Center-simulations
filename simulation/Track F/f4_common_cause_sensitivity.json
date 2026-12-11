@@ -1,0 +1,73 @@
+{
+  "n_runs": 648,
+  "branches": {
+    "A": {
+      "name": "independent (published)",
+      "top": {
+        "combo_label": "NuScale 4x77 MWe | Active Power CleanSource flywheel 42.5 MW | Megapack 48u 187MW/749MWh",
+        "smr": "NuScale 4x77 MWe",
+        "fast": "Active Power CleanSource flywheel 42.5 MW",
+        "ess": "Megapack 48u 187MW/749MWh",
+        "avg_score": 78.66,
+        "rank": 1
+      },
+      "best_by_reactor": {
+        "NuScale 4x77 MWe": 78.66,
+        "Natrium 345+155 MWe": 71.26,
+        "BWRX-300 300 MWe": 60.61
+      },
+      "order": [
+        "NuScale 4x77 MWe",
+        "Natrium 345+155 MWe",
+        "BWRX-300 300 MWe"
+      ],
+      "lead_pts": 7.4
+    },
+    "B1": {
+      "name": "common cause, raw band end",
+      "top": {
+        "combo_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+        "smr": "Natrium 345+155 MWe",
+        "fast": "Supercapacitor + flywheel 66.5 MW",
+        "ess": "Megapack 48u 187MW/749MWh",
+        "avg_score": 71.26,
+        "rank": 1
+      },
+      "best_by_reactor": {
+        "Natrium 345+155 MWe": 71.26,
+        "NuScale 4x77 MWe": 69.77,
+        "BWRX-300 300 MWe": 60.61
+      },
+      "order": [
+        "Natrium 345+155 MWe",
+        "NuScale 4x77 MWe",
+        "BWRX-300 300 MWe"
+      ],
+      "lead_pts": 1.49,
+      "break_even_p": 0.1667
+    },
+    "B2": {
+      "name": "common cause, A5.3 applied",
+      "top": {
+        "combo_label": "Natrium 345+155 MWe | Supercapacitor + flywheel 66.5 MW | Megapack 48u 187MW/749MWh",
+        "smr": "Natrium 345+155 MWe",
+        "fast": "Supercapacitor + flywheel 66.5 MW",
+        "ess": "Megapack 48u 187MW/749MWh",
+        "avg_score": 71.26,
+        "rank": 1
+      },
+      "best_by_reactor": {
+        "Natrium 345+155 MWe": 71.26,
+        "NuScale 4x77 MWe": 68.66,
+        "BWRX-300 300 MWe": 60.61
+      },
+      "order": [
+        "Natrium 345+155 MWe",
+        "NuScale 4x77 MWe",
+        "BWRX-300 300 MWe"
+      ],
+      "lead_pts": 2.6,
+      "break_even_p": 0.2592
+    }
+  }
+}

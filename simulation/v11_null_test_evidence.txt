@@ -1,0 +1,21 @@
+=== Run A: v11 as shipped (ddn=50) ===
+Generating code for 97 models on 1 processes.
+<Toggle T_Island>: Line.L_Grid status changed to 0 at t=5.0 sec.
+<Alter SCRAM_wref>: set TGOV1.GOV_SMR.wref0.v=0.98425 at t=10. Previous value was 1.
+<Alter GPU_Shed>: set Shunt.Sh_GPU.g.v=-0.12 at t=10.2. Previous value was 0.
+<Toggle T_Recon>: Line.L_Grid status changed to 1 at t=50.0 sec.
+nadir=59.3971 Hz  peak=60.0096 Hz
+ESD1 devices: 3  max|P| over run = 6.739 MW (system base 500)
+per-device max MW: [6.739, 3.37, 0.01]
+
+=== Run B: droop disabled (ddn=0) ===
+<Toggle T_Island>: Line.L_Grid status changed to 0 at t=5.0 sec.
+<Alter SCRAM_wref>: set TGOV1.GOV_SMR.wref0.v=0.98425 at t=10. Previous value was 1.
+<Alter GPU_Shed>: set Shunt.Sh_GPU.g.v=-0.12 at t=10.2. Previous value was 0.
+<Toggle T_Recon>: Line.L_Grid status changed to 1 at t=50.0 sec.
+nadir=59.3956 Hz  peak=60.0364 Hz
+
+max |f_A - f_B| on common grid: 0.036985 Hz
+
+=== Captured ANDES warnings mentioning unused/kw ===
+(none)

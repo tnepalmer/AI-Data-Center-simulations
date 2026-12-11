@@ -1,0 +1,18 @@
+{
+ "S7a": {
+  "weighted_score": 57.4,
+  "verdict": "DEGRADED",
+  "f_min_hz": 58.42,
+  "andes_nadir_hz": null,
+  "score_basis": "transient",
+  "ws_opt": null
+ },
+ "S7b": {
+  "weighted_score": 43.2,
+  "verdict": "FAIL",
+  "f_min_hz": null,
+  "andes_nadir_hz": null,
+  "score_basis": "adequacy",
+  "ws_opt": 43.2
+ }
+}

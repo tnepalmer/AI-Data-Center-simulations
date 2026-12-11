@@ -1,0 +1,26 @@
+{
+ "as built (fast 75 MW)": {
+  "ok": true,
+  "ripple_pp_hz": 0.0112,
+  "nadir": 59.4575,
+  "settle": 59.8303
+ },
+ "no fast BESS": {
+  "ok": true,
+  "ripple_pp_hz": 0.0223,
+  "nadir": 59.4652,
+  "settle": 59.7856
+ },
+ "fast Imax 3.0": {
+  "ok": true,
+  "ripple_pp_hz": 0.0112,
+  "nadir": 59.4575,
+  "settle": 59.8303
+ },
+ "former Pmax 2.0 pu": {
+  "ok": true,
+  "ripple_pp_hz": 0.011,
+  "nadir": 59.4582,
+  "settle": 59.8307
+ }
+}

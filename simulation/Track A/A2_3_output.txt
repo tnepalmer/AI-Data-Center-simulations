@@ -1,0 +1,161 @@
+================================================================================================
+A2.3  FAULT STUDY  --  real impedances from A2.2, Zbus method
+================================================================================================
+
+  Applying A2.2 §3.  L_GPU and L_Net split the SAME hall bank in
+  proportion to load — decision A2.3-a below.
+
+  line        old r    old x     new r     new x
+  L_Grid     0.0010   0.0050    0.0010    0.0050
+  L_SMR      0.0020   0.0200    0.0020    0.0200
+  L_MV       0.0010   0.0080    0.0010    0.0080
+  L_ESS      0.0010   0.0040    0.0010    0.0040
+  L_Cool     0.0020   0.0100    0.1961    1.3497  <-
+  L_Net      0.0030   0.0120    0.2289    1.5995  <-
+  L_GPU      0.0010   0.0060    0.0194    0.1331  <-
+  L_BOP      0.0040   0.0150    9.1970   64.3559  <-
+
+------------------------------------------------------------------------------------------------
+  GRID-PARALLEL
+------------------------------------------------------------------------------------------------
+
+  OLD placeholder impedances
+   bus      kV   |Zkk| pu   fault MVA   fault kA   AIC class needed
+     1  20.000     0.2051        2437       70.4   n/a        SMR gen
+     2 230.000     0.2121        2358        5.9   n/a        substation
+     3 230.000     0.2149        2326        5.8   n/a        grid tie
+     4  34.500     0.2180        2293       38.4   40 kA      campus MV  margin 4%
+     5  34.500     0.2210        2263       37.9   40 kA      ESS  margin 5%
+     6  34.500     0.2280        2193       36.7   40 kA      cooling  margin 8%
+     7   0.415     0.2301        2173         --   see below  network LV  (lumped - not a real bus)
+     8   0.415     0.2240        2232         --   see below  GPU LV  (lumped - not a real bus)
+     9   0.415     0.2331        2145         --   see below  BOP LV  (lumped - not a real bus)
+
+  NEW A2.2 impedances
+   bus      kV   |Zkk| pu   fault MVA   fault kA   AIC class needed
+     1  20.000     0.2051        2437       70.4   n/a        SMR gen
+     2 230.000     0.2121        2358        5.9   n/a        substation
+     3 230.000     0.2149        2326        5.8   n/a        grid tie
+     4  34.500     0.2180        2293       38.4   40 kA      campus MV  margin 4%
+     5  34.500     0.2210        2263       37.9   40 kA      ESS  margin 5%
+     6  34.500     1.5801         316        5.3   16 kA      cooling  margin 67%
+     7   0.415     1.8321         273         --   see below  network LV  (lumped - not a real bus)
+     8   0.415     0.3517        1422         --   see below  GPU LV  (lumped - not a real bus)
+     9   0.415    65.2258           8         --   see below  BOP LV  (lumped - not a real bus)
+
+------------------------------------------------------------------------------------------------
+  ISLANDED
+------------------------------------------------------------------------------------------------
+
+  OLD placeholder impedances
+   bus      kV   |Zkk| pu   fault MVA   fault kA   AIC class needed
+     1  20.000     0.2550        1961       56.6   n/a        SMR gen
+     2 230.000     0.2688        1860        4.7   n/a        substation
+     4  34.500     0.2742        1823       30.5   31.5 kA    campus MV  margin 3%
+     5  34.500     0.2769        1806       30.2   31.5 kA    ESS  margin 4%
+     6  34.500     0.2842        1759       29.4   31.5 kA    cooling  margin 7%
+     7   0.415     0.2862        1747         --   see below  network LV  (lumped - not a real bus)
+     8   0.415     0.2802        1784         --   see below  GPU LV  (lumped - not a real bus)
+     9   0.415     0.2893        1729         --   see below  BOP LV  (lumped - not a real bus)
+
+  NEW A2.2 impedances
+   bus      kV   |Zkk| pu   fault MVA   fault kA   AIC class needed
+     1  20.000     0.2550        1961       56.6   n/a        SMR gen
+     2 230.000     0.2688        1860        4.7   n/a        substation
+     4  34.500     0.2742        1823       30.5   31.5 kA    campus MV  margin 3%
+     5  34.500     0.2769        1806       30.2   31.5 kA    ESS  margin 4%
+     6  34.500     1.6359         306        5.1   16 kA      cooling  margin 68%
+     7   0.415     1.8879         265         --   see below  network LV  (lumped - not a real bus)
+     8   0.415     0.4078        1226         --   see below  GPU LV  (lumped - not a real bus)
+     9   0.415    65.2815           8         --   see below  BOP LV  (lumped - not a real bus)
+
+------------------------------------------------------------------------------------------------
+  LV BREAKER DUTY  --  per transformer, NOT from the lumped bus
+------------------------------------------------------------------------------------------------
+  The 9-bus model puts all 88 hall transformers on one LV bus, which
+  implies 88 LV boards in parallel.  They are not: each 3000 kVA unit
+  feeds its own board, so LV fault duty is set by ONE transformer.
+  This is a limit of the lumped model, not a defect - but the lumped
+  number must NOT be used for breaker selection.
+
+      kVA     %Z    LV V   I_f kA   +motor  AIC needed
+     2500   6.5%     415     53.5     58.9       65 kA
+     2500   6.5%     480     46.3     50.9       65 kA
+     3000   6.5%     415     64.2     70.6       85 kA
+     3000   6.5%     480     55.5     61.1       65 kA
+     3750   6.5%     415     80.3     88.3      100 kA
+     3750   6.5%     480     69.4     76.3       85 kA
+
+  Selected 3000 kVA at 415 V: ~64 kA bolted, ~71 kA with
+  contribution -> 85 kA AIC class LV breakers.  Sensitivity: at the
+  6.0 %Z end of the band it rises to ~70/77 kA, still 85 kA class.
+
+------------------------------------------------------------------------------------------------
+  UV_TRIP_V_PU = 0.70  --  what voltage does bus 8 actually see?
+------------------------------------------------------------------------------------------------
+    fault at   V bus8 OLD   V bus8 NEW    trips at 0.70?
+       bus 4       0.0000       0.0000 OLD yes / NEW yes
+       bus 6       0.0447       0.8631  OLD yes / NEW no
+       bus 8       0.0000       0.0000 OLD yes / NEW yes
+       bus 2       0.0048       0.0048 OLD yes / NEW yes
+
+  ERCOT NOGRR282 Large Electronic Load ride-through (A4.1):
+    0.90-1.10 pu  continuous     0.80-0.90  2.0 s
+    0.50-0.80 pu  0.5 s          0.20-0.50  0.25 s
+  An INSTANTANEOUS trip at 0.70 pu sits inside the 0.5 s zone.
+================================================================================================
+
+================================================================================================
+  CCT — fault at bus 4 (campus MV), islanded, 3-phase, xf=0.03, natrium
+================================================================================================
+  impedances        last stable   first unstable   CCT
+  OLD placeholder        24 cyc             none   >24 cycles
+  NEW A2.2               24 cyc             none   >24 cycles
+  UNCHANGED — the fault is UPSTREAM of the corrected impedances, so the
+  machine sees the same network either way.
+
+================================================================================================
+  DYNAMIC SCENARIOS — old vs new impedances, natrium
+================================================================================================
+  impedances       case      dev mHz     nadir   v_min pu   relay
+  OLD placeholder  S7          812.1   59.1879     0.9933       1
+  OLD placeholder  S2          301.5   59.7292     0.9884       0
+  OLD placeholder  S1 dyn      484.0   59.5160     0.9846       0
+  NEW A2.2         S7          822.8   59.1772     0.9581       1
+  NEW A2.2         S2          293.6   59.7327     0.9730       0
+  NEW A2.2         S1 dyn      474.2   59.5258     0.9686       0
+
+  FREQUENCY moves ~1 % -> the A4 findings survive.
+  VOLTAGE moves materially -> the old model had almost no voltage regulation
+  because x was 21x too small.  That is the point of the correction.
+
+================================================================================================
+  sfr_anchor DIAGNOSIS — the model was right, the test was wrong (two defects)
+================================================================================================
+  (a) Sh_Step is a constant-IMPEDANCE shunt, P = V^2*g, but the prediction
+      assumed a flat 50 MW.  Fix: measure the power actually injected.
+      12.6 % -> 10.3 %, and settle error 1.8 % -> 0.4 %.
+
+  (b) The step was applied at bus 8, BEHIND the hall transformers, while being
+      compared against dP/2H which assumes the step is AT the machine.
+
+      step applied at          v pu     P MW    ROCOF     pred   err %
+      bus 8 GPU (as-built)   0.9872     48.7   -0.658   -0.733    10.3
+      bus 4 campus MV        0.9952     49.5   -0.720   -0.745     3.4
+      bus 2 substation       0.9958     49.6   -0.724   -0.746     3.0
+      bus 1 machine terminal 0.9971     49.7   -0.734   -0.748     1.9
+
+      Monotonic with electrical distance.  Fix: step at bus 1.
+      Result 1.9 % / 0.5 %, BETTER than the 4.6 % / 3.6 % before A2.3.
+
+      Storage-contamination hypothesis TESTED AND REJECTED first:
+      storage OFF 9.2 % vs storage ON 10.3 % — worth ~1 point, not 9.
+
+  (c) FOURTH INSTANCE of the project's recurring defect: the anchor CANNOT
+      detect a wrong inertia, because rocof_pred is computed from the same H.
+      as built  M=10.4      PASS (1.9 %)
+      M +25%  (H wrong)     PASS (1.6 %)   <-- should have failed
+      M -20%  (H wrong)     PASS (2.4 %)   <-- should have failed
+      Partial close: M is now PINNED, so drift is caught.  A real close needs
+      Track E's MATLAB reference ROCOF as an INDEPENDENT number.
+      Until then this anchor must NOT be called "validated against MATLAB".

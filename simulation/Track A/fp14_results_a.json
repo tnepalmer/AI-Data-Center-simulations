@@ -1,0 +1,434 @@
+[
+ {
+  "combo": 1,
+  "scen": "S1",
+  "moves": 99,
+  "score": 70.9,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9693,
+  "v_gpu": 0.9889,
+  "v_band": 0.0339,
+  "vq": [
+   4.2,
+   5.3,
+   4.0,
+   2.3
+  ],
+  "secs": 20.6
+ },
+ {
+  "combo": 1,
+  "scen": "S2",
+  "moves": 99,
+  "score": 79.2,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9795,
+  "v_gpu": 0.9919,
+  "v_band": 0.0238,
+  "vq": [
+   4.8,
+   5.5,
+   4.0,
+   2.8
+  ],
+  "secs": 5.0
+ },
+ {
+  "combo": 1,
+  "scen": "S6",
+  "moves": 99,
+  "score": 76.0,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9686,
+  "v_gpu": 0.9893,
+  "v_band": 0.0344,
+  "vq": [
+   4.1,
+   5.4,
+   4.0,
+   2.3
+  ],
+  "secs": 12.0
+ },
+ {
+  "combo": 1,
+  "scen": "S7a",
+  "moves": 99,
+  "score": 72.5,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9707,
+  "v_gpu": 0.989,
+  "v_band": 0.0324,
+  "vq": [
+   4.2,
+   5.3,
+   4.0,
+   2.4
+  ],
+  "secs": 7.6
+ },
+ {
+  "combo": 28,
+  "scen": "S1",
+  "moves": 99,
+  "score": 38.6,
+  "verdict": "FAIL",
+  "err": null,
+  "v_min": 0.9694,
+  "v_gpu": 0.989,
+  "v_band": 0.0338,
+  "vq": [
+   4.2,
+   5.3,
+   4.0,
+   2.3
+  ],
+  "secs": 34.1
+ },
+ {
+  "combo": 28,
+  "scen": "S2",
+  "moves": 99,
+  "score": 77.2,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9795,
+  "v_gpu": 0.9918,
+  "v_band": 0.0238,
+  "vq": [
+   4.8,
+   5.5,
+   4.0,
+   2.8
+  ],
+  "secs": 15.7
+ },
+ {
+  "combo": 28,
+  "scen": "S6",
+  "moves": 99,
+  "score": 72.4,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9688,
+  "v_gpu": 0.988,
+  "v_band": 0.0348,
+  "vq": [
+   4.1,
+   5.3,
+   4.0,
+   2.3
+  ],
+  "secs": 12.6
+ },
+ {
+  "combo": 28,
+  "scen": "S7a",
+  "moves": 99,
+  "score": 0.0,
+  "verdict": "FAIL",
+  "err": null,
+  "v_min": 0.9695,
+  "v_gpu": 0.9882,
+  "v_band": 0.036,
+  "vq": [
+   4.2,
+   5.3,
+   4.0,
+   2.2
+  ],
+  "secs": 9.5
+ },
+ {
+  "combo": 55,
+  "scen": "S1",
+  "moves": 99,
+  "score": 71.4,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9687,
+  "v_gpu": 0.9885,
+  "v_band": 0.0347,
+  "vq": [
+   4.1,
+   5.3,
+   4.0,
+   2.3
+  ],
+  "secs": 20.3
+ },
+ {
+  "combo": 55,
+  "scen": "S2",
+  "moves": 99,
+  "score": 79.6,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9792,
+  "v_gpu": 0.9918,
+  "v_band": 0.0241,
+  "vq": [
+   4.8,
+   5.5,
+   4.0,
+   2.8
+  ],
+  "secs": 15.0
+ },
+ {
+  "combo": 55,
+  "scen": "S6",
+  "moves": 99,
+  "score": 77.4,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9688,
+  "v_gpu": 0.9884,
+  "v_band": 0.0343,
+  "vq": [
+   4.1,
+   5.3,
+   4.0,
+   2.3
+  ],
+  "secs": 12.9
+ },
+ {
+  "combo": 55,
+  "scen": "S7a",
+  "moves": 99,
+  "score": 40.4,
+  "verdict": "FAIL",
+  "err": null,
+  "v_min": 0.9694,
+  "v_gpu": 0.9884,
+  "v_band": 0.0339,
+  "vq": [
+   4.2,
+   5.3,
+   4.0,
+   2.3
+  ],
+  "secs": 38.9
+ },
+ {
+  "combo": 1,
+  "scen": "S1",
+  "moves": 0,
+  "score": 69.1,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9591,
+  "v_gpu": 0.9801,
+  "v_band": 0.0437,
+  "vq": [
+   3.5,
+   4.8,
+   4.0,
+   1.8
+  ],
+  "secs": 6.2
+ },
+ {
+  "combo": 1,
+  "scen": "S2",
+  "moves": 0,
+  "score": 77.6,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9697,
+  "v_gpu": 0.9818,
+  "v_band": 0.0321,
+  "vq": [
+   4.2,
+   4.9,
+   4.0,
+   2.4
+  ],
+  "secs": 4.0
+ },
+ {
+  "combo": 1,
+  "scen": "S6",
+  "moves": 0,
+  "score": 74.1,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9591,
+  "v_gpu": 0.9762,
+  "v_band": 0.0439,
+  "vq": [
+   3.5,
+   4.6,
+   4.0,
+   1.8
+  ],
+  "secs": 6.3
+ },
+ {
+  "combo": 1,
+  "scen": "S7a",
+  "moves": 0,
+  "score": 71.6,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9656,
+  "v_gpu": 0.984,
+  "v_band": 0.0362,
+  "vq": [
+   3.9,
+   5.0,
+   4.0,
+   2.2
+  ],
+  "secs": 6.7
+ },
+ {
+  "combo": 28,
+  "scen": "S1",
+  "moves": 0,
+  "score": 36.8,
+  "verdict": "FAIL",
+  "err": null,
+  "v_min": 0.9591,
+  "v_gpu": 0.9796,
+  "v_band": 0.0437,
+  "vq": [
+   3.5,
+   4.8,
+   4.0,
+   1.8
+  ],
+  "secs": 7.1
+ },
+ {
+  "combo": 28,
+  "scen": "S2",
+  "moves": 0,
+  "score": 75.0,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9672,
+  "v_gpu": 0.9786,
+  "v_band": 0.0346,
+  "vq": [
+   4.0,
+   4.7,
+   4.0,
+   2.3
+  ],
+  "secs": 4.0
+ },
+ {
+  "combo": 28,
+  "scen": "S6",
+  "moves": 0,
+  "score": 70.1,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9556,
+  "v_gpu": 0.9733,
+  "v_band": 0.0475,
+  "vq": [
+   3.3,
+   4.4,
+   4.0,
+   1.6
+  ],
+  "secs": 6.2
+ },
+ {
+  "combo": 28,
+  "scen": "S7a",
+  "moves": 0,
+  "score": 0.0,
+  "verdict": "FAIL",
+  "err": null,
+  "v_min": 0.9462,
+  "v_gpu": 0.9627,
+  "v_band": 0.0603,
+  "vq": [
+   2.8,
+   3.8,
+   1.6,
+   1.0
+  ],
+  "secs": 6.2
+ },
+ {
+  "combo": 55,
+  "scen": "S1",
+  "moves": 0,
+  "score": 69.7,
+  "verdict": "DEGRADED",
+  "err": null,
+  "v_min": 0.9591,
+  "v_gpu": 0.9801,
+  "v_band": 0.0437,
+  "vq": [
+   3.5,
+   4.8,
+   4.0,
+   1.8
+  ],
+  "secs": 6.4
+ },
+ {
+  "combo": 55,
+  "scen": "S2",
+  "moves": 0,
+  "score": 78.2,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9707,
+  "v_gpu": 0.9829,
+  "v_band": 0.0312,
+  "vq": [
+   4.2,
+   5.0,
+   4.0,
+   2.4
+  ],
+  "secs": 4.2
+ },
+ {
+  "combo": 55,
+  "scen": "S6",
+  "moves": 0,
+  "score": 75.7,
+  "verdict": "PASS",
+  "err": null,
+  "v_min": 0.9591,
+  "v_gpu": 0.9801,
+  "v_band": 0.0439,
+  "vq": [
+   3.5,
+   4.8,
+   4.0,
+   1.8
+  ],
+  "secs": 6.5
+ },
+ {
+  "combo": 55,
+  "scen": "S7a",
+  "moves": 0,
+  "score": 39.3,
+  "verdict": "FAIL",
+  "err": null,
+  "v_min": 0.9628,
+  "v_gpu": 0.9812,
+  "v_band": 0.0389,
+  "vq": [
+   3.8,
+   4.9,
+   4.0,
+   2.1
+  ],
+  "secs": 6.2
+ }
+]

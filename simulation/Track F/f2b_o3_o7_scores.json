@@ -1,0 +1,26 @@
+{
+ "S7a_natrium": {
+  "score": 57.4,
+  "verdict": "DEGRADED",
+  "basis": "transient",
+  "opt": null
+ },
+ "S7a_nuscale": {
+  "score": 64.2,
+  "verdict": "DEGRADED",
+  "basis": "transient",
+  "opt": null
+ },
+ "S7b_natrium": {
+  "score": 43.2,
+  "verdict": "FAIL",
+  "basis": "adequacy",
+  "opt": 43.2
+ },
+ "S7b_nuscale": {
+  "score": 8.8,
+  "verdict": "FAIL",
+  "basis": "adequacy",
+  "opt": 100.0
+ }
+}

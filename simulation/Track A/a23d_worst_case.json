@@ -1,0 +1,257 @@
+{
+ "rows": [
+  {
+   "arrangement": "1 x 400 MVA, 8 %Z",
+   "utility": "500 MVA (A2.3 basis)",
+   "kA_nominal": 27.6,
+   "kA_minus7p5pct_Z": 28.2,
+   "kA_worst": 29.7,
+   "kA_worst_xr40_equiv": 35.4
+  },
+  {
+   "arrangement": "1 x 400 MVA, 8 %Z",
+   "utility": "2 GVA",
+   "kA_nominal": 38.6,
+   "kA_minus7p5pct_Z": 39.8,
+   "kA_worst": 41.3,
+   "kA_worst_xr40_equiv": 49.2
+  },
+  {
+   "arrangement": "1 x 400 MVA, 8 %Z",
+   "utility": "10 GVA",
+   "kA_nominal": 62.4,
+   "kA_minus7p5pct_Z": 65.4,
+   "kA_worst": 66.9,
+   "kA_worst_xr40_equiv": 79.7
+  },
+  {
+   "arrangement": "1 x 400 MVA, 8 %Z",
+   "utility": "15.06 GVA (63 kA at 138 kV)",
+   "kA_nominal": 68.0,
+   "kA_minus7p5pct_Z": 71.7,
+   "kA_worst": 73.2,
+   "kA_worst_xr40_equiv": 87.2
+  },
+  {
+   "arrangement": "1 x 400 MVA, 8 %Z",
+   "utility": "infinite bus",
+   "kA_nominal": 85.7,
+   "kA_minus7p5pct_Z": 91.9,
+   "kA_worst": 93.4,
+   "kA_worst_xr40_equiv": 111.3
+  },
+  {
+   "arrangement": "1 x 400 MVA, 12 %Z",
+   "utility": "500 MVA (A2.3 basis)",
+   "kA_nominal": 25.1,
+   "kA_minus7p5pct_Z": 25.8,
+   "kA_worst": 27.3,
+   "kA_worst_xr40_equiv": 32.5
+  },
+  {
+   "arrangement": "1 x 400 MVA, 12 %Z",
+   "utility": "2 GVA",
+   "kA_nominal": 33.3,
+   "kA_minus7p5pct_Z": 34.5,
+   "kA_worst": 36.0,
+   "kA_worst_xr40_equiv": 42.9
+  },
+  {
+   "arrangement": "1 x 400 MVA, 12 %Z",
+   "utility": "10 GVA",
+   "kA_nominal": 48.2,
+   "kA_minus7p5pct_Z": 50.7,
+   "kA_worst": 52.2,
+   "kA_worst_xr40_equiv": 62.2
+  },
+  {
+   "arrangement": "1 x 400 MVA, 12 %Z",
+   "utility": "15.06 GVA (63 kA at 138 kV)",
+   "kA_nominal": 51.3,
+   "kA_minus7p5pct_Z": 54.2,
+   "kA_worst": 55.7,
+   "kA_worst_xr40_equiv": 66.4
+  },
+  {
+   "arrangement": "1 x 400 MVA, 12 %Z",
+   "utility": "infinite bus",
+   "kA_nominal": 60.0,
+   "kA_minus7p5pct_Z": 64.2,
+   "kA_worst": 65.7,
+   "kA_worst_xr40_equiv": 78.3
+  },
+  {
+   "arrangement": "2 x 200 MVA, 12 %Z, tied",
+   "utility": "500 MVA (A2.3 basis)",
+   "kA_nominal": 25.1,
+   "kA_minus7p5pct_Z": 25.8,
+   "kA_worst": 27.3,
+   "kA_worst_xr40_equiv": 32.5
+  },
+  {
+   "arrangement": "2 x 200 MVA, 12 %Z, tied",
+   "utility": "2 GVA",
+   "kA_nominal": 33.3,
+   "kA_minus7p5pct_Z": 34.5,
+   "kA_worst": 36.0,
+   "kA_worst_xr40_equiv": 42.9
+  },
+  {
+   "arrangement": "2 x 200 MVA, 12 %Z, tied",
+   "utility": "10 GVA",
+   "kA_nominal": 48.2,
+   "kA_minus7p5pct_Z": 50.7,
+   "kA_worst": 52.2,
+   "kA_worst_xr40_equiv": 62.2
+  },
+  {
+   "arrangement": "2 x 200 MVA, 12 %Z, tied",
+   "utility": "15.06 GVA (63 kA at 138 kV)",
+   "kA_nominal": 51.3,
+   "kA_minus7p5pct_Z": 54.2,
+   "kA_worst": 55.7,
+   "kA_worst_xr40_equiv": 66.4
+  },
+  {
+   "arrangement": "2 x 200 MVA, 12 %Z, tied",
+   "utility": "infinite bus",
+   "kA_nominal": 60.0,
+   "kA_minus7p5pct_Z": 64.2,
+   "kA_worst": 65.7,
+   "kA_worst_xr40_equiv": 78.3
+  },
+  {
+   "arrangement": "2 x 200 MVA, 10 %Z, split",
+   "utility": "500 MVA (A2.3 basis)",
+   "kA_nominal": 18.6,
+   "kA_minus7p5pct_Z": 19.2,
+   "kA_worst": 20.0,
+   "kA_worst_xr40_equiv": 23.8
+  },
+  {
+   "arrangement": "2 x 200 MVA, 10 %Z, split",
+   "utility": "2 GVA",
+   "kA_nominal": 23.6,
+   "kA_minus7p5pct_Z": 24.7,
+   "kA_worst": 25.4,
+   "kA_worst_xr40_equiv": 30.3
+  },
+  {
+   "arrangement": "2 x 200 MVA, 10 %Z, split",
+   "utility": "10 GVA",
+   "kA_nominal": 31.0,
+   "kA_minus7p5pct_Z": 32.9,
+   "kA_worst": 33.7,
+   "kA_worst_xr40_equiv": 40.1
+  },
+  {
+   "arrangement": "2 x 200 MVA, 10 %Z, split",
+   "utility": "15.06 GVA (63 kA at 138 kV)",
+   "kA_nominal": 32.4,
+   "kA_minus7p5pct_Z": 34.5,
+   "kA_worst": 35.2,
+   "kA_worst_xr40_equiv": 41.9
+  },
+  {
+   "arrangement": "2 x 200 MVA, 10 %Z, split",
+   "utility": "infinite bus",
+   "kA_nominal": 35.8,
+   "kA_minus7p5pct_Z": 38.4,
+   "kA_worst": 39.2,
+   "kA_worst_xr40_equiv": 46.7
+  },
+  {
+   "arrangement": "2 x 200 MVA, 12 %Z, split",
+   "utility": "500 MVA (A2.3 basis)",
+   "kA_nominal": 17.2,
+   "kA_minus7p5pct_Z": 17.9,
+   "kA_worst": 18.7,
+   "kA_worst_xr40_equiv": 22.2
+  },
+  {
+   "arrangement": "2 x 200 MVA, 12 %Z, split",
+   "utility": "2 GVA",
+   "kA_nominal": 21.3,
+   "kA_minus7p5pct_Z": 22.3,
+   "kA_worst": 23.1,
+   "kA_worst_xr40_equiv": 27.5
+  },
+  {
+   "arrangement": "2 x 200 MVA, 12 %Z, split",
+   "utility": "10 GVA",
+   "kA_nominal": 27.0,
+   "kA_minus7p5pct_Z": 28.7,
+   "kA_worst": 29.4,
+   "kA_worst_xr40_equiv": 35.1
+  },
+  {
+   "arrangement": "2 x 200 MVA, 12 %Z, split",
+   "utility": "15.06 GVA (63 kA at 138 kV)",
+   "kA_nominal": 28.0,
+   "kA_minus7p5pct_Z": 29.8,
+   "kA_worst": 30.5,
+   "kA_worst_xr40_equiv": 36.4
+  },
+  {
+   "arrangement": "2 x 200 MVA, 12 %Z, split",
+   "utility": "infinite bus",
+   "kA_nominal": 30.4,
+   "kA_minus7p5pct_Z": 32.6,
+   "kA_worst": 33.4,
+   "kA_worst_xr40_equiv": 39.8
+  },
+  {
+   "arrangement": "2 x 200 MVA, 15 %Z, split",
+   "utility": "500 MVA (A2.3 basis)",
+   "kA_nominal": 15.6,
+   "kA_minus7p5pct_Z": 16.3,
+   "kA_worst": 17.0,
+   "kA_worst_xr40_equiv": 20.3
+  },
+  {
+   "arrangement": "2 x 200 MVA, 15 %Z, split",
+   "utility": "2 GVA",
+   "kA_nominal": 18.8,
+   "kA_minus7p5pct_Z": 19.7,
+   "kA_worst": 20.4,
+   "kA_worst_xr40_equiv": 24.3
+  },
+  {
+   "arrangement": "2 x 200 MVA, 15 %Z, split",
+   "utility": "10 GVA",
+   "kA_nominal": 22.8,
+   "kA_minus7p5pct_Z": 24.2,
+   "kA_worst": 24.9,
+   "kA_worst_xr40_equiv": 29.7
+  },
+  {
+   "arrangement": "2 x 200 MVA, 15 %Z, split",
+   "utility": "15.06 GVA (63 kA at 138 kV)",
+   "kA_nominal": 23.4,
+   "kA_minus7p5pct_Z": 24.9,
+   "kA_worst": 25.7,
+   "kA_worst_xr40_equiv": 30.6
+  },
+  {
+   "arrangement": "2 x 200 MVA, 15 %Z, split",
+   "utility": "infinite bus",
+   "kA_nominal": 25.0,
+   "kA_minus7p5pct_Z": 26.8,
+   "kA_worst": 27.5,
+   "kA_worst_xr40_equiv": 32.8
+  }
+ ],
+ "xr_multiplier_40_vs_17": 1.191,
+ "weakest": {
+  "utility_mva": 500,
+  "islanded_split_12pct": 14.9
+ },
+ "tiers_kA": [
+  25,
+  31.5,
+  40,
+  50,
+  63
+ ],
+ "basis": "34.5 kV bus 4, kA symmetrical; worst = -7.5 % Z on GSU and main transformers + inverter 1.5 pu x 300 MW"
+}

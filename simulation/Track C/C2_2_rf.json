@@ -1,0 +1,46 @@
+[
+ {
+  "par": {
+   "rf": 0.0
+  },
+  "zeta": 0.0065,
+  "f_osc_hz": 2.35,
+  "dip_hz": -0.2721,
+  "settle": 59.853,
+  "scram_nadir": 59.54,
+  "p_peak_pu": 1.019
+ },
+ {
+  "par": {
+   "rf": 0.01
+  },
+  "zeta": 0.0099,
+  "f_osc_hz": 2.35,
+  "dip_hz": -0.2884,
+  "settle": 59.847,
+  "scram_nadir": 59.525,
+  "p_peak_pu": 1.018
+ },
+ {
+  "par": {
+   "rf": 0.03
+  },
+  "zeta": 0.0099,
+  "f_osc_hz": 2.35,
+  "dip_hz": -0.2867,
+  "settle": 59.849,
+  "scram_nadir": 59.527,
+  "p_peak_pu": 1.017
+ },
+ {
+  "par": {
+   "rf": 0.06
+  },
+  "zeta": 0.0188,
+  "f_osc_hz": 2.34,
+  "dip_hz": -0.3022,
+  "settle": 59.789,
+  "scram_nadir": 59.516,
+  "p_peak_pu": 1.016
+ }
+]

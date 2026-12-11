@@ -1,0 +1,41 @@
+{
+ "nuscale_S7a": {
+  "ws": 64.2,
+  "v": "DEGRADED"
+ },
+ "nuscale_S7b": {
+  "ws": 100.0,
+  "v": "PASS",
+  "cc": 8.8,
+  "ind": 100.0,
+  "unserved": 40.0,
+  "imp": 30.0,
+  "endur": 30.0
+ },
+ "natrium_S7a": {
+  "ws": 57.4,
+  "v": "DEGRADED"
+ },
+ "natrium_S7b": {
+  "ws": 45.0,
+  "v": "DEGRADED",
+  "cc": 45.0,
+  "ind": 45.0,
+  "unserved": 11.2,
+  "imp": 3.8,
+  "endur": 30.0
+ },
+ "bwrx300_S7a": {
+  "ws": 0.0,
+  "v": "FAIL"
+ },
+ "bwrx300_S7b": {
+  "ws": 0.0,
+  "v": "FAIL",
+  "cc": 5.6,
+  "ind": 5.6,
+  "unserved": 0.5,
+  "imp": 0.0,
+  "endur": 5.2
+ }
+}

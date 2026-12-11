@@ -1,0 +1,823 @@
+{
+ "n_runs": 8370,
+ "n_unique": 8370,
+ "runs_by_set": {
+  "A|6|cat": 648,
+  "A|6|gfm": 96,
+  "A|7|cat": 648,
+  "A|7|gfm": 96,
+  "A|8|cat": 648,
+  "A|8|gfm": 96,
+  "A|9|cat": 648,
+  "A|9|gfm": 96,
+  "A|10|cat": 648,
+  "A|10|gfm": 96,
+  "A|11|cat": 648,
+  "A|11|gfm": 96,
+  "B|6|cat": 567,
+  "B|6|gfm": 84,
+  "B|7|cat": 567,
+  "B|7|gfm": 84,
+  "B|8|cat": 567,
+  "B|8|gfm": 84,
+  "B|9|cat": 567,
+  "B|9|gfm": 84,
+  "B|10|cat": 567,
+  "B|10|gfm": 84,
+  "B|11|cat": 567,
+  "B|11|gfm": 84
+ },
+ "verdicts_all": {
+  "PASS": 4687,
+  "DEGRADED": 1411,
+  "FAIL": 2272
+ },
+ "n_combinations": 1116,
+ "zero_fail": {
+  "A|6|NuScale": {
+   "n": 29,
+   "n_gfm": 2,
+   "best": 80.46
+  },
+  "A|7|NuScale": {
+   "n": 8,
+   "n_gfm": 2,
+   "best": 79.34
+  },
+  "B|6|NuScale": {
+   "n": 29,
+   "n_gfm": 2,
+   "best": 80.03
+  },
+  "B|7|NuScale": {
+   "n": 8,
+   "n_gfm": 2,
+   "best": 79.07
+  }
+ },
+ "zero_fail_total": 74,
+ "fail_rate": {
+  "S1|BWRX-300|cat": 0.759,
+  "S1|BWRX-300|gfm": 0.0,
+  "S1|Natrium|cat": 0.074,
+  "S1|Natrium|gfm": 0.0,
+  "S1|NuScale|cat": 0.636,
+  "S1|NuScale|gfm": 0.833,
+  "S2|BWRX-300|cat": 0.0,
+  "S2|BWRX-300|gfm": 0.0,
+  "S2|Natrium|cat": 0.0,
+  "S2|Natrium|gfm": 0.0,
+  "S2|NuScale|cat": 0.0,
+  "S2|NuScale|gfm": 0.0,
+  "S3|BWRX-300|cat": 0.0,
+  "S3|BWRX-300|gfm": 0.0,
+  "S3|Natrium|cat": 0.0,
+  "S3|Natrium|gfm": 0.0,
+  "S3|NuScale|cat": 0.0,
+  "S3|NuScale|gfm": 0.0,
+  "S4|BWRX-300|cat": 0.426,
+  "S4|BWRX-300|gfm": 0.0,
+  "S4|Natrium|cat": 0.0,
+  "S4|Natrium|gfm": 0.0,
+  "S4|NuScale|cat": 0.241,
+  "S4|NuScale|gfm": 0.0,
+  "S5|BWRX-300|cat": 0.0,
+  "S5|BWRX-300|gfm": 0.0,
+  "S5|Natrium|cat": 0.0,
+  "S5|Natrium|gfm": 0.0,
+  "S5|NuScale|cat": 0.0,
+  "S5|NuScale|gfm": 0.0,
+  "S6|BWRX-300|cat": 0.056,
+  "S6|BWRX-300|gfm": 0.0,
+  "S6|Natrium|cat": 0.0,
+  "S6|Natrium|gfm": 0.0,
+  "S6|NuScale|cat": 0.056,
+  "S6|NuScale|gfm": 0.0,
+  "S7a|BWRX-300|cat": 1.0,
+  "S7a|BWRX-300|gfm": 1.0,
+  "S7a|Natrium|cat": 1.0,
+  "S7a|Natrium|gfm": 1.0,
+  "S7a|NuScale|cat": 0.475,
+  "S7a|NuScale|gfm": 0.375,
+  "S7b|BWRX-300|cat": 1.0,
+  "S7b|BWRX-300|gfm": 0.5,
+  "S7b|Natrium|cat": 0.5,
+  "S7b|Natrium|gfm": 0.5,
+  "S7b|NuScale|cat": 0.167,
+  "S7b|NuScale|gfm": 0.0
+ },
+ "catalogue_variance": {
+  "A|6": {
+   "total_var": 55.39,
+   "reactor_share": 1.0,
+   "fast_share": 0.0001,
+   "ess_share": 0.0001,
+   "within_reactor_range": 0.49
+  },
+  "A|7": {
+   "total_var": 59.94,
+   "reactor_share": 0.97,
+   "fast_share": 0.0074,
+   "ess_share": 0.0027,
+   "within_reactor_range": 4.14
+  },
+  "A|8": {
+   "total_var": 56.75,
+   "reactor_share": 0.986,
+   "fast_share": 0.0025,
+   "ess_share": 0.0013,
+   "within_reactor_range": 4.07
+  },
+  "A|9": {
+   "total_var": 85.2,
+   "reactor_share": 0.984,
+   "fast_share": 0.0044,
+   "ess_share": 0.0011,
+   "within_reactor_range": 4.39
+  },
+  "A|10": {
+   "total_var": 109.85,
+   "reactor_share": 0.706,
+   "fast_share": 0.0999,
+   "ess_share": 0.0017,
+   "within_reactor_range": 22.07
+  },
+  "A|11": {
+   "total_var": 136.06,
+   "reactor_share": 0.711,
+   "fast_share": 0.173,
+   "ess_share": 0.0026,
+   "within_reactor_range": 26.95
+  },
+  "B|6": {
+   "total_var": 69.77,
+   "reactor_share": 1.0,
+   "fast_share": 0.0001,
+   "ess_share": 0.0001,
+   "within_reactor_range": 0.55
+  },
+  "B|7": {
+   "total_var": 66.77,
+   "reactor_share": 0.964,
+   "fast_share": 0.0087,
+   "ess_share": 0.0031,
+   "within_reactor_range": 4.65
+  },
+  "B|8": {
+   "total_var": 51.38,
+   "reactor_share": 0.979,
+   "fast_share": 0.0036,
+   "ess_share": 0.0019,
+   "within_reactor_range": 4.97
+  },
+  "B|9": {
+   "total_var": 92.87,
+   "reactor_share": 0.98,
+   "fast_share": 0.0052,
+   "ess_share": 0.0013,
+   "within_reactor_range": 4.94
+  },
+  "B|10": {
+   "total_var": 105.71,
+   "reactor_share": 0.592,
+   "fast_share": 0.1376,
+   "ess_share": 0.0022,
+   "within_reactor_range": 25.42
+  },
+  "B|11": {
+   "total_var": 102.97,
+   "reactor_share": 0.566,
+   "fast_share": 0.2517,
+   "ess_share": 0.0078,
+   "within_reactor_range": 30.1
+  }
+ },
+ "gfm_gain": {
+  "A|6|NuScale": {
+   "cat": 80.46,
+   "cat_fails": [],
+   "gfm": 79.2,
+   "gfm_fails": [],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": -1.26
+  },
+  "A|6|BWRX-300": {
+   "cat": 62.51,
+   "cat_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 72.59,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 10.08
+  },
+  "A|6|Natrium": {
+   "cat": 74.49,
+   "cat_fails": [
+    "S7a"
+   ],
+   "gfm": 76.0,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 1.51
+  },
+  "A|7|NuScale": {
+   "cat": 79.34,
+   "cat_fails": [],
+   "gfm": 78.91,
+   "gfm_fails": [],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": -0.43
+  },
+  "A|7|BWRX-300": {
+   "cat": 61.53,
+   "cat_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 72.04,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "Active Power CleanSource flywheel 42.5 MW",
+   "delta": 10.51
+  },
+  "A|7|Natrium": {
+   "cat": 73.89,
+   "cat_fails": [
+    "S7a"
+   ],
+   "gfm": 75.58,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 1.69
+  },
+  "A|8|NuScale": {
+   "cat": 75.77,
+   "cat_fails": [
+    "S7a"
+   ],
+   "gfm": 74.62,
+   "gfm_fails": [
+    "S1"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": -1.15
+  },
+  "A|8|BWRX-300": {
+   "cat": 57.17,
+   "cat_fails": [
+    "S1",
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 71.64,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 14.47
+  },
+  "A|8|Natrium": {
+   "cat": 73.52,
+   "cat_fails": [
+    "S7a"
+   ],
+   "gfm": 75.18,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 1.66
+  },
+  "A|9|NuScale": {
+   "cat": 74.67,
+   "cat_fails": [
+    "S1"
+   ],
+   "gfm": 74.82,
+   "gfm_fails": [
+    "S1"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 0.15
+  },
+  "A|9|BWRX-300": {
+   "cat": 56.36,
+   "cat_fails": [
+    "S1",
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 70.86,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "No fast layer",
+   "delta": 14.5
+  },
+  "A|9|Natrium": {
+   "cat": 72.56,
+   "cat_fails": [
+    "S7a"
+   ],
+   "gfm": 74.43,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "No fast layer",
+   "delta": 1.87
+  },
+  "A|10|NuScale": {
+   "cat": 73.92,
+   "cat_fails": [
+    "S1"
+   ],
+   "gfm": 74.35,
+   "gfm_fails": [
+    "S1"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 0.43
+  },
+  "A|10|BWRX-300": {
+   "cat": 50.96,
+   "cat_fails": [
+    "S1",
+    "S4",
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 69.8,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 18.84
+  },
+  "A|10|Natrium": {
+   "cat": 71.87,
+   "cat_fails": [
+    "S7a"
+   ],
+   "gfm": 74.36,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 2.49
+  },
+  "A|11|NuScale": {
+   "cat": 67.75,
+   "cat_fails": [
+    "S1",
+    "S4"
+   ],
+   "gfm": 71.37,
+   "gfm_fails": [
+    "S1"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 3.62
+  },
+  "A|11|BWRX-300": {
+   "cat": 49.63,
+   "cat_fails": [
+    "S1",
+    "S4",
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 67.66,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 18.03
+  },
+  "A|11|Natrium": {
+   "cat": 70.8,
+   "cat_fails": [
+    "S7a"
+   ],
+   "gfm": 73.68,
+   "gfm_fails": [
+    "S7a"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 2.88
+  },
+  "B|6|NuScale": {
+   "cat": 80.03,
+   "cat_fails": [],
+   "gfm": 78.57,
+   "gfm_fails": [],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": -1.46
+  },
+  "B|6|BWRX-300": {
+   "cat": 60.03,
+   "cat_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 63.09,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 3.06
+  },
+  "B|6|Natrium": {
+   "cat": 66.24,
+   "cat_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 67.42,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 1.18
+  },
+  "B|7|NuScale": {
+   "cat": 79.07,
+   "cat_fails": [],
+   "gfm": 78.7,
+   "gfm_fails": [],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": -0.37
+  },
+  "B|7|BWRX-300": {
+   "cat": 59.11,
+   "cat_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 62.51,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 3.4
+  },
+  "B|7|Natrium": {
+   "cat": 65.83,
+   "cat_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 66.82,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 0.99
+  },
+  "B|8|NuScale": {
+   "cat": 75.14,
+   "cat_fails": [
+    "S7a"
+   ],
+   "gfm": 73.2,
+   "gfm_fails": [
+    "S1"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": -1.94
+  },
+  "B|8|BWRX-300": {
+   "cat": 54.12,
+   "cat_fails": [
+    "S1",
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 61.98,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 7.86
+  },
+  "B|8|Natrium": {
+   "cat": 65.12,
+   "cat_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 66.27,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 1.15
+  },
+  "B|9|NuScale": {
+   "cat": 74.04,
+   "cat_fails": [
+    "S1"
+   ],
+   "gfm": 73.92,
+   "gfm_fails": [
+    "S1"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": -0.12
+  },
+  "B|9|BWRX-300": {
+   "cat": 53.2,
+   "cat_fails": [
+    "S1",
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 61.29,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 8.09
+  },
+  "B|9|Natrium": {
+   "cat": 64.18,
+   "cat_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 65.75,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 1.57
+  },
+  "B|10|NuScale": {
+   "cat": 73.17,
+   "cat_fails": [
+    "S1"
+   ],
+   "gfm": 73.39,
+   "gfm_fails": [
+    "S1"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 0.22
+  },
+  "B|10|BWRX-300": {
+   "cat": 46.91,
+   "cat_fails": [
+    "S1",
+    "S4",
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 60.08,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 13.17
+  },
+  "B|10|Natrium": {
+   "cat": 63.13,
+   "cat_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 65.15,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 2.02
+  },
+  "B|11|NuScale": {
+   "cat": 65.15,
+   "cat_fails": [
+    "S1",
+    "S4"
+   ],
+   "gfm": 63.49,
+   "gfm_fails": [
+    "S1",
+    "S7a"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": -1.66
+  },
+  "B|11|BWRX-300": {
+   "cat": 45.28,
+   "cat_fails": [
+    "S1",
+    "S4",
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 57.18,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 11.9
+  },
+  "B|11|Natrium": {
+   "cat": 60.98,
+   "cat_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm": 63.37,
+   "gfm_fails": [
+    "S7a",
+    "S7b"
+   ],
+   "gfm_fast": "Supercapacitor + flywheel 66.5 MW",
+   "delta": 2.39
+  }
+ },
+ "best_zero_fail_first": {
+  "A|6": {
+   "reactor": "NuScale",
+   "gfm": false,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "TENER 64u   200MW/400MWh",
+   "score": 80.46,
+   "fails": []
+  },
+  "A|7": {
+   "reactor": "NuScale",
+   "gfm": false,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "Megapack 48u 187MW/749MWh",
+   "score": 79.34,
+   "fails": []
+  },
+  "A|8": {
+   "reactor": "NuScale",
+   "gfm": false,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "TENER 64u   200MW/400MWh",
+   "score": 75.77,
+   "fails": [
+    "S7a"
+   ]
+  },
+  "A|9": {
+   "reactor": "NuScale",
+   "gfm": true,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "Grid-forming 75 MW / 150 MWh (G2 min)",
+   "score": 74.82,
+   "fails": [
+    "S1"
+   ]
+  },
+  "A|10": {
+   "reactor": "Natrium",
+   "gfm": true,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "Grid-forming 350 MW / 700 MWh (G2 min)",
+   "score": 74.36,
+   "fails": [
+    "S7a"
+   ]
+  },
+  "A|11": {
+   "reactor": "Natrium",
+   "gfm": true,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "Grid-forming 375 MW / 750 MWh (G2 min)",
+   "score": 73.68,
+   "fails": [
+    "S7a"
+   ]
+  },
+  "B|6": {
+   "reactor": "NuScale",
+   "gfm": false,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "Megapack 38u 148MW/593MWh",
+   "score": 80.03,
+   "fails": []
+  },
+  "B|7": {
+   "reactor": "NuScale",
+   "gfm": false,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "Megapack 48u 187MW/749MWh",
+   "score": 79.07,
+   "fails": []
+  },
+  "B|8": {
+   "reactor": "NuScale",
+   "gfm": false,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "TENER 64u   200MW/400MWh",
+   "score": 75.14,
+   "fails": [
+    "S7a"
+   ]
+  },
+  "B|9": {
+   "reactor": "NuScale",
+   "gfm": false,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "Megapack 48u 187MW/749MWh",
+   "score": 74.04,
+   "fails": [
+    "S1"
+   ]
+  },
+  "B|10": {
+   "reactor": "NuScale",
+   "gfm": true,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "Grid-forming 100 MW / 200 MWh (G2 min)",
+   "score": 73.39,
+   "fails": [
+    "S1"
+   ]
+  },
+  "B|11": {
+   "reactor": "NuScale",
+   "gfm": false,
+   "fast": "Supercapacitor + flywheel 66.5 MW",
+   "ess": "Megapack 48u 187MW/749MWh",
+   "score": 65.15,
+   "fails": [
+    "S1",
+    "S4"
+   ]
+  }
+ },
+ "record_8h_A": {
+  "S1": {
+   "mean": 51.7,
+   "P": 0,
+   "D": 32,
+   "F": 49
+  },
+  "S2": {
+   "mean": 77.2,
+   "P": 76,
+   "D": 5,
+   "F": 0
+  },
+  "S3": {
+   "mean": 83.3,
+   "P": 81,
+   "D": 0,
+   "F": 0
+  },
+  "S4": {
+   "mean": 77.1,
+   "P": 60,
+   "D": 21,
+   "F": 0
+  },
+  "S5": {
+   "mean": 82.3,
+   "P": 81,
+   "D": 0,
+   "F": 0
+  },
+  "S6": {
+   "mean": 76.4,
+   "P": 62,
+   "D": 19,
+   "F": 0
+  },
+  "S7a": {
+   "mean": 12.8,
+   "P": 0,
+   "D": 0,
+   "F": 81
+  },
+  "S7b": {
+   "mean": 64.6,
+   "P": 54,
+   "D": 0,
+   "F": 27
+  }
+ }
+}

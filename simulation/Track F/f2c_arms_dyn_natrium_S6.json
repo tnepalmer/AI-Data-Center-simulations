@@ -1,0 +1,58 @@
+{
+ "scenario": "S6: Training to Inference",
+ "loads": {
+  "gpu_mw": 201.14598562248577,
+  "cool_mw": 20.190976273179512,
+  "net_mw": 16.348485516699725,
+  "bop_mw": 0.3
+ },
+ "A_pre_rotor_nometers": {
+  "n": 1382,
+  "f_min_rotor_hz": 59.990331,
+  "f_end_hz": 60.064573,
+  "v_min_pu": 0.959998,
+  "events": [],
+  "ufls": []
+ },
+ "B_post_rotor_nometers": {
+  "n": 1382,
+  "f_min_rotor_hz": 59.990331,
+  "f_end_hz": 60.064573,
+  "v_min_pu": 0.959998,
+  "events": [],
+  "ufls": []
+ },
+ "C_post_rotor_meters": {
+  "n": 1382,
+  "f_min_rotor_hz": 59.990331,
+  "f_end_hz": 60.064573,
+  "v_min_pu": 0.959998,
+  "events": [],
+  "ufls": []
+ },
+ "D_post_island": {
+  "n": 1382,
+  "f_min_rotor_hz": 59.990331,
+  "f_end_hz": 60.064573,
+  "v_min_pu": 0.959998,
+  "events": [],
+  "ufls": []
+ },
+ "delta_A_to_B_code_change": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_B_to_C_meter_effect": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_C_to_D_signal_change": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "delta_A_to_D_total": {
+  "identical": true,
+  "max_abs_delta_mhz": 0.0
+ },
+ "ufls_changed": false
+}

@@ -1,0 +1,488 @@
+# Current V13 — File Index
+
+_SMR + BESS microgrid for a 250 MW AI data center — ANDES dynamic model._
+
+
+> **Architecture: GRID-PARALLEL.** Every result in this document is for the
+> grid-parallel architecture — behind-the-meter with islanding capability
+> (decision 2026-09-03). The off-grid / islanded comparison is **Track F** and
+> is reported separately. Labelled 2026-09-24 under Track F sub-step F-lbl.
+
+**Created 2026-09-23** as a clean consolidation of `Current V12/`. Self-contained:
+every module a script imports is present here, and nothing depends on `../archives/`
+or on `Current V12/`.
+
+> **Files were copied, not moved.** `Current V12/`, `Track A/` and
+> `Pipelines and Planning/matlab_anchor/` are untouched. **Run `run_v13_regression.py`
+> on a machine with ANDES + pandapower before archiving them** — see §8.
+
+---
+
+## 1. Core model — import these, do not run directly
+
+| File | Role |
+|---|---|
+| `andes_v13.py` | **Current physics model.** 9-bus microgrid builder, VMAX-capped SCRAM, REGCA1+REECA1+REPCA1 storage with real under-frequency droop, corrected machine bases, TDS convergence gating, UFLS/UV relays in-loop. Carries the C2-int patch (2026-09-17). |
+| `v13_full_pipeline.py` | Full 567-run pipeline: pandapower dispatch driven by per-run ANDES dynamics, `acache/` memoization, sub-second trace persistence. |
+| `andes_dyn.py` / `andes_of.py` | Dynamic-event routing path and the over-frequency element. These are what make S1/S3/S4/S5/S6 simulate a real disturbance instead of running flat. |
+| `andes_base_v13.py` | Base engine. SMR catalogue, load profiles, `extract_metrics`, `detect_events`, island/disturbance helpers. Reach it only through `andes_v13`. |
+| `smr_bess_sim_v13.py` | Slow/fast dispatch + pandapower power-flow layer. Holds the frozen Track A load constants. |
+| `generate_dashboard_v13.py` | HTML dashboard generator driven by `v13_full_pipeline`. |
+| `andes_v11_reference.py` | **Evidence only — deliberately still v11.** The v11 model as shipped, kept so `verify_findings.py` and `make_v13_plots.py` can reproduce the v11-broken-vs-v13-fixed comparison. Renaming it to v13 would make that comparison meaningless. |
+| `cooling_model.py` | Thermal/PUE side model. |
+
+## 2. Runnable scripts
+
+| Script | What it produces | Output |
+|---|---|---|
+| `run_v13_regression.py` | **Gate for any change.** 22 falsification checks. Last full run 2026-09-24 (Windows, one process): **22/22 PASS**, zero state leaks — but that pre-dates the 26 Sep sweep, see §10. | console + `regression_results.txt` |
+| `run_v13_full.py` | Full **648-run** sweep (81 combos x 8 scenarios), resume-capable, parallel (`WORKERS`, `T_BUDGET`). Windows-safe: the driver is under `if __name__ == "__main__"` with `mp.freeze_support()`, required by the spawn start method. | `full/runs/` |
+| `f5_module_independence_p.py` | **F5 estimate of `p`.** Partitions published PWR initiating-event rates by whether the originating system is dedicated or shared on NuScale, four ways, and solves the circulating-water sensitivity. Sanity checks are assertions. | console + `Track F/f5_module_independence_p.json` |
+| `f4_common_cause_sensitivity.py` | **F4 assumption-sensitivity study.** Re-scores the weighted O-7 rankings with S7b on the common-cause branch and solves the NuScale/Natrium break-even. Reads the run store; re-simulates nothing. | console + `Track F/f4_common_cause_sensitivity.json` |
+| `export_csvs_v13.py` | Writes both result CSVs from `full/runs/`. Imports `build_rankings()` from the dashboard generator rather than re-deriving, so CSV and HTML cannot drift. S7b's transient cells are written **empty, never 0** (O-3). | `batch_v13_full_results.csv`, `batch_v13_full_rankings.csv` |
+| `gen_full_dash.py` | Renders the configuration explorer from `full/runs/` | `full/scenario_dashboard_v13.html` |
+| `rebuild_dashboard_v13.py` | **Re-render without re-running ANDES.** Default recovers from `dashboard_v13_full.html`; `--from-runs` loads `full/runs/*.json` and re-scores. Also `--rescore`, `--out`, `--emit-runs`. | new dashboard HTML |
+| `run_v13_batch.py` | 54-case sizing sweep (3 SMRs x 9 BESS combos x {S2, S7}) | `batch_v13_rankings.csv` |
+| `run_v13_cct.py` | S8 critical-clearing-time sweep, fault at bus 4, islanded vs grid-tied | `cct_results.csv` |
+| `run_v13_n1.py` | Bridge N-1: S7 SCRAM with one storage asset out at a time, relays in-loop | `n1_relay_results.csv`, `n1_results.csv` |
+| `validate_wscc9.py` | Validation anchor 1 — Anderson & Fouad WSCC 9-bus benchmark (~85 deg first swing) | `validation_wscc9.txt` |
+| `validate_sfr.py` | Validation anchor 2 — closed-form ROCOF / droop settling cross-check | `validation_sfr.csv` |
+| `verify_findings.py` | Null tests proving the v11 review findings on v11 as-is | `v11_null_test_evidence.txt` |
+| `make_v13_plots.py` | Figure: v11 (broken) vs v13 (fixed), Natrium S7 @150/75 | `V13_validation_natrium_s7.png`, `V13_s8_fault_cct.png` |
+| `make_validation_dashboard.py` | Credibility / design-cliff dashboard | `validation_dashboard_v13.html` |
+| `make_v13_report.py` | Rankings CSV + compact summary dashboard | `batch_v13_rankings.csv`, `dashboard_v13.html` |
+| `a26_protection_recheck.py` | A2.6 protection recheck against the dispatch layer | console |
+| `mkboundary.py` | C2.4 stability-boundary figure | `Track C/boundary_snippet.svg` |
+| `recover_regression_results.py` | Rebuilds `regression_results.txt` from the validation dashboard | `regression_results.txt` |
+
+**Typical order:** `run_v13_regression` → `run_v13_full` → `rebuild_dashboard_v13 --from-runs`
+→ `export_csvs_v13`
+→ targeted studies (`run_v13_cct`, `run_v13_n1`, `validate_*`) → `make_validation_dashboard`.
+
+### Track probe modules (flat at root by necessity)
+
+`c1_regf1.py`, `c2_*.py`, `c3_*.py`, `q13_step.py`.
+
+They import each other **and** `andes_v13` / `andes_base_v13` by bare module name after
+`sys.path.insert(0, dirname(__file__))`. Moving them into `Track C/` breaks every one
+of those imports, so the scripts stay at the root and only their **records**
+(`.md`, `.json`, `.svg`) live in the track subfolders.
+
+## 3. Deliverables
+
+| File | What it is |
+|---|---|
+| `dashboard_v13_full_STANDALONE.html` | **Send this one.** 648-run / 81-combo configuration explorer, ~48 MB, Plotly inlined — renders with no internet. Rebuilt 2026-09-26 from the current render, so it carries the S7a-vs-S7b comparability caveat. |
+| `dashboard_v13_full.html` | Same content, CDN-linked Plotly (~44 MB). The working copy `rebuild_dashboard_v13.py` reads by default. |
+| `validation_dashboard_v13.html` | Credibility / design-cliff story: regression suite, WSCC + SFR anchors, S8/CCT, N-1, turbine trip, reconnection finding. Regenerated 2026-09-23 — it now shows the current 22-check suite; the copy in V12 still showed the retired 8-check version. |
+| `project_map_Rev42.html` | Project map, Rev 42 (2026-09-24). **Pre-dates the 26 Sep sweep** — its sweep figures are the 567-run set. |
+| `gate_C_RevS.html` | Track C ride-through gate, Rev S (2026-09-24). Same caveat. |
+| `Track A/gate_A_RevM.html` | Track A gate, Rev M (2026-09-24). Same caveat. |
+| `Track F/gate_F_RevE.html` | Track F gate, Rev E (2026-09-24). Same caveat. |
+| `Track A/A2_7_oneline.html` | One-line diagram. |
+| `TRADE_STUDY_fast_layer.md` | Fast-layer decision write-up — flywheel-only 42.5 MW, plus the design-axis dominance result. |
+| `README_V13.md` | Model technical narrative (what changed vs v11 and why). |
+| `00_HISTORY_V12.md` | The V12-era index, kept for its change history (scoring defect, Windows filename bug, tile layout, ANDES badge bug). Its file list is superseded by this document and still uses the old names — see the map in §6. |
+
+## 4. Results data
+
+**Current sweep — the sweep of record:** `batch_v13_full_results.csv`,
+`batch_v13_full_rankings.csv`, `full/runs/` (**648 records**, 81 combos x 8 scenarios,
+with `andes_trace`). `regression_results.txt` — 22/22 PASS. Both CSVs are written by
+`export_csvs_v13.py`, which imports `build_rankings()` from the dashboard generator
+rather than re-deriving anything, so the CSVs and the HTML cannot disagree.
+
+### 4.1 Sweep of record — 2026-09-26, 648 runs
+
+Run on Windows 11 / Python 3.14.2 / ANDES 1.10.1 / pandapower 3.5.5, pinned
+`ANDES_TSTEP_SWEEP = 1/30`. This is the first sweep to carry the S7 split, the O-7
+weights and the O-3 absent-not-zeroed rule, so it **supersedes every 567-run figure
+in this folder**, including those quoted in the four Rev-dated artifacts above.
+
+| | 2026-09-17 sweep (superseded) | **2026-09-26 sweep of record** |
+|---|---|---|
+| runs / combos / scenarios | 567 / 81 / 7 | **648 / 81 / 8** |
+| verdicts (PASS / DEGRADED / FAIL) | 213 / 327 / 27 | **240 / 327 / 81** |
+| ranking mean | arithmetic over 7 | **weighted, O-7** (S1-S6 = 1.0, S7a = S7b = 0.75, total 7.50) |
+| top configuration | NuScale 4x77 + CleanSource flywheel 42.5 MW + Megapack 48u, **75.9** | same configuration, **78.70** |
+| best by reactor | — | NuScale **78.70** · Natrium **71.30** · BWRX-300 **60.60** |
+| reactor-family means (n = 27 each) | — | NuScale 78.21 · Natrium 70.52 · BWRX-300 59.79 |
+
+**Why FAIL tripled, 27 → 81.** It is entirely the new scenario, not a regression in
+the old ones. S7a contributes 27 FAIL (all BWRX-300, which scores 0.0 there) and S7b
+contributes 54 (all 27 BWRX-300 plus all 27 Natrium). S1-S6 verdict counts are
+unchanged from the 17 Sep sweep.
+
+**Per-scenario means, 81 combos each:**
+
+| Scenario | Score basis | mean | min | max | Verdicts |
+|---|---|---|---|---|---|
+| S1 AI Training Surge | transient | 72.3 | 69.0 | 74.4 | 81 DEGRADED |
+| S2 Grid Islanding | transient | 75.8 | 71.7 | 78.1 | 51 PASS / 30 DEGRADED |
+| S3 Cooling Failure | transient | 82.4 | 82.0 | 82.6 | 81 PASS |
+| S4 Black Start | transient | 71.0 | 70.0 | 71.7 | 81 DEGRADED |
+| S5 Inference Marathon | transient | 85.9 | 84.8 | 86.5 | 81 PASS |
+| S6 Training to Inference | transient | 71.3 | 66.2 | 74.9 | 81 DEGRADED |
+| S7a Prompt Restart (cause known) | transient | 40.3 | 0.0 | 65.9 | 54 DEGRADED / 27 FAIL |
+| S7b Extended Outage (cause unknown) | **adequacy** | 43.2 | 0.0 | 100.0 | 27 PASS / 54 FAIL |
+
+**S7a and S7b means are NOT comparable to each other** — 40.3 and 43.2 are produced by
+different term sets (decision O-3). Compare each scenario across *combos*, never S7a
+against S7b. The dashboard header carries this caveat verbatim.
+
+**S7b by reactor** (the adequacy branch, all combos, `adequacy_branch = independent`
+per A-W5-f):
+
+| Reactor | S7b score | served fraction | required import | endurance |
+|---|---|---|---|---|
+| NuScale 4x77 | **100.0** | 1.00 | 0 MW | not applicable — load is served for the whole window, so the term is **absent, not zero** |
+| Natrium 345+155 | 26.7 – 34.9 (mean 29.7) | 0.146 | 192 MW | 52.0 – 68.0 h (TES-limited, F0-b) |
+| BWRX-300 | **0.0** (raw adequacy 4.3, then A5.3 island-collapse override) | 0.007 | 178 MW | 4.1 – 15.7 h |
+
+NuScale's 100.0 rests on the **assumed** independent-module design basis: 3 of 4
+modules ride through, 231 MWe available. Its own `adequacy_score_band` carries the
+conservative end — common-cause, 0 MWe, score 7.0 — a **93-point band**. That band is
+the single largest assumption in the ranking and it is what a reviewer should attack
+first.
+
+**Consequence for A6.0-a.** The NuScale lead is now **7.40 points** (78.70 − 71.30).
+A6.0-a's ranking-flip analysis was built on an 8.46-point S7 gap; 7.40 < 8.46, so the
+flip margin it reported no longer bounds this dataset. **A6.0-a must be re-read
+against the 648-run set before its conclusion is quoted.**
+
+**Targeted studies:** `cct_results.csv`, `n1_results.csv`, `n1_relay_results.csv`,
+`s7t_turbine_trip.csv`, `validation_sfr.csv`, `validation_wscc9.txt`,
+`v11_null_test_evidence.txt` (deliberately still v11 — it is v11 evidence).
+
+`V13_validation_natrium_s7.png`, `V13_s8_fault_cct.png` — figures embedded by the
+validation dashboard.
+
+### 4.2 F4 — the ranking's dependence on A-W5-f, quantified (2026-09-26)
+
+`Track F/F4_common_cause_sensitivity.md` ·
+`f4_common_cause_sensitivity.py` · `Track F/f4_common_cause_sensitivity.json`
+
+**No re-simulation.** Module independence is an adequacy question over 24-72 h,
+so S1-S6 and S7a are held fixed and only the S7b term moves. Every S7b record
+already carries both ends of `adequacy_score_band` (81 of 81), so the study is a
+re-scoring of the weighted O-7 mean. **S7b is exactly 0.75 / 7.50 = 10.0 % of
+every ranking**, which is what makes a 100-point swing in one cell worth 10.0
+points of mean.
+
+Only NuScale's term may move — Natrium and BWRX-300 are single units, so both
+ends of their band are the same number and their scores are untouched. Natrium's
+71.26 is identical across all three branches, which is a useful internal check.
+
+| Branch | NuScale best | Natrium best | BWRX best | Order | Lead |
+|---|---|---|---|---|---|
+| **A** independent (published) | **78.66** | 71.26 | 60.61 | NuScale > Natrium > BWRX | 7.40 |
+| **B1** common cause, raw band end | 69.77 | **71.26** | 60.61 | **Natrium first** | 1.49 |
+| **B2** common cause, A5.3 applied | 68.66 | **71.26** | 60.61 | **Natrium first** | 2.60 |
+
+**The flip is complete.** On both conservative branches, ranks 1-27 are all
+Natrium and the first NuScale configuration is at rank 28 — a reactor-level
+result, not an artifact of which storage combination leads.
+
+**B2 is the like-for-like branch.** The band ends are raw adequacy, taken
+*before* the A5.3 island-collapse override. BWRX-300 sits at 0 MWe in S7b and
+its stored score is 0.0 because A5.3 fires; a common-cause NuScale is in exactly
+that state, so applying A5.3 to one and not the other would score the same
+physical situation two ways. B1 is the literal reading; the two bracket the
+answer.
+
+**Break-even — the number to quote instead of a margin:**
+
+| Against | Break-even `p` = P(module independence) | Reading |
+|---|---|---|
+| B1 | **0.168** | NuScale leads above ~17 % |
+| B2 | **0.260** | NuScale leads above ~26 % |
+
+**So the reactor recommendation is conditional, and the condition favours
+NuScale.** One would have to believe module independence is less than roughly
+one chance in four for Natrium to take the top spot — a strong claim that would
+itself need evidence. Every downstream document should state the conclusion that
+way rather than as a flat 7.40-point lead. Proposed as **decision F4-a**.
+
+Verified by independent hand arithmetic on all five figures, and physics-checked:
+a common-cause NuScale lands in BWRX-300's regime (raw adequacy 2.9-11.1 vs
+1.7-7.4, both near-total unserved energy). The 2.9-11.1 spread across NuScale
+configurations at 0 MWe is decided entirely by BESS sizing, which independently
+confirms F0-b's fix — `ad_endurance` is no longer inert.
+
+**A defect in the study's own first cut is recorded in the note**, because it
+moved a number: substituting the band end for *every* reactor undid A5.3 on
+BWRX-300 and lifted it 60.61 -> 61.04, for reasons that were bookkeeping rather
+than physics. The `branch_applies()` guard prevents it.
+
+### 4.3 F5 — `p` estimated, and A-W5-f closed (2026-09-26)
+
+`Track F/F5_module_independence_p.md` · `f5_module_independence_p.py` ·
+`Track F/f5_module_independence_p.json`
+
+F4 left one question: **how likely is module independence actually?** F5 answers
+it from operating data. **No published inter-module coupling figure exists** —
+EPRI's multi-module survey and NuScale's DCA Chapter 21 both treat it
+qualitatively — so `p` is derived, as F0-a derived the mass split.
+
+`p` is **not** a component CCF probability, so alpha factors are the wrong
+instrument. Nearly all the mass is in the initiating event: the cause either
+lives in one module's own equipment or in a shared system.
+
+**What decides it is the hardware.** Each NPM has *"its own skid-mounted turbine
+generator and its own turbine control system"*, its own main steam system, main
+condenser and feedwater (FSAR Ch. 10) — so the equipment behind most LWR scrams
+is **per-module**. Shared per DCA Table 21-1: the 13.8 kV switchyard, EMVS/ELVS,
+DC systems EDSS-C and EDNS, Plant Protection System, Plant Control System,
+Ultimate Heat Sink, reactor component cooling water, circulating water, boron
+addition, containment flooding and drain, and control-room HVAC.
+
+**The one explicit plant-wide shutdown path:** *"up to six NuScale NPMs share one
+CWS"* and *"if a CWS were to fail, it would require all six NPMs tied to that CWS
+to be shut down from normal operation."* A 4-module plant is one CWS.
+
+| Basis (PWR initiating events, INL/RPT-22-68129) | `f` | `p` |
+|---|---|---|
+| 1988-2021, rate | 0.0416 | 0.958 |
+| 1988-2021, count | 0.0557 | 0.944 |
+| 2012-2021, rate | 0.0547 | 0.945 |
+| 2012-2021, count | 0.0796 | **0.920** |
+
+**`p` = 0.920-0.958; floor 0.920 against a 0.260 break-even — 3.5x margin.**
+Every shared category is coupled at **1.0**, which maximises `f`: the measured
+LWR coupling is 1.0 % (plant-centered LOOP) to 37.8 % (grid-related), so 1.0 is
+an upper bound, not an estimate.
+
+**Cross-checked on two independent datasets.** The same arithmetic gives an
+existing LWR site **1.31 %** site-wide; ORNL/TM-2014/533 counts **12 dual-unit
+trips 1987-1995**, ~1/yr industry-wide, ~**1.2 %**. NuScale's 8.0 % is **6.1x**
+the LWR rate — the shared-system penalty is real, quantified, and not large
+enough to matter.
+
+**Sensitivity on the unsourceable term.** CWS-originated trips sit inside general
+transients (90.5 % of the recent total). With `phi` their share:
+`p(phi) = 0.9204 - 0.9048 phi`. The ranking flips only if **`phi` > 0.73** — 73 %
+of every general transient traced to circulating water.
+
+**Duration conditioning, bounded.** S7b is conditioned on a 24-72 h outage, and
+weather-related LOOP has a 40.98 h mean recovery against 3.5-4.5 h elsewhere, so
+site-wide causes are over-represented in the long band. Worst case — all
+shared-cause events reach it, module-cause events at F0-a's measured 86.7 % —
+gives `p` = **0.909**, still 3.5x the break-even. For `f` to reach the flip
+threshold it would need to be **9.3x** the estimate.
+
+**A period-mixing defect in the study's own first cut is recorded in the note.**
+F0-a's 4.30E-1 /rcry is a 2016-2020 Bayesian baseline mean, not 1950/2020.04 =
+0.965 (the 1988-2021 arithmetic mean). Worse, the script's sanity check *printed*
+that 1.0832 was "inside" the 0.43-0.56 band. A check that narrates is not a
+check; it is now an `assert`, and the assertion is what caught the mismatch.
+
+**Proposed decision F5-a:** A-W5-f retained and upgraded **`assumed` ->
+`derived`**. F4-a's conditional recommendation stands and its condition is now met
+with evidence.
+
+## 5. Folder layout
+
+```
+Current V13/
+  *.py                 all live modules and scripts, flat (bare-name imports)
+  *.csv *.txt *.png    current results + validation-dashboard inputs
+  dashboard_v13_full.html / _STANDALONE.html
+  validation_dashboard_v13.html, project_map_Rev42.html, gate_C_RevS.html
+  full/
+    runs/              648 run records — needed for --from-runs re-score
+    runs_v13_567_windows_safe.zip
+    plotly-2.35.2.min.js   the exact build the dashboard targets (2.35.2)
+  Track A/             A1-A6 derivation memos, model outputs, regression logs,
+                       decision register, W5 freeze memo, one-line, Q13, A5.1a study
+  Track C/             C1-C4 notes and every c2_*/c3_* .json result record
+  Track F/             kickoff + scope/S7 split
+  matlab_anchor/       Track E MATLAB/Octave SFR anchor (3/3 PASS)
+  logs/                regression and sweep logs
+```
+
+## 6. Rename map (2026-09-23)
+
+| Was | Is now |
+|---|---|
+| `andes_v12.py` | `andes_v13.py` |
+| `andes_v10.py` | `andes_base_v13.py` |
+| `andes_v11.py` | `andes_v11_reference.py` *(stays v11 on purpose)* |
+| `smr_bess_sim_v10.py` | `smr_bess_sim_v13.py` |
+| `generate_dashboard_v10.py` | `generate_dashboard_v13.py` |
+| `v12_full_pipeline.py` | `v13_full_pipeline.py` |
+| `run_v12_{batch,cct,full,n1,regression}.py` | `run_v13_{…}.py` |
+| `make_v12_plots.py`, `make_v12_report.py` | `make_v13_plots.py`, `make_v13_report.py` |
+| `rebuild_dashboard_v12.py` | `rebuild_dashboard_v13.py` |
+| `batch_v12_*.csv` | `batch_v13_*.csv` |
+| `dashboard_v12_full*.html` | `dashboard_v13_full*.html` |
+| `validation_dashboard_v12.html` | `validation_dashboard_v13.html` |
+| `V12_*.png` | `V13_*.png` |
+| `README_V12.md` | `README_V13.md` |
+| `00_INDEX_V12.md` | `00_HISTORY_V12.md` |
+| `full/runs_v12_567_windows_safe.zip` | `full/runs_v13_567_windows_safe.zip` |
+
+263 references were rewritten across 60 files (root + `Track A/*.py`).
+
+**Not renamed, on purpose:**
+
+- `andes_v11_reference.py` and `v11_null_test_evidence.txt` — v11 evidence.
+- `batch_v12_results.csv` where it appears in a dated NOTE comment — that archived
+  pre-relay sweep really is named `batch_v12_results.csv`.
+- The `Track A/`, `Track C/`, `Track F/` **notes** (`.md`, `.json`). They are dated
+  engineering records describing what was run against `andes_v12.py` on a given day.
+  Use the table above when reading them. Their **`.py` scripts** were updated, because
+  a script that names a module that no longer exists is simply broken.
+- The **local aliases** inside the code (`import andes_v13 as v12`,
+  `import andes_base_v13 as v10`). Those are shorthand for the model generation each
+  module descends from, they appear ~230 times mixed into technical prose, and they
+  are invisible outside the source. Renaming them is a safe follow-up **after** the
+  regression suite has been run on a machine with ANDES.
+
+## 7. Provenance — read before quoting the dashboard
+
+**Superseded 2026-09-26.** `dashboard_v13_full*.html`, `batch_v13_full_*.csv` and the
+**648** records in `full/runs/` are now the output of the **2026-09-26 sweep, run under
+v13 itself** — not the 17 Sep v12-era data this section used to describe. The renders
+carry a `v13` label and now earn it: the label and the data agree for the first time.
+
+What the 26 Sep sweep changed, relative to the data every Rev-dated artifact in this
+folder quotes:
+
+1. **S7 was split** into S7a (prompt restart, cause known) and S7b (extended 24-72 h
+   outage, cause unknown) — F2-b. 7 scenarios became 8, 567 runs became 648.
+2. **O-7 weights** — the ranking mean is weighted, not arithmetic. S1-S6 = 1.0,
+   S7a = S7b = 0.75, total 7.50, so the scram family is 20 % of every ranking rather
+   than the 25 % that splitting S7 would have handed it on arithmetic alone.
+3. **O-3, absent not zeroed** — S7b is scored on adequacy terms and omits the transient
+   categories entirely. `_category_averages()` takes each category mean over the runs
+   that actually carry the term and records the denominator in `n_category_scored`.
+4. **F0-b, the Natrium TES is finite.** `ad_endurance` was previously decided by a flat
+   decay-heat constant and was inert. It is now storage-limited: Natrium endures
+   52-68 h, not 72.
+
+**The previous provenance caveat is retired, and a new one replaces it:** the four
+Rev-dated HTML artifacts (`project_map_Rev42`, `gate_C_RevS`, `gate_A_RevM`,
+`gate_F_RevE`) were all written on 2026-09-24 and quote the 567-run figures throughout.
+Those statements were accurate when rendered, so they are **not** being edited in place
+— §4.1 is the current dataset, and the next revision of each artifact is what carries
+the new numbers. Until then, quote §4.1, not the gates.
+
+## 8. Verification status
+
+**22/22 PASS, three times, on three independent platforms** — and the third run
+is the one that matters, because it is the only one that post-dates the F2-c relay
+change, the F6 architecture edits, and the 648-run sweep.
+
+| | Linux run | Windows run | **Linux re-run** |
+|---|---|---|---|
+| Date | 2026-09-23 | 2026-09-24 | **2026-09-27** |
+| Platform | Linux (sandbox VM) | Windows 11, native | **Linux (cloud container)** |
+| Python | 3.10.12 | 3.14.2 | **3.11.15** |
+| andes / pandapower | 1.10.1 / 3.5.5 | 1.10.1 / 3.5.5 | **1.10.1 / 3.5.5** |
+| numpy / scipy | 2.2.6 / 1.15.3 | 2.4.6 / 1.16.3 | **2.4.4 / 1.16.3** |
+| How it ran | checks 1-14 one process, 15-22 individually (180 s cap) | all 22 in ONE process | **all 22 in ONE process** |
+| Code under test | pre-F2-c | pre-F2-c | **post-F2-c, post-F6** |
+| Result | 22/22 PASS | 22/22 PASS, 0 FAIL, 0 LEAK | **22/22 PASS, 0 FAIL** |
+
+### The 2026-09-27 run — what it clears
+
+It is the first suite run on the code as it stands. Both earlier runs pre-date
+**F2-c** (the relay signal moved from `GENROU.omega` to `island_freq` at
+`RELAY_BUS`) and **F6** (the architecture parameter). Ordering confirmed by
+timestamps: `logs/regression_v13_20260924_windows.log` is 24 Sep **20:03**;
+`andes_v13_pre_f2c.py` — the pre-F2-c backup — is 24 Sep **20:59**, so F2-c
+landed 56 minutes *after* the last recorded suite run.
+
+**`metric_budgets` was extended beyond what the suite itself does.** With no run
+store present the check falls back to one fresh S7 run, which is what the cloud
+run exercised. The run-store path was then executed separately against **all
+three stores — 648 + 648 + 567 = 1,863 runs — with all 28 budgeted terms present
+and every one within budget.**
+
+**The F6 edits are inert here by construction, not just by measurement.** Both
+touch points read `scenario.get("arch_islanded_always", False)`; no regression
+scenario sets that key, so each expression reduces to its original form. The arm A
+control proves the same thing empirically over 648 runs.
+
+Log: `logs/regression_v13_20260923.log` and `logs/regression_v13_20260924_windows.log`.
+
+**The Windows run is what closes this.** It was a single process with the
+suite-level state-leak detector live across all twenty-two checks, so the ordering
+concern behind the old 14+8 caveat — that a check passing alone can fail in-suite,
+as `load_model_zip` once did — no longer applies. No leak was reported.
+
+### Cross-platform agreement — the part worth quoting in a review
+
+The two runs are not the same environment repeated. They differ in operating
+system, Python minor version, and every compiled numeric library. Comparing every
+figure both runs print:
+
+| Check | 2026-09-17/23 | 2026-09-24 Windows | 2026-09-27 Linux |
+|---|---|---|---|
+| `wscc_anchor` gen-2 first swing | 83.4 deg | 83.4 deg | 83.4 deg |
+| `sfr_anchor` ROCOF / settle error | 0.7% / 1.9% | 0.7% / 1.9% | 0.7% |
+| `storage_null` nadir with / without droop | 57.953 / 47.332 Hz | 57.953 / 47.332 Hz | 57.953 / 47.332 Hz |
+| `storage_bidirectional` f_max | 61.0712 Hz | 61.0712 Hz | 61.0712 Hz |
+| `scram_cap` mech power @45 s | 17.4 MW | 17.4 MW | 17.4 MW |
+| `load_model_zip` Z / I / P nadirs | 55.1512 / 55.2390 / 55.3238 | 55.1512 / 55.2390 / 55.3238 | 55.1512 / 55.2390 / 55.3238 |
+| `collapse_recorded` natrium score | 57.3 | 57.3 | 57.3 |
+| `shed_effective` A4-c-3 natrium nadir | 58.6632 Hz | 58.6632 Hz | **58.6278 Hz** |
+| `shed_effective` A4-c-3 nuscale nadir | 59.6635 Hz | **59.6634 Hz** | 59.6635 Hz |
+| `metric_budgets` | 567 runs, 24 terms in budget | 567 runs, 24 terms in budget |
+
+*(`metric_budgets` asserts over whatever is in `full/runs/`. Both regression runs above
+pre-date the 26 Sep sweep, so both saw 567 records; re-running the suite now would
+assert over 648. The check has not been re-run since the sweep — see §10.)*
+
+**Two figures move, and each has a different and known cause.**
+
+The **nuscale** nadir differs by **0.1 mHz** on Windows only — both Linux runs give
+59.6635 and Windows gives 59.6634. Floating-point accumulation across BLAS and
+numpy builds, four orders of magnitude inside the 59.3 Hz UFLS pickup the check
+asserts about.
+
+The **natrium** nadir moves **58.6632 -> 58.6278 Hz, −35.4 mHz**, which is 350x the
+nuscale drift and is *not* floating point. It is **F2-c**: the relay signal moved
+from `GENROU.omega` to `island_freq` at `RELAY_BUS`, a change recorded as moving
+**108 traces by 6-50 mHz while moving no scores**. 35.4 mHz sits inside that band,
+the timestamps put F2-c after the last recorded run, and the check still passes on
+its own criterion. **Attributed, not dismissed** — but it means the 23/24 Sep
+figures are pre-F2-c and the 27 Sep column is the current one.
+
+That is a reproducibility claim worth making in a design review: **the model's
+conclusions do not depend on the machine it runs on.**
+
+### Everything else verified
+
+- All 80 `.py` files compile; import graph resolves.
+- No residual references to any old module or artifact name in live code.
+- `make_validation_dashboard.py` and `Track A/a51a_duration_study.py` run end-to-end.
+- 567/567 run records at the time of the 23-24 Sep verification; **648/648** in the
+  current store, `andes_trace` present, no Windows-unsafe filenames.
+
+`Current V12/` can now be archived.
+
+## 9. Left behind in `Current V12/`
+
+- Every `*.bak*`, `*.prev`, `*.prefix` (23 files).
+- `gate_C_RevA` … `gate_C_RevQ`; `project_map_Rev39`, `Rev40`, `project_map_v12.html` + its four backups.
+- `dashboard_v12.html` (2026-08-30 subset run), the stale 2026-08-31 dashboards,
+  `dashboard_v12_full_A6_0.zip`, `dashboard_v12_full_STANDALONE.zip`.
+- `__pycache__/`, empty `acache/`.
+- From `Track A/`: the 24 project-map revisions, 3 gate revisions, one `.bak`, and the
+  older 2026-09-09 `a26_protection_recheck.py` (the 2026-09-10 copy is here instead).
+
+## 10. Open after the 2026-09-26 sweep
+
+Ordered by what a reviewer would hit first.
+
+| # | Item | Why it is open |
+|---|---|---|
+| 1 | **Regression suite not re-run since the sweep** | `metric_budgets` asserts over `full/runs/`, which now holds 648 records instead of 567, and F0-b changed the endurance term. The suite's last 22/22 was 24 Sep. Re-run `run_v13_regression.py` before the next gate revision. |
+| 2 | **A6.0-a is superseded, and SETTLED** | Its ranking-flip margin was an 8.46-point S7 gap; the measured lead is 7.40. F4 replaced the instrument with a **break-even** (§4.2) and F5 then **met it with evidence** (§4.3): module independence carries ~0.92 against a 0.26 threshold. A6.0-a's open question is closed; its arithmetic is superseded and should not be quoted. |
+| 3 | **Four Rev-dated artifacts quote 567-run figures** | `project_map_Rev42`, `gate_C_RevS`, `gate_A_RevM`, `gate_F_RevE`, all 2026-09-24. §4.1 is the current dataset. Each needs a revision bump; their shares are pinned, so a reader sees the pinned version until the pin is moved. |
+| 4 | ~~Estimate `p`~~ **CLOSED by F5, 26 Sep** | `p` = **0.920-0.958**, conservative floor 0.920, against F4's 0.260 break-even — a **3.5x margin**. A-W5-f upgraded `assumed` -> `derived`. See §4.3. Residual: `phi`, the share of general transients originating in the shared circulating water system, is unsourceable; the bound shows it would have to exceed 0.73 to matter. |
+| 5 | **O-11** | Natrium x S7 crosses UFLS stage 2 at sweep ratings, against a frozen stage-1-only criterion. |
+| 6 | **O-16** | Natrium 45.0 to 32.6 threshold unresolved. |
+| 7 | **Salt / sodium trace heating** | Load figure still unsourced. Provenance class `unsourceable` until a primary figure is found. |
+| 8 | **Xenon "~2500 pcm"** | Should be replaced. Published equilibrium worths are 2800 and 3000 pcm; the GE transient figure is 4000 pcm. The number in the notes matches none of them. |

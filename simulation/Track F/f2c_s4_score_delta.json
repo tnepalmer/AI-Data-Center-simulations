@@ -1,0 +1,22 @@
+{
+ "rotor_pre_fix": {
+  "weighted_score": 71.6,
+  "verdict": "DEGRADED",
+  "f_min_hz": null,
+  "fs_under": 0.0,
+  "fs_rocof": 0.0,
+  "fs_settle": 3.2,
+  "fs_devi": 3.8,
+  "cat_freq": 9.5
+ },
+ "island_post_fix": {
+  "weighted_score": 71.6,
+  "verdict": "DEGRADED",
+  "f_min_hz": null,
+  "fs_under": 0.0,
+  "fs_rocof": 0.0,
+  "fs_settle": 3.2,
+  "fs_devi": 3.8,
+  "cat_freq": 9.5
+ }
+}
